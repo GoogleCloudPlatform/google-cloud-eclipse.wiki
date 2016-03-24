@@ -7,7 +7,7 @@ The GCloud Eclipse Plugin (GEP) supports development of Java servlet application
 * Google Compute Engine (GCE)
 * Google Container Environment (GKE)
 
-The GCloud Eclipse Plugin depends on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/). For the many parts of web app development that do not differ from one servlet container to the next, you develop using standard WTP tools. GEP provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
+The GCloud Eclipse Plugin depends on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/). For the many parts of web app development that do not differ from one servlet container to the next, e.g. unit testing and code completion, you develop using standard WTP tools. GEP provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
 
 Features include:
 
@@ -39,7 +39,17 @@ TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gr
 
 ## Run your web application on your local workstation for manual testing
 
+When you're ready to try out your new application, select the project in the Eclipse Package Explorer or Project Explorer. From the context menu, select **Run As > Web Application**. 
+
+Eclipse launches a local server on your workstation that hosts your application. Visit http://localhost:8888/ in any web browser to work with it. 
+
+Log messages from the server will appear in the Eclipse console.
+
 ## Debug your web application on your local workstation using the familiar Eclipse debugger
+
+You can set breakpoints in your Java code as with any other Java application.
+
+If instead of **Run As > Web Application** you select **Debug As > Web Application**, then Eclipse will halt execution of the application and open the debugger when the breakpoint is reached.
 
 ## Code validations for problems specific to the App Engine Standard environment
 
