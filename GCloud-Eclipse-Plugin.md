@@ -1,10 +1,55 @@
 **Warning: This project is in the early stages of development. What's described here is where we're going, not where we are today.**
 
-The GCloud Eclipse Plugin (GEP) supports development of Java servlet applications on the Google Cloud Platform (GCP). It enables you to build web applications and sites that run on top of:
+The GCloud Eclipse Plugin (GEP) supports development of Java servlet applications on the Google Cloud Platform (GCP) inside the Eclipse Integrated Development Environment (IDE) version 4.5 and later. It enables you to build web applications and sites that run on top of:
 
 * App Engine Standard
 * App Engine Flex
 * Google Compute Engine (GCE)
 * Google Container Environment (GKE)
 
-The GCloud Eclipse Plugin depends on the Eclipse Webtools Project (WTP). For the many parts of web app development that do not differ from one servlet container to the next, you develop using standard WTP tools. GEP provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
+The GCloud Eclipse Plugin depends on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/). For the many parts of web app development that do not differ from one servlet container to the next, you develop using standard WTP tools. GEP provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
+
+Features include:
+
+* New application wizards
+* Run your web application on your local workstation for manual testing
+* Debug your web application on your local workstation using the familiar Eclipse debugger
+* Code validations for problems specific to the App Engine standard environment
+* Deploy web applications to the four environments
+
+
+## New application wizards
+
+Create sample applications for all four environments in a few clicks.
+
+1. File > New > Other...
+
+2. Expand the GCloud folder icon.
+
+3. Select one of the four options. (App Engine Standard, App Engine Flex, Google Compute Engine, or Google Container Engine).
+
+4. Press the Next button.
+
+5. Fill out the form to supply a Project Name and package. (The remaining defaults are fine for initial local development until you're ready to deploy to the cloud.)
+
+GPE will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
+
+TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gradle? 
+
+
+## Run your web application on your local workstation for manual testing
+
+## Debug your web application on your local workstation using the familiar Eclipse debugger
+
+## Code validations for problems specific to the App Engine Standard environment
+
+If you reference [a non-whitelisted class](https://cloud.google.com/appengine/docs/java/jrewhitelist) in an application targeted to the App Engine Standard environment, GEP will put a red squiggly line under the reference. (The other environments do not place any limits on which Java classes you may use.)
+
+You can exclude particular classes from this validation (e.g. test classes not actually deployed to the server), either individually or as a group. 
+
+## Deploy web applications to the four environments
+
+
+
+
+
