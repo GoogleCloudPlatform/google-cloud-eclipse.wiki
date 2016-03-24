@@ -34,8 +34,7 @@ Create sample applications for all four environments in a few clicks.
 
 GPE will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
 
-TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gradle? 
-
+*TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gradle?*
 
 ## Run your web application on your local workstation for manual testing
 
@@ -57,9 +56,19 @@ If you reference [a non-whitelisted class](https://cloud.google.com/appengine/do
 
 You can exclude particular classes from this validation (e.g. test classes not actually deployed to the server), either individually or as a group. 
 
-## Deploy web applications to the four environments
+## Deploy web application
 
+To the deploy the application to the Google Cloud Platform:
 
+1. If you have not already done so, enable the environment you wish to deploy to in the [Google Developer Console](https://console.cloud.google.com/). (For instance, deploying to GCE requires turning on billing.)
+
+2. Get an application ID from the Developer console.
+
+3. Add the application ID to your Eclipse project in the GCP settings dialog. (Project > Properties > Google > GCP > *environment* or  Google > GCP settings in the project context menu)
+
+4. Sign in to Google from inside Eclipse by clicking the Sign In to Google button. This opens a web browser where you can enter your login credentials.
+
+5. Select *Run > Deploy* or from the context menu *Deploy*
 
 
 
