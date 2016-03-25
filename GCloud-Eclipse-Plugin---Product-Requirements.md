@@ -12,6 +12,7 @@ The GCloud Eclipse Plugin depends on the [Eclipse Web Tools Platform (WTP)](http
 Features include:
 
 * New application wizards
+* Load existing projects 
 * Run your web application on your local workstation for manual testing
 * Debug your web application on your local workstation using the familiar Eclipse debugger
 * Code validations for problems specific to the App Engine standard environment
@@ -35,6 +36,15 @@ Create sample applications for all four environments in a few clicks.
 GPE will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
 
 *TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gradle?*
+
+## Load existing projects 
+
+If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into 
+Eclipse. 
+
+*TBD: Gradle support*
+
+Other projects can be configured manually. (*TBD: how?*)
 
 ## Run your web application on your local workstation for manual testing
 
