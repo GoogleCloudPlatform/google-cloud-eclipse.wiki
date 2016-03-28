@@ -110,8 +110,17 @@ Much of this code can be adapted from the existing GPE [google-plugin-for-eclips
 
 The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library.
 
-GEP launches a web browser that requests these crendetials:
+GEP launches a browser window inside Eclipse that requests these credentials:
 
+* Know who you are on Google
+* View your email address
+* View and manage the files in your Google Drive
+* View and manage your applications deployed on Google App Engine
+
+TBD: Two-factor may require us to launch an external browser instead of an internal browser
+
+Assuming the user consents, an oAuth 2.0 access token is sent by the server to Eclipse.
+Eclipse stores this token, and presents it with future deployments.
 
 TBD: how are they stored? 
 
@@ -135,3 +144,12 @@ WTP executes these targets at user request.
 
 These targets invoke `gcloud` with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
 
+### Analytics
+
+When the plugin is first installed, the user is asked to opt in to usage tracking. 
+
+If and only if they agree, then the plugin will send non-personally identifiable pings
+for usage of various features to the GEP Analytics account.
+
+The Analytics account ID is not stored in the source repository on Github.
+Instead it is supplied when the official artifact is built. 
