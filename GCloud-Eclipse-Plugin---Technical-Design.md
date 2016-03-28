@@ -5,6 +5,8 @@ The GCloud Eclipse Plugin (GEP) supports development of Java servlet application
 * Google Compute Engine (GCE)
 * Google Container Environment (GKE)
 
+Each of these is a separate [Eclipse Project nature](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_natures.htm).
+
 ## Build environment
 
 All code will be hosted in the open on Github. Design docs, issue trackers, and the like
@@ -39,6 +41,30 @@ For most interactions with the Google Cloud Platform, the GEP will shell out to 
 
 
 ## New application wizards
+
+Each wizard will provide a fully configured, ultra-simple Eclipse project. 
+
+*** App Engine Standard
+
+These files and directories:
+
+* WEB-INF folder
+* HelloWorldServlet.java that responds only to GET requests with a constant message
+* appengine-web.xml AppEngine configuration file
+* web.xml servlet configuration file
+* index.html with a link that points to the servlet. 
+
+In addition, servlet.jar will be added to the project classpath.
+The project will be tagged with an App Engine Standard nature. 
+
+The project nature will be set to ????
+
+*** App Engine Flex
+
+
+***  Google Compute Engine (GCE)
+
+***  Google Container Environment (GKE)
 
 ## Load existing projects 
 
