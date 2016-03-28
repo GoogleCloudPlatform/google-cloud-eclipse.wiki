@@ -134,5 +134,8 @@ outside of Eclipse. In particular,
 
 ### Deployment Details
 
-Deployment will be managed via ant and shell scripts (i.e. build.xml files) that WTP executes at the relevant times. These scripts will invoke `gcloud`.
+Deployment will be managed via WTP's `org.eclipse.jst.server.generic.antpublisher`. We supply an ant script named `gcp.xml` that contains targets to deploy and undeploy the application. 
+WTP executes these targets at user request. 
+
+These targets invoke `gcloud` with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
 
