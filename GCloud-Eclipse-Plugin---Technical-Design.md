@@ -44,9 +44,9 @@ For most interactions with the Google Cloud Platform, the GEP will shell out to 
 
 Each wizard will provide a fully configured, ultra-simple Eclipse project. 
 
-*** App Engine Standard
+### App Engine Standard
 
-These files and directories:
+The wizard generates a new project containing these files and directories:
 
 * src directory
     * HelloWorldServlet.java that responds only to GET requests with a constant message
@@ -64,13 +64,21 @@ These files and directories:
 In addition, servlet.jar, junit4.jar, and any other required libraries
 not bundled with the JDK will be added to the project classpath.
 The project will be tagged with an App Engine Standard nature. 
+The project is set to build with Java 7 (the latest version supported
+by App Engine Standard).
 
-*** App Engine Flex
+### App Engine Flexible
 
+The sample for the Flexible environment is almost identical to the sample 
+for the standard environment except:
 
-***  Google Compute Engine (GCE)
+* The project will be tagged with an App Engine Flexible nature. 
+* app.yaml replaces appengine-web.xml
+* The javac source and target are set to Java 8 
 
-***  Google Container Environment (GKE)
+###  Google Compute Engine (GCE)
+
+###  Google Container Environment (GKE)
 
 ## Load existing projects 
 
