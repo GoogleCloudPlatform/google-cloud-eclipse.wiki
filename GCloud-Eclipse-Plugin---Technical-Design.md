@@ -37,7 +37,7 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 For most interactions with the Google Cloud Platform, the GEP will shell out to the [`gcloud` tool](https://cloud.google.com/sdk/) rather than invoking network services directly. The details are hidden from the user.
 
-`gcloud` will be bundled along with the GEP. 
+The latest version of `gcloud` will be bundled with the GEP. 
 
 
 ## New application wizards
@@ -82,14 +82,22 @@ for the standard environment except:
 
 ## Load existing projects 
 
-If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into 
-Eclipse. 
+If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse in the usual way.
+The project will be tagged with the matching nature (standard, flex, GCE, GKE).
 
 ## Run your web application on your local workstation for manual testing
 
+The run command from `gcloud` is 
 
-## Debug your web application on your local workstation with the Eclipse debugger
+    dev_appserver.py --port 8080 war
 
+This integrates into Eclipse WTP via the com.google.gcp.eclipse.appengine.localserver/gcloud_serverdef.xml file.
+
+WTP provides functionality such as changing the default port and specifying the
+install location of `gcloud`. 
+
+Switching from a run to debug environment is also provided by Eclipse, with no 
+additional work on our part. 
 
 ## Code validations for problems specific to the App Engine Standard environment
 
