@@ -76,10 +76,6 @@ for the standard environment except:
 * app.yaml replaces appengine-web.xml
 * The javac source and target are set to Java 8 
 
-###  Google Compute Engine (GCE)
-
-###  Google Container Environment (GKE)
-
 ## Load existing projects 
 
 If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse in the usual way.
