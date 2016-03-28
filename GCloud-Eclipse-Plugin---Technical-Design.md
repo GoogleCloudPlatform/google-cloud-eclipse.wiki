@@ -108,7 +108,9 @@ Much of this code can be adapted from the existing GPE [google-plugin-for-eclips
 
 ## Authentication and Authorization
 
-The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library.
+The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library
+provides IDE agnostic functionality for authorizing code to deploy, monitor, 
+and manage GCP resources.
 
 GEP launches a browser window inside Eclipse that requests these credentials:
 
@@ -144,7 +146,7 @@ WTP executes these targets at user request.
 
 These targets invoke `gcloud` with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
 
-### Analytics
+## Analytics
 
 When the plugin is first installed, the user is asked to opt in to usage tracking. 
 
