@@ -48,16 +48,22 @@ Each wizard will provide a fully configured, ultra-simple Eclipse project.
 
 These files and directories:
 
-* WEB-INF folder
-* HelloWorldServlet.java that responds only to GET requests with a constant message
-* appengine-web.xml AppEngine configuration file
+* src directory
+    * HelloWorldServlet.java that responds only to GET requests with a constant message
+* test directory
+    * HelloWorldServletTest.java
+* war directory
+    * WEB-INF directory
+        * appengine-web.xml AppEngine configuration file
+        * lib directory containing any jars the servlet requires
+    * index.html with a link that points to the servlet. 
 * web.xml servlet configuration file
-* index.html with a link that points to the servlet. 
+* README file
+* Maven pom.xml file
 
-In addition, servlet.jar will be added to the project classpath.
+In addition, servlet.jar, junit4.jar, and any other required libraries
+not bundled with the JDK will be added to the project classpath.
 The project will be tagged with an App Engine Standard nature. 
-
-The project nature will be set to ????
 
 *** App Engine Flex
 
@@ -110,5 +116,7 @@ outside of Eclipse. In particular,
 
 3. Create a project with  name and ID in the Developer console.
 
-
 ### Deployment Details
+
+Deployment will be managed via ant and shell scripts (i.e. build.xml files) that WTP executes at the relevant times. These scripts will invoke `gcloud`.
+
