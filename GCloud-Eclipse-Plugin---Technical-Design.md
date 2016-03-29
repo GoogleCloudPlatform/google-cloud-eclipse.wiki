@@ -109,19 +109,20 @@ The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library
 provides IDE agnostic functionality for authorizing code to deploy, monitor, 
 and manage GCP resources.
 
-GEP launches a browser window inside Eclipse that requests these credentials:
+GEP delegates this to `[gcloud auth login](https://cloud.google.com/sdk/gcloud/reference/auth/login)`. 
+`gcloud` launches a browser window that requests these credentials:
 
 * Know who you are on Google
 * View your email address
 * View and manage the files in your Google Drive
 * View and manage your applications deployed on Google App Engine
 
-TBD: Two-factor may require us to launch an external browser instead of an internal browser
+Assuming the user consents, the server sends an oAuth 2.0 access token back.
+which `gcloud` on local disk and presents with future deployments.
 
-Assuming the user consents, the server sends an oAuth 2.0 access token to Eclipse.
-Eclipse stores this token on the local disk and presents it with future deployments.
+TBD: if we deploy before authing, does gcloud run this flow automatically? 
 
-TBD: how/where is the token stored? 
+TBD: UI. Where do we put the "login" button/menu item/ etc.?
 
 ## Deploy web application
 
