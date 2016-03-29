@@ -68,7 +68,7 @@ You can exclude particular classes from this validation (e.g. test classes not a
 
 ## Deploy web application
 
-To the deploy the application to the Google Cloud Platform:
+To deploy the application to the Google Cloud Platform:
 
 1. If you have not already done so, enable the environment you wish to deploy to in the [Google Developer Console](https://console.cloud.google.com/). (For instance, deploying to GCE requires turning on billing.)
 
