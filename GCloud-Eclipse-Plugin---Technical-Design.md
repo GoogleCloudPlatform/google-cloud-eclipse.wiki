@@ -119,9 +119,9 @@ GEP launches a browser window inside Eclipse that requests these credentials:
 TBD: Two-factor may require us to launch an external browser instead of an internal browser
 
 Assuming the user consents, the server sends an oAuth 2.0 access token to Eclipse.
-Eclipse stores this token and presents it with future deployments.
+Eclipse stores this token on the local disk and presents it with future deployments.
 
-TBD: how/where are they stored? 
+TBD: how/where is the token stored? 
 
 ## Deploy web application
 
