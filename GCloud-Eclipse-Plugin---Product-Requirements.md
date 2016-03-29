@@ -33,7 +33,7 @@ Create sample applications for all four environments in a few clicks.
 
 5. Fill out the form to supply a Project Name and package. (The remaining defaults are fine for initial local development until you're ready to deploy to the cloud.)
 
-GPE will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
+GPE will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
 
 *TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gradle?*
 
