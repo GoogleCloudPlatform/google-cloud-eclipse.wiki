@@ -109,7 +109,7 @@ The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library
 provides IDE agnostic functionality for authorizing code to deploy, monitor, 
 and manage GCP resources.
 
-GEP delegates this to `[gcloud auth login](https://cloud.google.com/sdk/gcloud/reference/auth/login)`. 
+GEP delegates this to [`gcloud auth login`](https://cloud.google.com/sdk/gcloud/reference/auth/login). 
 `gcloud` launches a browser window that requests these credentials:
 
 * Know who you are on Google
