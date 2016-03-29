@@ -142,7 +142,7 @@ outside of Eclipse. In particular,
 Deployment will be managed via WTP's `org.eclipse.jst.server.generic.antpublisher`. We supply an ant script named `gcp.xml` that contains targets to deploy and undeploy the application. 
 WTP executes these targets at user request. 
 
-These targets invoke `gcloud` with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
+These targets invoke [`gcloud preview app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy) with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
 
 ## Analytics
 
