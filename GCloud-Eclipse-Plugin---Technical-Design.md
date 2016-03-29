@@ -150,8 +150,23 @@ These targets invoke `gcloud` with the correct arguments to locate the user's au
 
 When the plugin is first installed, the user is asked to opt in to usage tracking. 
 
-If and only if they agree, then the plugin will send non-personally identifiable pings
-for usage of various features to the GEP Analytics account.
+If and only if they agree, then the plugin sends non-personally identifiable pings
+for usage of these features to the GEP Analytics account:
+
+* installations
+* uninstalls
+* crashes + associated stack trace
+* deploys 
+* local emulation runs
+
+At no time do we include or send the project ID, the project name,
+the Gaia ID, the username, or any other such personally identifiable information.
+We merely track the total number of events.
+The one thing we track that is not a simple counter are exception stack traces
+from unexpected exceptions.
 
 The Analytics account ID is not stored in the source repository on Github.
 Instead it is supplied when the official artifact is built. 
+
+GEP communicates with Google Analytics via the [Analytics Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/v1/). 
+This is demonstrated in [`AnalyticsPingManager`](https://github.com/GoogleCloudPlatform/google-plugin-for-eclipse/blob/3a70cb0dfbde75d2edbfddb075799f94c55f5582/plugins/com.google.gdt.eclipse.suite.update/src/com/google/gdt/eclipse/suite/update/usage/AnalyticsPingManager.java) in the old plugin.
