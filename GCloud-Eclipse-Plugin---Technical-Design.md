@@ -118,7 +118,7 @@ GEP delegates this to [`gcloud auth login`](https://cloud.google.com/sdk/gcloud/
 * View and manage your applications deployed on Google App Engine
 
 Assuming the user consents, the server sends an oAuth 2.0 access token back.
-which `gcloud` on local disk and presents with future deployments.
+`gcloud` stores it on local disk and presents it with future deployments.
 
 TBD: if we deploy before authing, does gcloud run this flow automatically? 
 
