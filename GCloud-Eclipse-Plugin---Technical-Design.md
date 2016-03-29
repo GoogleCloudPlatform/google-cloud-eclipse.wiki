@@ -144,6 +144,26 @@ WTP executes these targets at user request.
 
 These targets invoke [`gcloud preview app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy) with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
 
+## Wrapping gcloud
+
+Many operations, deployment and authorization in particular, amount to GUI layers over 
+the `gcloud` tool. How exactly we invoke gcloud is an open question. There are three basic approaches we can take:
+
+1. Ad hoc, write each call into the relevant code as we go, mostly through `java.lang.Runtime.exec()`.
+
+2. Hide `gcloud` behind a class or classes that provides a more abstract API. Build this class
+as needed and refactor as we go. 
+
+3. Build on top of the [gcloud maven plugin](https://github.com/GoogleCloudPlatform/app-maven-plugin).
+
+4. Use the [gcloud-java](https://github.com/GoogleCloudPlatform/gcloud-java) library. 
+
+Number 3 isn't ready. Number 1 seems too ugly and brittle. Number 4 seems to be missing 
+features we need, most notably deployment, so I'm inclined to push for option 2. 
+I don't feel that we have a strong enough grasp of the requirements for a Java API for managing GCP resources to design more than that at this point in time. 
+
+As we learn more and refactor, we can consider breaking this piece out into a separate project or perhaps as a contribution to gcloud-java. This requires making sure that dependencies are one-way. That is, our abstraction layer should not depend on eclipse, SWT, and so forth. 
+
 ## Analytics
 
 When the plugin is first installed, the user is asked to opt in to usage tracking. 
