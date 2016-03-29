@@ -99,9 +99,7 @@ additional work on our part.
 GEP will reference a white list of Java classes available in the App Engine Standard environment. 
 It checks that only Google App Engine supported JRE types are used by a CompilationUnit, and no classes are imported from `com.google.appengine.repackaged`.
 
-It will be possible for the user to exclude classes and packages from these checks; e.g. testing packages that are not deployed to the server. 
-
-Much of this code can be adapted from the existing GPE [google-plugin-for-eclipse/plugins/com.google.appengine.eclipse.core/src/com/google/appengine/eclipse/core/validators/java](https://github.com/GoogleCloudPlatform/google-plugin-for-eclipse/tree/8dd5882d9a4fc91878dbafb573c20b1c3c78eb33/plugins/com.google.appengine.eclipse.core)  plugin.
+It will be possible for the user to exclude classes and packages from these checks; e.g. testing packages that are not deployed to the server.
 
 *TBD: canonical whitelist location for programmatic use*
 
