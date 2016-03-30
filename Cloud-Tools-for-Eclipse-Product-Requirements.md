@@ -1,13 +1,13 @@
 **Warning: This project is in the early stages of development. What's described here is where we're going, not where we are today.**
 
-The GCloud Eclipse Plugin (GEP) supports development of Java servlet applications on the Google Cloud Platform (GCP) inside the Eclipse Integrated Development Environment (IDE) version 4.5 and later. It enables you to build web applications and sites that run on top of:
+Cloud Tools for Eclipse (CT4E) is a plugin that supports development of Java servlet applications on the Google Cloud Platform (GCP) inside the Eclipse Integrated Development Environment (IDE) version 4.5 and later. It enables you to build web applications and sites that run on top of:
 
 * App Engine Standard
 * App Engine Flex
 * Google Compute Engine (GCE)
 * Google Container Environment (GKE)
 
-The GCloud Eclipse Plugin depends on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/). For the many parts of web app development that do not differ from one servlet container to the next, e.g. unit testing and code completion, you develop using standard WTP tools. GEP provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
+Cloud Tools for Eclipse depends on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/). For the many parts of web app development that do not differ from one servlet container to the next, e.g. unit testing and code completion, you develop using standard WTP tools. GEP provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
 
 Features include:
 
@@ -33,7 +33,7 @@ Create sample applications for all four environments in a few clicks.
 
 5. Fill out the form to supply a Project Name and package. (The remaining defaults are fine for initial local development until you're ready to deploy to the cloud.)
 
-GPE will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
+CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
 
 *TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gradle?*
 
