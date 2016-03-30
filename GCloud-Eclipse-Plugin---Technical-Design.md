@@ -168,6 +168,9 @@ I don't feel that we have a strong enough grasp of the requirements for a Java A
 
 As we learn more and refactor, we can consider breaking this piece out into a separate project or perhaps as a contribution to gcloud-java. This requires making sure that dependencies are one-way. That is, our abstraction layer should not depend on eclipse, SWT, and so forth. 
 
+*TBD: How do we support progress reporting, especially if the operation takes a while?*
+
+
 ## Analytics
 
 When the plugin is first installed, the user is asked to opt in to usage tracking. 
