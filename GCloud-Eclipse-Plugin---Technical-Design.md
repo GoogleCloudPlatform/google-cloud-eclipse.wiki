@@ -77,7 +77,7 @@ for the standard environment except:
 
 ## Load existing projects 
 
-If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse in the usual way.
+If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse in the usual way ("File > Import > Existing Maven Projects").
 The project will be tagged with the matching nature (standard, flex, GCE, GKE).
 
 ## Run your web application on your local workstation for manual testing
