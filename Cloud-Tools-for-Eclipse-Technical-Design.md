@@ -1,4 +1,4 @@
-The GCloud Eclipse Plugin (GEP) supports development of Java servlet applications on the Google Cloud Platform (GCP) inside the Eclipse Integrated Development Environment (IDE) version 4.5 and later. It enables you to build web applications and sites that run on top of:
+Cloud Tools for Eclipse (C4E) supports development of Java servlet applications on the Google Cloud Platform (GCP) inside the Eclipse Integrated Development Environment (IDE) version 4.5 and later. It enables you to build web applications and sites that run on top of:
 
 * App Engine Standard
 * App Engine Flex
@@ -35,9 +35,9 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 ## GCP integration
 
-For most interactions with the Google Cloud Platform, the GEP will shell out to the [`gcloud` tool](https://cloud.google.com/sdk/) rather than invoking network services directly. The details are hidden from the user.
+For most interactions with the Google Cloud Platform, C4E will shell out to the [`gcloud` tool](https://cloud.google.com/sdk/) rather than invoking network services directly. The details are hidden from the user.
 
-The latest version of `gcloud` will be bundled with the GEP. For simplicity the plugin version will match the version of `gcloud` (currently 94.0). 
+The latest version of `gcloud` will be bundled with C4E. For simplicity the plugin version will match the version of `gcloud` (currently 94.0). 
 
 ## New application wizards
 
@@ -96,7 +96,7 @@ additional work on our part.
 
 ## Code validations for problems specific to the App Engine Standard environment
 
-GEP will reference a white list of Java classes available in the App Engine Standard environment. 
+C4E will reference a white list of Java classes available in the App Engine Standard environment. 
 It checks that only Google App Engine supported JRE types are used by a CompilationUnit, and no classes are imported from `com.google.appengine.repackaged`.
 
 It will be possible for the user to exclude classes and packages from these checks; e.g. testing packages that are not deployed to the server.
@@ -109,7 +109,7 @@ The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library
 provides IDE agnostic functionality for authorizing code to deploy, monitor, 
 and manage GCP resources.
 
-GEP delegates this to [`gcloud auth login`](https://cloud.google.com/sdk/gcloud/reference/auth/login). 
+C4E delegates this to [`gcloud auth login`](https://cloud.google.com/sdk/gcloud/reference/auth/login). 
 `gcloud` launches a browser window that requests these credentials:
 
 * Know who you are on Google
@@ -176,7 +176,7 @@ As we learn more and refactor, we can consider breaking this piece out into a se
 When the plugin is first installed, the user is asked to opt in to usage tracking. 
 
 If and only if they agree, then the plugin sends non-personally identifiable pings
-for usage of these features to the GEP Analytics account:
+for usage of these features to the C4E Analytics account:
 
 * installations
 * uninstalls
@@ -187,11 +187,11 @@ for usage of these features to the GEP Analytics account:
 At no time do we include or send the project ID, the project name,
 the Gaia ID, the username, or any other such personally identifiable information.
 We merely track the total number of events.
-The one thing we track that is not a simple counter are exception stack traces
-from unexpected exceptions.
+The only things we track that are not simple counters are exception stack traces
+from unanticipated exceptions.
 
 The Analytics account ID is not stored in the source repository on Github.
 Instead it is supplied when the official artifact is built. 
 
-GEP communicates with Google Analytics via the [Analytics Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/v1/). 
+C4E communicates with Google Analytics via the [Analytics Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/v1/). 
 This is demonstrated in [`AnalyticsPingManager`](https://github.com/GoogleCloudPlatform/google-plugin-for-eclipse/blob/3a70cb0dfbde75d2edbfddb075799f94c55f5582/plugins/com.google.gdt.eclipse.suite.update/src/com/google/gdt/eclipse/suite/update/usage/AnalyticsPingManager.java) in the old plugin.
