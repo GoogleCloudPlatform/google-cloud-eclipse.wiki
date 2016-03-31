@@ -37,7 +37,7 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 For most interactions with the Google Cloud Platform, C4E will shell out to the [`gcloud` tool](https://cloud.google.com/sdk/) rather than invoking network services directly. The details are hidden from the user.
 
-The latest version of `gcloud` will be bundled with C4E. For simplicity the plugin version will match the version of `gcloud` (currently 94.0). 
+The latest version of `gcloud` will be bundled with C4E. 
 
 ## New application wizards
 
