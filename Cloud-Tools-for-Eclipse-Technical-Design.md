@@ -5,7 +5,13 @@ Cloud Tools for Eclipse (C4E) supports development of Java servlet applications 
 * Google Compute Engine (GCE)
 * Google Container Environment (GKE)
 
-Each of these is a separate [Eclipse Project nature](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_natures.htm).
+Each of these is a separate [Eclipse Project nature](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_natures.htm):
+
+* com.google.cloud.tools.eclipse.natures.appengine_standard
+* com.google.cloud.tools.eclipse.natures.appengine_flex
+* com.google.cloud.tools.eclipse.natures.gce
+* com.google.cloud.tools.eclipse.natures.gke
+
 
 ## Build environment
 
