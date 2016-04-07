@@ -37,7 +37,7 @@ Official plugin releases will be signed by Google and can be installed from Goog
 
 The plugin will be based on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/).
 
-There will be a single *feature* and and multiple *plugins*. Note that here "features" and "plugins" are technical terms that have almost the reverse of their normal meanings. A "feature" is a group of bundled functionality installed as a unit. Each feature contains multiple "plugins" that provide specific functionality such as authorization, deployment, problem reports, etc. 
+There will be a single *feature* and and multiple *plugins*. Note that here "features" and "plugins" are technical terms that have almost the reverse of their normal meanings. A "feature" is a group of bundled functionality installed as a unit. Each feature contains multiple "plugins" (OSGI bundles) that provide specific functionality such as authorization, deployment, problem reports, etc. 
 
 ## GCP integration
 
