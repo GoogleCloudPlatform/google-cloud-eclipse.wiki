@@ -65,11 +65,17 @@ Eclipse launches a local server on your workstation that hosts your application.
 
 Log messages from the server will appear in the Eclipse console.
 
+*TBD* There are two runtimes available (GSF and custom), and you have to choose. We need to reduce this to one. 
+
+*TBD* You need to do a lot of manual configuration is a dialog that pops up. We should be able to autoconfigure all of this and not bother the user.
+
+
+
 ## Debug your web application on your local workstation using the familiar Eclipse debugger
 
 You can set breakpoints in your Java code as with any other Java application.
 
-If instead of **Run As > Web Application** you select **Debug As > Web Application**, then Eclipse will halt execution of the application and open the debugger when the breakpoint is reached.
+If instead of **Run As > Ron on Server** you select **Debug As > Debug on Server**, then Eclipse will halt execution of the application and open the debugger when the breakpoint is reached.
 
 ## Code validations for problems specific to the App Engine Standard environment
 
