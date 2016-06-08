@@ -35,13 +35,13 @@ Create sample applications for all four environments in a few clicks.
 
 CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application. A pom.xml is included with the Maven project. 
 
-_TBD_: [Java and HTML code is missing in the Maven project](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/198).
-_TBD_: [The classpath may not be setup initially causing compile failures.](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/9). To fix this, go to Preferences > Server > Runtime Environments. Select the App Engine runtime and click the Edit button. Click "browse" and select the location of the Cloud SDK on your local system.
+*TBD*: [Java and HTML code is missing in the Maven project](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/198).
+
+*TBD*: [The classpath may not be setup initially causing compile failures.](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/9). To fix this, go to Preferences > Server > Runtime Environments. Select the App Engine runtime and click the Edit button. Click "browse" and select the location of the Cloud SDK on your local system.
 
 ## Load existing projects 
 
-If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into 
-Eclipse. 
+If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse. 
 
 *TBD: Gradle support*
 
