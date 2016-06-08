@@ -27,7 +27,8 @@ Create sample applications for all four environments in a few clicks.
 
 2. Expand the Google Cloud Platform folder icon.
 
-3. Select one of the options. Currently "App Engine Standard Java Project" and "Maven Based App Engine Standard Java Project" are available. TBD: App Engine Flex, Google Compute Engine, and Google Container Engine.
+3. Select one of the options. Currently "App Engine Standard Java Project" and "Maven Based App Engine Standard Java Project" are available. 
+*TBD*: App Engine Flex, Google Compute Engine, and Google Container Engine.
 
 4. Press the Next button.
 
@@ -37,7 +38,7 @@ CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-
 
 *TBD*: [Java and HTML code is missing in the Maven project](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/198).
 
-*TBD*: [The classpath may not be setup initially causing compile failures.](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/9). To fix this, go to Preferences > Server > Runtime Environments. Select the App Engine runtime and click the Edit button. Click "browse" and select the location of the Cloud SDK on your local system.
+*TBD*: [The classpath may not be setup initially causing compile failures.](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/9) To fix this, go to Preferences > Server > Runtime Environments. Select the App Engine runtime and click the Edit button. Click "Browse" and select the location of the Cloud SDK on your local system.
 
 ## Load existing projects 
 
