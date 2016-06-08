@@ -23,17 +23,18 @@ Features include:
 
 Create sample applications for all four environments in a few clicks.
 
-1. File > New > Other...
+1. File > New > Project...
 
-2. Expand the GCloud folder icon.
+2. Expand the Google Cloud Platform folder icon.
 
-3. Select one of the four options. (App Engine Standard, App Engine Flex, Google Compute Engine, or Google Container Engine).
+3. Select one of the options. Currently "App Engine Standard Java Project" and "Maven Based App Engine Standard Java Project" are available. TBD: App Engine Flex, Google Compute Engine, and Google Container Engine.
 
 4. Press the Next button.
 
 5. Fill out the form to supply a Project Name and package. (The remaining defaults are fine for initial local development until you're ready to deploy to the cloud.)
 
-CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application.
+CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application. A pom.xml is included with the Maven project. 
+TBD: Java and HTML code in the Maven project.
 
 *TBD: does this, perhaps optionally, include a maven pom.xml or a Gradle build.gradle?*
 
