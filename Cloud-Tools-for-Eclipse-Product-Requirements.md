@@ -7,7 +7,7 @@ Cloud Tools for Eclipse (CT4E) is a plugin that supports development of Java ser
 * Google Compute Engine (GCE)
 * Google Container Environment (GKE)
 
-Cloud Tools for Eclipse depends on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/). For the many parts of web app development that do not differ from one servlet container to the next, e.g. unit testing and code completion, you develop using standard WTP tools. GEP provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
+Cloud Tools for Eclipse depends on the [Eclipse Web Tools Platform (WTP)](http://www.eclipse.org/webtools/). For the many parts of web app development that do not differ from one servlet container to the next, e.g. unit testing and code completion, you develop using standard WTP tools. CT4E provides additional functionality that's useful specifically for applications hosted on the Google Cloud Platform. 
 
 Features include:
 
@@ -48,9 +48,9 @@ Other projects can be configured manually. (*TBD: how?*)
 
 ## Run your web application on your local workstation for manual testing
 
-When you're ready to try out your new application, select the project in the Eclipse Package Explorer or Project Explorer. From the context menu, select **Run As > Web Application**. 
+When you're ready to try out your new application, select the project in the Eclipse Package Explorer or Project Explorer. From the context menu, select **Run As > Run on Server**. 
 
-Eclipse launches a local server on your workstation that hosts your application. Visit http://localhost:8888/ in any web browser to work with it. 
+Eclipse launches a local server on your workstation that hosts your application. Visit http://localhost:8080/ in any web browser to work with it. 
 
 Log messages from the server will appear in the Eclipse console.
 
