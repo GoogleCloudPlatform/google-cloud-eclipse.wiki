@@ -44,6 +44,15 @@ CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-
 
 If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse. 
 
+1. File > Import
+
+1. Maven > Existing Projects and click "Next" button.
+
+1. Browse to the directory that contains the pom.xml for your project and click "Open".
+
+1. Click Finish.
+
+
 *TBD: Gradle support*
 
 Other projects can be configured manually. (*TBD: how?*)
