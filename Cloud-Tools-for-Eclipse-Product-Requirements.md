@@ -69,13 +69,21 @@ Log messages from the server will appear in the Eclipse console.
 
 *TBD* You need to do a lot of manual configuration is a dialog that pops up. We should be able to autoconfigure all of this and not bother the user.
 
+Or, in a maven based project,
 
+1. Run As > Run Configurations
+2. Maven Build > DevAppServer
+3. Click the Run button
+4. Load http://localhost:8080 in browser.
 
 ## Debug your web application on your local workstation using the familiar Eclipse debugger
 
+
 You can set breakpoints in your Java code as with any other Java application.
 
-If instead of **Run As > Ron on Server** you select **Debug As > Debug on Server**, then Eclipse will halt execution of the application and open the debugger when the breakpoint is reached.
+If instead of **Run As > Run on Server** you select **Debug As > Debug on Server**, then Eclipse will halt execution of the application and open the debugger when the breakpoint is reached.
+
+*TBD* [not yet working with maven](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/225)
 
 ## Code validations for problems specific to the App Engine Standard environment
 
