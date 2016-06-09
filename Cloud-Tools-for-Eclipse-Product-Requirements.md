@@ -67,9 +67,9 @@ Log messages from the server will appear in the Eclipse console.
 
 *TBD* There are two runtimes available (GSF aka Gloud based App Engine Server and custom aka App Engine Standard), and you have to choose. We need to reduce this to one.
 
-To run your application using the App Engine Standard runtime, once you select **Run As > Run on Server** the **Run on Server** wizard opens. There you can create a new App Engine Standard runtime or use an existing one. To create a new App Engine Standard runtime, you select the **Manually define a new server** radio button and in the **Select the server type:** list, select the **App Engine Standard** option and click **Next**. Now you can define your new server by selecting the Cloud SDK directory and then click **Finish**.
-
-To run your application on an existing App Engine Standard runtime, you select the **Choose an existing server** option in the **Run on Server** wizard and select an instance of the App Engine Standard server you would like to use and click **Next**. Then you can move the resources to the server and click **Finish**. 
+To run your application using the App Engine Standard runtime, once you select **Run As > Run on Server** the **Run on Server** wizard opens. There you can create a new App Engine Standard runtime or use an existing one. *(This does not work yet)*
+* To create a new App Engine Standard runtime, you select the **Manually define a new server** radio button and in the **Select the server type:** list, select the **App Engine Standard** option and click **Next**. Now you can define your new server by selecting the Cloud SDK directory and then click **Finish**.
+* To run your application on an existing App Engine Standard runtime, you select the **Choose an existing server** option in the **Run on Server** wizard and select an instance of the App Engine Standard server you would like to use and click **Next**. Then you can move the resources to the server and click **Finish**. 
 
 *TBD* You need to do a lot of manual configuration is a dialog that pops up. We should be able to autoconfigure all of this and not bother the user.
 
