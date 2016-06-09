@@ -41,9 +41,9 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 ## GCP integration
 
-For most interactions with the Google Cloud Platform, C4E will shell out to the [`gcloud` tool](https://cloud.google.com/sdk/) rather than invoking network services directly. The details are hidden from the user.
+For most interactions with the Google Cloud Platform, C4E will rely on the [app-tools-lib-for-java](https://github.com/GoogleCloudPlatform/app-tools-lib-for-java) rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/) The details are hidden from the user.
 
-The latest version of `gcloud` will be bundled with C4E. 
+The latest version of `gcloud` will eventually be bundled with C4E. 
 
 ## New application wizards
 
@@ -60,9 +60,9 @@ The wizard generates a new project containing these files and directories:
 * war directory
     * WEB-INF directory
         * appengine-web.xml AppEngine configuration file
+        * web.xml servlet configuration file
         * lib directory containing any jars the servlet requires
     * index.html with a link that points to the servlet. 
-* web.xml servlet configuration file
 * README file
 * Maven pom.xml file
 
@@ -86,7 +86,16 @@ for the standard environment except:
 If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse in the usual way ("File > Import > Existing Maven Projects").
 The project will be tagged with the matching nature (standard, flex, GCE, GKE).
 
-## Run your web application on your local workstation for manual testing
+## Run and debug your web application on your local workstation for manual testing
+
+Four options:
+
+1. Generic Server Framework (GSF) based runtime 
+2. Custom runtime from scratch (see the Jetty runtime for details)
+3. Move the old GPE runtime forward
+4. Don't use WTP runtimes and servers. Add new menu items and shell out to dev_appserver via app-tools_lib_for_java
+
+*TBD*: pick one
 
 The run command from `gcloud` is 
 
@@ -109,6 +118,8 @@ It will be possible for the user to exclude classes and packages from these chec
 
 *TBD: canonical whitelist location for programmatic use*
 
+Configuration files (e.g. appengine-web.xml, web.xml, etc.) will be scanned for assorted problems.
+
 ## Authentication and Authorization
 
 The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library
@@ -124,11 +135,11 @@ C4E delegates this to [`gcloud auth login`](https://cloud.google.com/sdk/gcloud/
 * View and manage your applications deployed on Google App Engine
 
 Assuming the user consents, the server sends an oAuth 2.0 access token back.
-`gcloud` stores it on local disk and presents it with future deployments.
+`gcloud` stores the token on local disk and presents it with future deployments.
 
-TBD: if we deploy before authing, does gcloud run this flow automatically? 
+*TBD: if we deploy before authing, does gcloud run this flow automatically?*
 
-TBD: UI. Where do we put the "login" button/menu item/ etc.?
+*TBD: UI. Where do we put the "login" button/menu item/ etc.?*
 
 ## Deploy web application
 
@@ -154,29 +165,6 @@ These targets will then invoke `gcloud preview app deploy`. Here we run into a p
 `app.yaml` from our appengine-web.xml file. The maven gcloud plugin has 
 [code for doing this](https://github.com/GoogleCloudPlatform/gcloud-maven-plugin/blob/85b6b6143a1a1378bfb824d32385fdc214cd55a9/src/main/java/com/google/appengine/gcloudapp/GCloudAppStage.java) we can imitate. 
 
-## Wrapping gcloud
-
-Many operations, deployment and authorization in particular, amount to GUI layers over 
-the `gcloud` tool. How exactly we invoke gcloud is an open question. There are three basic approaches we can take:
-
-1. Ad hoc, write each call into the relevant code as we go, mostly through `java.lang.Runtime.exec()`.
-
-2. Hide `gcloud` behind a class or classes that provides a more abstract API. Build this class
-as needed and refactor as we go. 
-
-3. Build on top of the [gcloud maven plugin](https://github.com/GoogleCloudPlatform/app-maven-plugin).
-
-4. Use the [gcloud-java](https://github.com/GoogleCloudPlatform/gcloud-java) library. 
-
-Number 3 isn't ready. Number 1 seems too ugly and brittle. Number 4 seems to be missing 
-features we need, most notably deployment, so I'm inclined to push for option 2. 
-I don't feel that we have a strong enough grasp of the requirements for a Java API for managing GCP resources to design more than that at this point in time. 
-
-As we learn more and refactor, we can consider breaking this piece out into a separate project or perhaps as a contribution to gcloud-java. This requires making sure that dependencies are one-way. That is, our abstraction layer should not depend on eclipse, SWT, and so forth. 
-
-*TBD: How do we support progress reporting, especially if the operation takes a while?*
-
-
 ## Analytics
 
 When the plugin is first installed, the user is asked to opt in to usage tracking. 
@@ -189,11 +177,12 @@ for usage of these features to the C4E Analytics account:
 * crashes + associated stack trace
 * deploys 
 * local emulation runs
+* a random UUID that is uniquely tied to the install
 
 At no time do we include or send the project ID, the project name,
 the Gaia ID, the username, or any other such personally identifiable information.
 We merely track the total number of events.
-The only things we track that are not simple counters are exception stack traces
+The only things we track that are not simple counters or arbitrary UUIds are exception stack traces
 from unanticipated exceptions.
 
 The Analytics account ID is not stored in the source repository on Github.
