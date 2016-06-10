@@ -38,8 +38,6 @@ CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-
 
 *TBD*: [Java and HTML code is missing in the Maven project](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/198).
 
-*TBD*: [The classpath may not be setup initially causing compile failures.](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/9) To fix this, go to Preferences > Server > Runtime Environments. Select the App Engine runtime and click the Edit button. Click "Browse" and select the location of the Cloud SDK on your local system. Click Finish. Click Close, and give the project a minute or two to rebuild. 
-
 ## Load existing projects 
 
 If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse. 
