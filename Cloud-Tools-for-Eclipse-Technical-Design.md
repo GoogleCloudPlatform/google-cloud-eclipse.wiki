@@ -45,10 +45,15 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 For most interactions with the Google Cloud Platform, C4E will rely on the [app-tools-lib-for-java](https://github.com/GoogleCloudPlatform/app-tools-lib-for-java) library rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/). The details are hidden from the user.
 
-The user needs to manually install  `gcloud` on their local system,
+The user needs to manually install `gcloud` on their local system,
 and possibly tell Eclipse where to find it (if it's not in one of several common locations).
 Eventually, we may bundle the latest version of `gcloud` into C4E; but this
-will likely not happen for 1.0.
+will likely not happen for 1.0. Initially we assume there is exactly one version of the Cloud SDK installed that applies across an Eclipse workspace.
+
+(If the user has multiple workspaces, they can specify different cloud SDK locations in each.
+They can also update the cloud SDK location in a given workspace as an Eclipse preference.
+However multiple projects in a workspace at the same time all use the same version of the 
+Cloud SDK.) 
 
 ## New application wizards
 
@@ -77,6 +82,8 @@ servlet-api.jar and jsp-api.jar, to the classpath of the project.
 The project will be tagged with an App Engine Standard facet. 
 This facet supplies AppEngine specific libraries such as appengine-tools-api.jar
 to the classpath. 
+
+Both groups of libraries are shipped and installed locally with the Cloud SDK. 
 
 The project is set to build with Java 7 (the latest version supported
 by App Engine Standard).
@@ -121,13 +128,12 @@ The project will be tagged with the matching facet (standard, flex, GCE, GKE).
 ## Run and debug your web application on your local workstation for manual testing
 
 We will build a WTP runtime in the com.google.cloud.tools.eclipse.appengine.localserver package. 
-This runtime relies on dev_appserver via app-tools-lib-for-java ands is launched in the usual way for a WTP server. (Select Project in Project Explorer and then choose Run As > Run On Server from the context menu).
-
-WTP provides functionality such as changing the default port and specifying the
-install location of `gcloud`. 
+This runtime relies on dev_appserver via app-tools-lib-for-java and is launched in the usual way for a WTP server. (Select Project in Project Explorer and then choose Run As > Run On Server from the context menu).
 
 Switching from a run to debug environment is also provided by Eclipse, with no 
 additional work on our part. 
+
+Individual servers, that is instances of a runtime, are each configured with ports, host names, and so forth. 
 
 ## Code validations for problems specific to the App Engine Standard environment
 
