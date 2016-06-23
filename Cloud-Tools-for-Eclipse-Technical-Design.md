@@ -5,12 +5,14 @@ Cloud Tools for Eclipse (C4E) supports development of Java servlet applications 
 * Google Compute Engine (GCE)
 * Google Container Environment (GKE)
 
-Each of these is a separate [Eclipse Project nature](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_natures.htm):
+Each of these is a separate [Eclipse WTP facet](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_natures.htm):
 
-* com.google.cloud.tools.eclipse.natures.appengine_standard
-* com.google.cloud.tools.eclipse.natures.appengine_flex
-* com.google.cloud.tools.eclipse.natures.gce
-* com.google.cloud.tools.eclipse.natures.gke
+* com.google.cloud.tools.eclipse.facets.appengine_standard
+* com.google.cloud.tools.eclipse.facets.appengine_flex
+* com.google.cloud.tools.eclipse.facets.gce
+* com.google.cloud.tools.eclipse.facets.gke
+
+_FYI, code is not up to date with this and only defines a single appengine facet. We need to modify it along these lines._
 
 
 ## Build environment
@@ -41,9 +43,12 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 ## GCP integration
 
-For most interactions with the Google Cloud Platform, C4E will rely on the [app-tools-lib-for-java](https://github.com/GoogleCloudPlatform/app-tools-lib-for-java) rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/) The details are hidden from the user.
+For most interactions with the Google Cloud Platform, C4E will rely on the [app-tools-lib-for-java](https://github.com/GoogleCloudPlatform/app-tools-lib-for-java) library rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/). The details are hidden from the user.
 
-The latest version of `gcloud` will eventually be bundled with C4E. 
+The user needs to manually install  `gcloud` on their local system,
+and possibly tell Eclipse where to find it (if it's not in one of several common locations).
+Eventually, we may bundle the latest version of `gcloud` into C4E; but this
+will likely not happen for 1.0.
 
 ## New application wizards
 
@@ -66,9 +71,14 @@ The wizard generates a new project containing these files and directories:
 * README file
 * Maven pom.xml file
 
-In addition, servlet.jar, junit4.jar, and any other required libraries
-not bundled with the JDK will be added to the project classpath.
-The project will be tagged with an App Engine Standard nature. 
+The project will be associated with a WTP runtime that runs 
+devappserver, and supplies general Java libraries, in particular 
+servlet-api.jar and jsp-api.jar, to the classpath of the project. 
+
+The project will be tagged with an App Engine Standard facet. 
+This facet supplies AppEngine specific libraries such as appengine-tools-api.jar
+to the classpath. 
+
 The project is set to build with Java 7 (the latest version supported
 by App Engine Standard).
 
@@ -84,24 +94,12 @@ for the standard environment except:
 ## Load existing projects 
 
 If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse in the usual way ("File > Import > Existing Maven Projects").
-The project will be tagged with the matching nature (standard, flex, GCE, GKE).
+The project will be tagged with the matching facet (standard, flex, GCE, GKE).
 
 ## Run and debug your web application on your local workstation for manual testing
 
-Four options:
-
-1. Generic Server Framework (GSF) based runtime 
-2. Custom runtime from scratch (see the Jetty runtime for details)
-3. Move the old GPE runtime forward
-4. Don't use WTP runtimes and servers. Add new menu items and shell out to dev_appserver via app-tools_lib_for_java
-
-*TBD*: pick one
-
-The run command from `gcloud` is 
-
-    dev_appserver.py --port 8080 war
-
-This integrates into Eclipse WTP via the com.google.gcp.eclipse.appengine.localserver/gcloud_serverdef.xml file.
+We will build a WTP runtime in the com.google.cloud.tools.eclipse.appengine.localserver package. 
+This runtime relies on dev_appserver via app-tools-lib-for-java ands is launched in the usual way for a WTP server. (Select Project in Project Explorer and then choose Run As > Run On Server from the context menu).
 
 WTP provides functionality such as changing the default port and specifying the
 install location of `gcloud`. 
@@ -152,7 +150,7 @@ outside of Eclipse. In particular,
 
 2. Billing should be turned on. (Required for GCE, GKE, and App Engine Flex).
 
-3. Create a project with  name and ID in the Developer console.
+3. Create a project with name and ID in the Developer console.
 
 ### Deployment Details
 
