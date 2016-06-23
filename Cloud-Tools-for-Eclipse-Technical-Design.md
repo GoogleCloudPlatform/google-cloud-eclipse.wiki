@@ -69,7 +69,6 @@ The wizard generates a new project containing these files and directories:
         * lib directory containing any jars the servlet requires
     * index.html with a link that points to the servlet. 
 * README file
-* Maven pom.xml file
 
 The project will be associated with a WTP runtime that runs 
 devappserver, and supplies general Java libraries, in particular 
@@ -78,6 +77,29 @@ servlet-api.jar and jsp-api.jar, to the classpath of the project.
 The project will be tagged with an App Engine Standard facet. 
 This facet supplies AppEngine specific libraries such as appengine-tools-api.jar
 to the classpath. 
+
+The project is set to build with Java 7 (the latest version supported
+by App Engine Standard).
+
+
+### Maven based App Engine Standard
+
+The wizard generates a new project containing these files and directories:
+
+* src directory
+    * HelloWorldServlet.java that responds only to GET requests with a constant message
+* test directory
+    * HelloWorldServletTest.java
+* war directory
+    * WEB-INF directory
+        * appengine-web.xml AppEngine configuration file
+        * web.xml servlet configuration file
+        * lib directory containing any jars the servlet requires
+    * index.html with a link that points to the servlet. 
+* README file
+* Maven pom.xml file
+
+All classes will be loaded from maven central. 
 
 The project is set to build with Java 7 (the latest version supported
 by App Engine Standard).
