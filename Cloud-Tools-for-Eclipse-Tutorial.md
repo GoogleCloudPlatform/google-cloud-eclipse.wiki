@@ -24,12 +24,25 @@ try editing HelloAppEngine.java inside src/main/java so that it generates HTML i
 
 ## Run the Project Locally
 
+Cloud Tools for Eclipse uses the standard Eclipse Web Tools Project flow. 
+If you're familiar with that, you just need to use the 
+"App Engine Standard (Custom)" server type.
+
 1. Select the project in the Project Explorer or Package Explorer.
 2. Open the context menu. (Right click or Ctrl-click)
+3. Select Run As > Run on Server
+4. Select Manually define a new server.
+5. For server type, pick Google > App Engine Standard (Custom) 
+6. Click Next.
+7. Click Finish.
+8. Log messages will appear in the console as the server starts up. 
+9. Open a browser and navigate to [http://localhost:8080](http://localhost:8080). You'll see a static HTML page with a link to the servlet.
+
+Note: Eventually there will be a single App Engine Standard server type here and "App Engine Standard (Custom)" and "App Engine Standard (app-tools-lib-fpr-java)" will go away. 
 
 ## Debug the Project Locally
 
-Same as above, just select 
+Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server should stop at any breakpoints you've set. 
 
 ## Deploy the Project to App Engine
 
