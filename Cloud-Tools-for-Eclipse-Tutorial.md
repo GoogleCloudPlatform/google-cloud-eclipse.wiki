@@ -55,12 +55,11 @@ If you're familiar with that, you just need to use the
 7. Log messages will appear in the console as the server starts up. 
 8. Open a browser and navigate to [http://localhost:8080](http://localhost:8080). You'll see a static HTML page with a link to the servlet.
 
-
-
+    [[images/helloappengine.png]]
 
 ## Debug the Project Locally
 
-Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server should stop at any breakpoints you've set. 
+Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
 ## Deploy the Project to App Engine
 
