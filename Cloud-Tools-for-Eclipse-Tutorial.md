@@ -13,7 +13,7 @@
 
 [[images/addrepository.png]]
 
-## Create a New Project
+## Create a New App Engine Project
 
 1. File > New > Project...
 
