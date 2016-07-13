@@ -11,6 +11,8 @@
 9. Accept the license agreement.
 10. Click Finish.
 
+[[images/addrepository.png]]
+
 ## Create a New Project
 
 1. File > New > Project...
