@@ -16,6 +16,9 @@
 ## Create a New Project
 
 1. File > New > Project...
+
+    [[images/newproject.png]]
+
 2. In the filter box type "goo"
 3. You should see two wizards, "Google App Engine Java Standard Project" and "Maven-based Google App Engine Java Standard Project". Select the first and click Next.
 4. Type a name for the project and (optionally) a Java package.
