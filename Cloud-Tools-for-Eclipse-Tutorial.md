@@ -11,11 +11,19 @@
 9. Accept the license agreement.
 10. Click Finish.
 
+[[images/addrepository.png]]
+
 ## Create a New Project
 
 1. File > New > Project...
+
+    [[images/newproject.png]]
+
 2. In the filter box type "goo"
 3. You should see two wizards, "Google App Engine Java Standard Project" and "Maven-based Google App Engine Java Standard Project". Select the first and click Next.
+
+    [[images/selectawizard.png]]
+
 4. Type a name for the project and (optionally) a Java package.
 5. Click Finish. 
 
@@ -31,14 +39,24 @@ If you're familiar with that, you just need to use the
 1. Select the project in the Project Explorer or Package Explorer.
 2. Open the context menu. (Right click or Ctrl-click)
 3. Select Run As > Run on Server
+
+    [[images/runasrunonserver.png]]
+
 4. Select Manually define a new server.
 5. For server type, pick Google > App Engine Standard (Custom) 
-6. Click Next.
-7. Click Finish.
-8. Log messages will appear in the console as the server starts up. 
-9. Open a browser and navigate to [http://localhost:8080](http://localhost:8080). You'll see a static HTML page with a link to the servlet.
 
-Note: Eventually there will be a single App Engine Standard server type here and "App Engine Standard (Custom)" and "App Engine Standard (app-tools-lib-fpr-java)" will go away. 
+    [[images/runonserver.png]]
+
+    Note: Eventually there will be a single App Engine Standard server type here,
+    and "App Engine Standard (Custom)" and "App Engine Standard (app-tools-lib-fpr-java)" 
+    will go away. 
+
+6. Click Finish.
+7. Log messages will appear in the console as the server starts up. 
+8. Open a browser and navigate to [http://localhost:8080](http://localhost:8080). You'll see a static HTML page with a link to the servlet.
+
+
+
 
 ## Debug the Project Locally
 
