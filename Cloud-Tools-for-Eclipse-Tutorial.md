@@ -20,7 +20,7 @@
     [[images/newproject.png]]
 
 2. In the filter box type "goo"
-3. You should see two wizards, "Google App Engine Java Standard Project" and "Maven-based Google App Engine Java Standard Project". Select the first and click Next.
+3. You should see two wizards, "Google App Engine Standard Java Project" and "Maven-based Google App Engine Standard Java Project". Select the first and click Next.
 
     [[images/selectawizard.png]]
 
