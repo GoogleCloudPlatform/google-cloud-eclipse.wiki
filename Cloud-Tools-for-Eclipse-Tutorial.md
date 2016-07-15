@@ -3,7 +3,7 @@
 0. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). 
 0. If not previously installed, install the app-engine-java components into the gcloud SDK:
     `$ gcloud components install app-engine-java`
-1. Launch Eclipse 4.5 or later.
+1. Launch the [Eclipse IDE for Java EE Developers 4.5](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2) or later.
 2. Help > Install New Software...
 3. Click Add
 4. Paste the URL of the update site (available on request) into the Location field. 
