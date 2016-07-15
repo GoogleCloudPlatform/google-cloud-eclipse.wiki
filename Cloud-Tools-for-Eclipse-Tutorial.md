@@ -2,7 +2,7 @@
 
 0. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). 
 0. If not previously installed, install the app-engine-java components into the gcloud SDK:
-    $ gcloud components install app-engine-java
+    `$ gcloud components install app-engine-java
 1. Launch Eclipse 4.5 or later.
 2. Help > Install New Software...
 3. Click Add
