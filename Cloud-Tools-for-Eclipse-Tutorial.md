@@ -36,11 +36,11 @@ try editing HelloAppEngine.java inside src/main/java so that it generates HTML i
 If instead you choose to create a new Maven-based Google App Engine Standard Project, 
 the flow is much the same. However, you'll need to type a Maven group ID and artifact ID:
 
-    [[images/mavenbasedappenginestandard.png]]
+[[images/mavenbasedappenginestandard.png]]
 
 Then you'll be asked to pick from one of several maven archetypes:
 
-    [[images/selectarchetype.png]]
+[[images/selectarchetype.png]]
 
 
 The classpath will be setup to build and run with Maven instead of the Eclipse Java builder.
