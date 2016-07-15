@@ -1,5 +1,6 @@
 ## Install the Plug-in
 
+0. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). 
 1. Launch Eclipse 4.5 or later.
 2. Help > Install New Software...
 3. Click Add
