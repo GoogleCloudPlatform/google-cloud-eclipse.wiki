@@ -1,6 +1,9 @@
 ## Install the Plug-in
 
-1. Launch Eclipse 4.5 or later.
+0. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). 
+0. If not previously installed, install the app-engine-java components into the gcloud SDK:
+    `$ gcloud components install app-engine-java`
+1. Launch the [Eclipse IDE for Java EE Developers 4.5](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2) or later.
 2. Help > Install New Software...
 3. Click Add
 4. Paste the URL of the update site (available on request) into the Location field. 
@@ -13,14 +16,14 @@
 
 [[images/addrepository.png]]
 
-## Create a New Project
+## Create a New App Engine Project
 
 1. File > New > Project...
 
     [[images/newproject.png]]
 
 2. In the filter box type "goo"
-3. You should see two wizards, "Google App Engine Java Standard Project" and "Maven-based Google App Engine Java Standard Project". Select the first and click Next.
+3. You should see two wizards, "Google App Engine Standard Java Project" and "Maven-based Google App Engine Standard Java Project". Select the first and click Next.
 
     [[images/selectawizard.png]]
 
@@ -29,6 +32,10 @@
 
 A project is created inside Eclipse which can be edited in the usual way. For example, 
 try editing HelloAppEngine.java inside src/main/java so that it generates HTML instead of plain text. 
+
+If instead you choose to create a new Maven based Google App Engine Project, 
+the flow is much the same. However, you'll need to type a Maven group ID and artifact ID,
+and the classpath will be setup to build and run with Maven instead of the Eclipse Java builder.
 
 ## Run the Project Locally
 
@@ -55,14 +62,14 @@ If you're familiar with that, you just need to use the
 7. Log messages will appear in the console as the server starts up. 
 8. Open a browser and navigate to [http://localhost:8080](http://localhost:8080). You'll see a static HTML page with a link to the servlet.
 
-
-
+    [[images/helloappengine.png]]
 
 ## Debug the Project Locally
 
-Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server should stop at any breakpoints you've set. 
+Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
 ## Deploy the Project to App Engine
 
-In development, not yet complete
+Deployment from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/milestone/4) and not yet functional in the current release.
 
+You can deploy your project from the command line using [`gcloud preview app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy). 
