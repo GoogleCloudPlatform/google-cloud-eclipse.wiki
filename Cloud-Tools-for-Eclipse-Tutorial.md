@@ -80,4 +80,4 @@ Same as above, just select Debug As > Debug on Server instead of Run As > Run on
 
 Deployment from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/milestone/4) and not yet functional in the current release.
 
-You can deploy your project from the command line using [`gcloud preview app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy). 
+You can deploy Maven projects from the command line using the App Engine Maven Plugin (https://cloud.google.com/appengine/docs/java/tools/maven).
