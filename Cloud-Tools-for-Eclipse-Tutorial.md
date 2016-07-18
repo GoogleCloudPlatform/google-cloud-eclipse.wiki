@@ -33,6 +33,8 @@
 A project is created inside Eclipse which can be edited in the usual way. For example, 
 try editing HelloAppEngine.java inside src/main/java so that it generates HTML instead of plain text. 
 
+### Maven Project Creation Flow
+
   If instead you choose to create a new Maven-based Google App Engine Standard Project, 
   the flow is much the same. However, you'll need to type a Maven group ID and artifact ID:
 
