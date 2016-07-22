@@ -33,9 +33,19 @@
 A project is created inside Eclipse which can be edited in the usual way. For example, 
 try editing HelloAppEngine.java inside src/main/java so that it generates HTML instead of plain text. 
 
-If instead you choose to create a new Maven based Google App Engine Project, 
-the flow is much the same. However, you'll need to type a Maven group ID and artifact ID,
-and the classpath will be setup to build and run with Maven instead of the Eclipse Java builder.
+### Maven Project Creation Flow
+
+  If instead you choose to create a new Maven-based Google App Engine Standard Project, 
+  the flow is much the same. However, you'll need to type a Maven group ID and artifact ID:
+
+  [[images/mavenbasedappenginestandard.png]]
+
+  Then you'll be asked to pick from one of several maven archetypes:
+
+  [[images/selectarchetype.png]]
+
+
+   The classpath will be setup to build and run with Maven instead of the Eclipse Java builder.
 
 ## Run the Project Locally
 
@@ -50,13 +60,9 @@ If you're familiar with that, you just need to use the
     [[images/runasrunonserver.png]]
 
 4. Select Manually define a new server.
-5. For server type, pick Google > App Engine Standard (Custom) 
+5. For server type, pick Google > App Engine Standard
 
     [[images/runonserver.png]]
-
-    Note: Eventually there will be a single App Engine Standard server type here,
-    and "App Engine Standard (Custom)" and "App Engine Standard (app-tools-lib-fpr-java)" 
-    will go away. 
 
 6. Click Finish.
 7. Log messages will appear in the console as the server starts up. 
@@ -68,8 +74,12 @@ If you're familiar with that, you just need to use the
 
 Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
+## Sign In to Google
+
+Login from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/397) and only minimally functional in the current release.
+
 ## Deploy the Project to App Engine
 
-Deployment from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/milestone/4) and not yet functional in the current release.
+Deployment from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/milestone/4) and only minimally functional in the current release.
 
-You can deploy your project from the command line using [`gcloud preview app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy). 
+You can deploy Maven projects from the command line using the App Engine Maven Plugin (https://cloud.google.com/appengine/docs/java/tools/maven).
