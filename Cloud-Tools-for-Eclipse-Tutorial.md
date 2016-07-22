@@ -60,13 +60,9 @@ If you're familiar with that, you just need to use the
     [[images/runasrunonserver.png]]
 
 4. Select Manually define a new server.
-5. For server type, pick Google > App Engine Standard (Custom) 
+5. For server type, pick Google > App Engine Standard
 
     [[images/runonserver.png]]
-
-    Note: Eventually there will be a single App Engine Standard server type here,
-    and "App Engine Standard (Custom)" and "App Engine Standard (app-tools-lib-fpr-java)" 
-    will go away. 
 
 6. Click Finish.
 7. Log messages will appear in the console as the server starts up. 
@@ -78,8 +74,12 @@ If you're familiar with that, you just need to use the
 
 Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
+## Sign In to Google
+
+Login from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/397) and only minimally functional in the current release.
+
 ## Deploy the Project to App Engine
 
-Deployment from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/milestone/4) and not yet functional in the current release.
+Deployment from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/milestone/4) and only minimally functional in the current release.
 
 You can deploy Maven projects from the command line using the App Engine Maven Plugin (https://cloud.google.com/appengine/docs/java/tools/maven).
