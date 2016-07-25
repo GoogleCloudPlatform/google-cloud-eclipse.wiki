@@ -148,16 +148,18 @@ Configuration files (e.g. appengine-web.xml, web.xml, etc.) will be scanned for 
 
 ## Authentication and Authorization
 
-C4E delegates this to [`gcloud auth login`](https://cloud.google.com/sdk/gcloud/reference/auth/login). 
-`gcloud` launches a browser window that requests these credentials:
+C4E launches a built-in browser where users can log in and consent to granting certain access permissions to C4E. For now, C4E asks for the following permissions:
 
 * Know who you are on Google
 * View your email address
-* View and manage the files in your Google Drive
-* View and manage your applications deployed on Google App Engine
+* View and manage your data across Google Cloud Platform services
 
-Assuming the user consents, the server sends an oAuth 2.0 access token back.
-`gcloud` stores the token on local disk and presents it with future deployments.
+Assuming the user consents, the server sends an OAuth 2.0 access token back.
+C4E stores the token on a temporary stash and presents it when necessary, e.g., with future App Engine deployments.
+
+### Additional Release Step to Enable Login
+
+Login requires supplying an OAuth client ID and its associated client secret that identify a client product. We have created these ID and secret in the `Cloud Tools for Eclipse` GCP project. (Navigate to `API Manager` > `Credentials`.) The actual values are not hard-coded in our code-base and thus should be injected when building a release as described in [README.md](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/blob/master/README.md).
 
 *TBD: if we deploy before authing, does gcloud run this flow automatically?*
 
