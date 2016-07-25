@@ -161,12 +161,12 @@ C4E stores the token on a temporary stash and presents it when necessary, e.g., 
 
 Login requires supplying an OAuth client ID and its associated client secret that identify a client product. We have created these ID and secret in the `Cloud Tools for Eclipse` GCP project. (Navigate to `API Manager` > `Credentials`.) The actual values are not hard-coded in our code-base and thus should be injected when building a release as described in [README.md](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/blob/master/README.md).
 
-*TBD: if we deploy before authing, does gcloud run this flow automatically?*
+*TBD: if we deploy before authing, should we simply fail or present a login screen?*
 
 *TBD: UI. Where do we put the "login" button/menu item/ etc.?*
 
 *TBD: Should we switch to use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library? The library provides IDE agnostic functionality for authorizing code to deploy, monitor, 
-and manage GCP resources.
+and manage GCP resources.*
 
 ## Deploy web application
 
