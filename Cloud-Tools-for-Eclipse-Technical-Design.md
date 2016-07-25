@@ -148,10 +148,6 @@ Configuration files (e.g. appengine-web.xml, web.xml, etc.) will be scanned for 
 
 ## Authentication and Authorization
 
-The [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library
-provides IDE agnostic functionality for authorizing code to deploy, monitor, 
-and manage GCP resources.
-
 C4E delegates this to [`gcloud auth login`](https://cloud.google.com/sdk/gcloud/reference/auth/login). 
 `gcloud` launches a browser window that requests these credentials:
 
@@ -166,6 +162,9 @@ Assuming the user consents, the server sends an oAuth 2.0 access token back.
 *TBD: if we deploy before authing, does gcloud run this flow automatically?*
 
 *TBD: UI. Where do we put the "login" button/menu item/ etc.?*
+
+*TBD: Should we switch to use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library? The library provides IDE agnostic functionality for authorizing code to deploy, monitor, 
+and manage GCP resources.
 
 ## Deploy web application
 
