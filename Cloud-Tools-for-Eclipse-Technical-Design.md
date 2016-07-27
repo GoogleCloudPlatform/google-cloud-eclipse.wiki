@@ -154,9 +154,9 @@ C4E launches a built-in browser where users can log in and consent to granting c
 
 For the entire list of available Google API scopes, see [here](https://developers.google.com/identity/protocols/googlescopes).
 
-| Scope | API  | Description |
-| ----- | ---- | ----------- |
-| `https://www.googleapis.com/auth/cloud-platform` | [Google App Engine Admin API](https://cloud.google.com/appengine/docs/admin-api/) | View and manage your data across Google Cloud Platform services |
+| Scope | Description | APIs |
+| ----- | ----------- | ---- |
+| `https://www.googleapis.com/auth/cloud-platform` | View and manage your data across Google Cloud Platform services | [Enables multiple APIs](https://developers.google.com/identity/protocols/googlescopes) |
 
 ### Additional Release Step to Enable Login
 
