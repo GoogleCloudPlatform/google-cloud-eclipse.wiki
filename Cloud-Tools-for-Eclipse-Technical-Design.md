@@ -148,14 +148,15 @@ Configuration files (e.g. appengine-web.xml, web.xml, etc.) will be scanned for 
 
 ## Authentication and Authorization
 
-C4E launches a built-in browser where users can log in and consent to granting certain access permissions to C4E. For now, C4E asks for the following permissions:
+C4E launches a built-in browser where users can log in and consent to granting certain access permissions to C4E. Assuming the user consents, the server sends an OAuth 2.0 access token back. C4E stores the token on a temporary stash and presents it when necessary, e.g., with future App Engine deployments.
 
-* Know who you are on Google
-* View your email address
-* View and manage your data across Google Cloud Platform services
+### OAuth 2.0 Scopes Requested
 
-Assuming the user consents, the server sends an OAuth 2.0 access token back.
-C4E stores the token on a temporary stash and presents it when necessary, e.g., with future App Engine deployments.
+For the entire list of available Google API scopes, see [here](https://developers.google.com/identity/protocols/googlescopes).
+
+| Scope | API  | Description |
+| ----- | ---- | ----------- |
+| `https://www.googleapis.com/auth/cloud-platform` | [Google App Engine Admin API](https://cloud.google.com/appengine/docs/admin-api/) | View and manage your data across Google Cloud Platform services |
 
 ### Additional Release Step to Enable Login
 
