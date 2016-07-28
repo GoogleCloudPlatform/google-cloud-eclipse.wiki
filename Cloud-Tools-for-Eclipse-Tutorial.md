@@ -83,8 +83,27 @@ Login from within Eclipse is in [active development](https://github.com/GoogleCl
 
 Deployment from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/milestone/4).
 
-To be able to deploy your project to App Engine Standard, you need to be authenticated using [gcloud](https://cloud.google.com/sdk/docs/initializing).
-The deploy also requires the presence of the [appengine-web.xml](https://cloud.google.com/appengine/docs/java/config/appref) file under the WEB-INF folder of your web application.
-The third requirement for the project is to have the App Engine Project facet.
+Prerequisites:
 
-You can deploy Maven projects from the command line using the App Engine Maven Plugin (https://cloud.google.com/appengine/docs/java/tools/maven).
+* You need to be authenticated using [gcloud](https://cloud.google.com/sdk/docs/initializing).
+
+* Presence of the [appengine-web.xml](https://cloud.google.com/appengine/docs/java/config/appref) file under the WEB-INF folder of your web application is required.
+
+* The project must have the App Engine Project facet:
+
+  * Right click on the project
+
+  * Select **Properties**
+
+  * Click on **Project Facets**
+
+  * Verify that the **Google App Engine Standard Java** facet is selected
+
+* App Engine project ID is set in the appengine-web.xml using the %lt;application%gt; element.
+
+To deploy the project to App Engine Standard:
+
+* right click on the project to open the context menu
+* click on **Deploy to App Engine Standard**
+
+This will launch a background job that deploys the project to App Engine. The output of the job is visible in the Console View.
