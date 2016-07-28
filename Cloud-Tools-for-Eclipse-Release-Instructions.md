@@ -1,7 +1,12 @@
 For fishfood, we follow a fairly manual process, and don't worry excessively about breaking things or making old versions available We'll want to automate this and make it more robust.
 
 1. Tag the release in github.
-1. Make sure you're synced up to head, checkout a release branch, and `mvn clean install`. 
+1. Make sure you're synced up to head, checkout a release branch, and do
+   ```
+mvn -Doauth.client.id=<OAuth client ID> -Doauth.client.secret=<OAuth client secret> -Dga.tracking.id=<Analytics tracking ID> clean install
+   ```
+   * For the details about the system properties, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions/_edit#compile-time-constant-injection).
+
 1. Login into the cloud console in a browser and open the gcloud-for-eclipse-testing project.
 1. Open cloud-storage.
 1. Open gcloud-for-eclipse-testing
@@ -19,7 +24,31 @@ For fishfood, we follow a fairly manual process, and don't worry excessively abo
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
 1. Make sure you can install from the update site into a clean instance of Eclipse for Java EE. 
 
+## Compile-time Constant Injection
 
+We plug a few constants into code at compile-time.  We do this to avoid
+hard-coding these values and hamper their public visibilty.
+
+| Constant                     | Bundle        | System Property       |
+| ---------------------------- | ------------- | --------------------- |
+| OAuth client ID              | login         | `oauth.client.id`     |
+| OAuth client secret          | login         | `oauth.client.secret` |
+| Google Analytics Tracking ID | usagetracking | `ga.tracking.id`      |
+
+The Java classes that hold these constant values are auto-generated
+from template Java source files, using [templating-maven-plugin]
+(http://www.mojohaus.org/templating-maven-plugin/).  The values are
+populated from system properties in the auto-gen process. That is, for
+example, `mvn -Doauth.client.id=id1234 templating:filter-sources` or
+`mvn -Doauth.client.id=id1234 package` will result in injecting `id1234`
+as an OAuth client ID.
+
+### Injecting Constants for Debugging
+
+You can also easily inject values for an Eclipse debug session, since Eclipse
+auto-generates the Java classes (if configured to do auto-build).  Providing
+relevant system properties when launching a dev instance of Eclipse and deleting
+a file to re-generate will do the job.
 
 
     
