@@ -154,8 +154,9 @@ C4E launches a built-in browser where users can log in and consent to granting c
 
 For the entire list of available Google API scopes, see [here](https://developers.google.com/identity/protocols/googlescopes).
 
-| Scope | Description | APIs |
-| ----- | ----------- | ---- |
+| Scope | Description | APIs / Purposes |
+| ----- | ----------- | --------------- |
+| `email` | Know who you are on Google <br> View your email address | [ide-login](https://github.com/GoogleCloudPlatform/ide-login) extracts email addresses |
 | `https://www.googleapis.com/auth/cloud-platform` | View and manage your data across Google Cloud Platform services | [Enables multiple APIs](https://developers.google.com/identity/protocols/googlescopes) |
 
 ### Additional Release Step to Enable Login
