@@ -121,13 +121,13 @@ To deploy the application to the Google Cloud Platform:
 
 1. From the project's context menu select *Deploy to App Engine Standard*.
 
+### Configuring the App Engine Standard deployment
+
 1. If you want to change the deployment settings, you can do it by either:
 
   1. Select Project > Properties > Google > App Engine
 
-  1. Select the *Deploy to App Engine Standard..." menu item from the project's context menu
-
-### Configuring the App Engine Standard deployment
+  1. Select the *Configure Deploy to App Engine Standard..." menu item from the project's context menu
 
 1. The Project > Properties > Google > App Engine settings is available/enabled only if the project has the App Engine Facet.
 
