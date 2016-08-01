@@ -107,5 +107,42 @@ To deploy the application to the Google Cloud Platform:
 
 5. Select *Run > Deploy* or from the context menu *Deploy*
 
+### Deploy to App Engine Standard
 
+1. Get the project ID from the Developer Console.
 
+1. Set the project ID in the project by either:
+
+  1. Setting the value in the %gt;application%lt; element in WEB-INF/appengine-web.xml
+
+  1. Setting the value in Project > Properties > Google > App Engine > Project ID field
+
+1. Sign in to Google from Eclipse by clicking the Google Login button.
+
+1. From the project's context menu select *Deploy to App Engine Standard*.
+
+1. If you want to change the deployment settings, you can do it by either:
+
+  1. Select Project > Properties > Google > App Engine
+
+  1. Select the *Deploy to App Engine Standard..." menu item from the project's context menu
+
+### Configuring the App Engine Standard deployment
+
+1. The Project > Properties > Google > App Engine settings is available/enabled only if the project has the App Engine Facet.
+
+1. The App Engine settings tab allows to configure the following:
+
+  1. Project ID - identifies the App Engine project to use as deploy target for the current project. Overrides the value set in appengine-web.xml.
+
+  1. Version - sets a fix version to use for deployment, enabled only if the "Use auto-versioning" radio button is set to use the value set in the Version field. Can contain lowercase letters, digits, and hyphens. It cannot begin with the prefix "ah-" and the names "default" and "latest" are reserved and cannot be used. Should begin with a letter.
+
+  1. Use auto-versioning - radio button group to enable *timestamp based versioning*, *use appengine-web.xml* or *use the value set in the Version field*. Defaults to use appengine-web.xml.
+
+  1. Service - name of the service to use for deployment, defaults to empty string. If empty, the hint should should say "Service name 'default' will be used".  Can contain numbers, letters, and hyphens. It cannot be longer than 63 characters and cannot start or end with a hyphen. Overrides the value set in appengine-web.xml. 
+
+  1. Always promote - checkbox to enable the promotion of the deployed version to primary, defaults to unchecked.
+
+  1. Bucket - a GCS bucket to use for deployment instead of the default one. Defaults to empty string.
+
+  1. Stop previous version - checkbox to enable stopping the previously running version, defaults to checked.
