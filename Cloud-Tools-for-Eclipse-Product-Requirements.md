@@ -113,7 +113,7 @@ To deploy the application to the Google Cloud Platform:
 
 1. Set the project ID in the project by either:
 
-  1. Setting the value in the %gt;application%lt; element in WEB-INF/appengine-web.xml
+  1. Setting the value in the *&lt;application&gt;* element in WEB-INF/appengine-web.xml
 
   1. Setting the value in Project > Properties > Google > App Engine > Project ID field
 
