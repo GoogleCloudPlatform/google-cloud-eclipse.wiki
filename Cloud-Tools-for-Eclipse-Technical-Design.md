@@ -60,11 +60,15 @@ Cloud SDK.)
 The App Engine Standard facet is used to expose the App Engine functionality (run, debug and deploy). To use the App Engine Standard runtime, the project must have the App Engine Standard facet. This means that adding the App Engine runtime without first adding the facet, would cause the facet to be added to the project.
 
 Installing the App Engine facet does the following 
--- Adds the App Engine Runtime and SDK jars to the project's classpath 
--- Adds the appengine-web.xml if it doesn't exist
+
+* Adds the App Engine Runtime and SDK jars to the project's classpath 
+* Adds the appengine-web.xml if it doesn't exist
+
 Uninstalling the App Engine facet does the following 
--- Removes the App Engine runtimes from the project 
--- Removes the App Engine Runtime and SDK jars from the project's classpath
+
+* Removes the App Engine runtimes from the project 
+* Removes the App Engine Runtime and SDK jars from the project's classpath
+
 
 Creating new App Engine projects with the 'New App Engine Standard Project' wizard and the 'New Maven-based App Engine Standard Project' wizard include adding the App Engine Standard facets and runtimes to the new project. However when the user is adding the App Engine facet to an existing project, the user would need to select the App Engine runtime of choice. 
 
