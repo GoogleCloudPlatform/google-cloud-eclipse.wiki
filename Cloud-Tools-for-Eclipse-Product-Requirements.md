@@ -117,9 +117,11 @@ To deploy the application to the Google Cloud Platform:
 
   1. Setting the value in Project > Properties > Google > App Engine > Project ID field
 
+   *TBD: what if these two conflict? Which wins?*
+
 1. Sign in to Google from Eclipse by clicking the Google Login button.
 
-1. From the project's context menu select *Deploy to App Engine Standard*.
+1. From the project's context menu, select *Deploy to App Engine Standard*.
 
 ### Configuring the App Engine Standard deployment
 
@@ -127,11 +129,11 @@ To deploy the application to the Google Cloud Platform:
 
   1. Select Project > Properties > Google > App Engine
 
-  1. Select the *Configure Deploy to App Engine Standard..." menu item from the project's context menu
+  1. Select the *Configure Deploy to App Engine Standard...* menu item from the project's context menu
 
 1. The Project > Properties > Google > App Engine settings is available/enabled only if the project has the App Engine Facet.
 
-1. The App Engine settings tab allows to configure the following:
+1. The App Engine settings tab configures:
 
   1. Project ID - identifies the App Engine project to use as deploy target for the current project. Overrides the value set in appengine-web.xml.
 
