@@ -137,11 +137,11 @@ To deploy the application to the Google Cloud Platform:
 
   1. Project ID - identifies the App Engine project to use as deploy target for the current project. Overrides the value set in appengine-web.xml.
 
-  1. Version - sets a fix version to use for deployment, enabled only if the "Use auto-versioning" radio button is set to use the value set in the Version field. Can contain lowercase letters, digits, and hyphens. It cannot begin with the prefix "ah-" and the names "default" and "latest" are reserved and cannot be used. Should begin with a letter.
+  1. Version - a fixed version to use for deployment, enabled only if the "Versioning" radio button is set to Manual. Can contain lowercase letters, digits, and hyphens. It cannot begin with the prefix "ah-" and the names "default" and "latest" are reserved and cannot be used. Should begin with a letter.
 
-  1. Use auto-versioning - radio button group to enable *timestamp based versioning*, *use appengine-web.xml* or *use the value set in the Version field*. Defaults to use appengine-web.xml.
+  1. Versioning - radio button group to choose between *Timestamp*, *appengine-web.xml*, or *Manual*. Defaults to use appengine-web.xml.
 
-  1. Service - name of the service to use for deployment, defaults to empty string. If empty, the hint should should say "Service name 'default' will be used".  Can contain numbers, letters, and hyphens. It cannot be longer than 63 characters and cannot start or end with a hyphen. Overrides the value set in appengine-web.xml. 
+  1. Service - name of the service to use for deployment. Defaults to empty string. If empty, the hint should should say "Service name 'default' will be used".  Can contain numbers, letters, and hyphens. It cannot be longer than 63 characters and cannot start or end with a hyphen. Overrides the value set in appengine-web.xml. 
 
   1. Always promote - checkbox to enable the promotion of the deployed version to primary, defaults to unchecked.
 
