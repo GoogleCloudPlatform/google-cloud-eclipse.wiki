@@ -99,9 +99,9 @@ To deploy the application to the Google Cloud Platform:
 
 1. If you have not already done so, enable the environment you wish to deploy to in the [Google Developer Console](https://console.cloud.google.com/). (For instance, deploying to GCE requires turning on billing.)
 
-2. Get an application ID from the Developer console.
+2. Get a project ID (formerly known as an application ID) from the Developer console.
 
-3. Add the application ID to your Eclipse project in the GCP settings dialog. (Project > Properties > Google > GCP > *environment* or  Google > GCP settings in the project context menu)
+3. Add the project ID to your Eclipse project in the GCP settings dialog. (Project > Properties > Google > GCP > *environment* or  Google > GCP settings in the project context menu)
 
 4. Sign in to Google from inside Eclipse by clicking the Sign In to Google button. This opens a web browser where you can enter your login credentials.
 
