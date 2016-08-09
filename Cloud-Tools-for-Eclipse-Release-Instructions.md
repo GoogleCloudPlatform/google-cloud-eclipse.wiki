@@ -1,8 +1,11 @@
 For fishfood, we follow a fairly manual process and don't worry excessively about breaking things or making old versions available. We want to automate this and make it more robust.
 
 1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github.
-1. In your local client, checkout and sync with origin/master. 
-1. Checkout a release branch: `git checkout -b <this_release_name> 
+1. In your local client, checkout the master branch:
+     `git checkout master`
+1. Sync with origin/master:
+         `git pull`
+1. Checkout a release branch: `git checkout -b <this_release_name>`. Release name can be the same as the tag used in step 1.
 1. Use `git status` to verify there are no local changes.
 1. Build the binary with
    ```
