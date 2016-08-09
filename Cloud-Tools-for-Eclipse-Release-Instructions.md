@@ -11,7 +11,7 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
    ```
 mvn -Doauth.client.id=<OAuth client ID> -Doauth.client.secret=<OAuth client secret> -Dga.tracking.id=<Analytics tracking ID> clean install
    ```
-   * For the details about the system properties, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions/_edit#compile-time-constant-injection).
+   * For the details about the system properties, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
 1. Login into the cloud console in a browser and open the gcloud-for-eclipse-testing project.
 1. Open cloud-storage.
