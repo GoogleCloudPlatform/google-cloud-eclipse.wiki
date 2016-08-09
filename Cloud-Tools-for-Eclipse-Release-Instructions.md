@@ -1,4 +1,4 @@
-For fishfood, we follow a fairly manual process, and don't worry excessively about breaking things or making old versions available We'll want to automate this and make it more robust.
+For fishfood, we follow a fairly manual process and don't worry excessively about breaking things or making old versions available. We want to automate this and make it more robust.
 
 1. Tag the release in github.
 1. Make sure you're synced up to head, checkout a release branch, and do
