@@ -210,28 +210,29 @@ These targets will then invoke `gcloud preview app deploy`. Here we run into a p
 `app.yaml` from our appengine-web.xml file. The maven gcloud plugin has 
 [code for doing this](https://github.com/GoogleCloudPlatform/gcloud-maven-plugin/blob/85b6b6143a1a1378bfb824d32385fdc214cd55a9/src/main/java/com/google/appengine/gcloudapp/GCloudAppStage.java) we can imitate. 
 
-## Analytics
+## Client-side Usage Tracking via Google Analytics
 
-When the plugin is first installed, the user is asked to opt in to usage tracking. 
+When the plugin execution reaches some predefined event points of our interest,
+the user is asked (only once) to opt in for usage tracking.
 
 If and only if they agree, then the plugin sends non-personally identifiable pings
-for usage of these features to the C4E Analytics account:
+for usage of the features below to a Google Analytics (GA) account. The account
+being used is a platform-wide Google Cloud Platform GA account.
 
-* installations
-* uninstalls
-* crashes + associated stack trace
-* deploys 
-* local emulation runs
-* a random UUID that is uniquely tied to the install
+* New Project Wizard: initiation and completion
+* Deploy action: initiation and completion
+* Local run and debug action: initiation
+* Login: initiation and completion
+
+For the purpose of counting the unique number of users, we additionally generate
+a random UUID as a client ID. This UUID is tied to a preference in the
+[configuration scope](https://wiki.eclipse.org/FAQ_What_is_a_preference_scope%3F)
+(instead of being tied to each Eclipse installation due to technical limitation.)
 
 At no time do we include or send the project ID, the project name,
 the Gaia ID, the username, or any other such personally identifiable information.
-We merely track the total number of events.
-The only things we track that are not simple counters or arbitrary UUIds are exception stack traces
-from unanticipated exceptions.
+We merely track the total number of events. The only thing we track that are not
+simple counters are UUIDs.
 
-The Analytics account ID is not stored in the source repository on Github.
-Instead it is supplied when the official artifact is built. 
-
-C4E communicates with Google Analytics via the [Analytics Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/v1/). 
-This is demonstrated in [`AnalyticsPingManager`](https://github.com/GoogleCloudPlatform/google-plugin-for-eclipse/blob/3a70cb0dfbde75d2edbfddb075799f94c55f5582/plugins/com.google.gdt.eclipse.suite.update/src/com/google/gdt/eclipse/suite/update/usage/AnalyticsPingManager.java) in the old plugin.
+The Google Analytics tracking ID is not stored in the source repository on GitHub.
+Instead it is supplied when the official artifact is built.
