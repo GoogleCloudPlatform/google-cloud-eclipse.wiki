@@ -13,7 +13,7 @@ mvn -Doauth.client.id=<OAuth client ID> -Doauth.client.secret=<OAuth client secr
    ```
    * For the details about the system properties, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
-1. Login into the cloud console in a browser and open the gcloud-for-eclipse-testing project.
+1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the gcloud-for-eclipse-testing project.
 1. Open cloud-storage.
 1. Open gcloud-for-eclipse-testing
 1. Replace all the files and folders you find there with the ones you just built. You need to upload
