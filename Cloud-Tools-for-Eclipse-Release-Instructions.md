@@ -27,6 +27,7 @@ mvn -Doauth.client.id=<OAuth client ID> -Doauth.client.secret=<OAuth client secr
 
   Note that all of these go into the gcloud-for-eclipse-testing bucket. Nothing goes into gcloud-for-eclipse-testing/repository
 
+1. Check the Share Publicly link for each of these files, including those inside gcp-repo/target/repository/features and gcp-repo/target/repository/plugins
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
 1. Make sure you can install from the update site into a clean instance of Eclipse for Java EE. 
 
