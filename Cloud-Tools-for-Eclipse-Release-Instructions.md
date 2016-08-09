@@ -6,7 +6,7 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
 1. Sync with origin/master:
          `git pull`
 1. Checkout a release branch: `git checkout -b <this_release_name>`. Release name can be the same as the tag used in step 1.
-1. Use `git status` to verify there are no local changes.
+1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
 1. Build the binary with
    ```
 mvn -Doauth.client.id=<OAuth client ID> -Doauth.client.secret=<OAuth client secret> -Dga.tracking.id=<Analytics tracking ID> clean install
