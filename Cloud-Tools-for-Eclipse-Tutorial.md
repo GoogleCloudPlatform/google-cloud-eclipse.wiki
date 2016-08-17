@@ -17,6 +17,8 @@
 
 [[images/addrepository.png]]
 
+You'll be warned that [the plug-in is unsigned](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/89). Say OK. 
+
 ## Create a New App Engine Project
 
 1. File > New > Project...
@@ -52,7 +54,7 @@ try editing HelloAppEngine.java inside src/main/java so that it generates HTML i
 
 Cloud Tools for Eclipse uses the standard Eclipse Web Tools Project flow. 
 If you're familiar with that, you just need to use the 
-"App Engine Standard (Custom)" server type.
+"App Engine Standard" server type.
 
 1. Select the project in the Project Explorer or Package Explorer.
 2. Open the context menu. (Right click or Ctrl-click)
