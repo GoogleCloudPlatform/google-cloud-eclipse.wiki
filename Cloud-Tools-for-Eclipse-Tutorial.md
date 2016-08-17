@@ -81,7 +81,7 @@ Debugging multi-module projects is not supported. This isn't a common need, but 
 
 ## Sign In to Google
 
-You can sign in to a single Google account at a time. (Multiuser support is in development.) This account will be used when you deploy your project to App Engine. 
+You can sign in to a single Google account that is used to deploy your project to App Engine. 
 
 To sign in, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Sign in to Google... menu item. 
 
@@ -89,6 +89,11 @@ Your system browser (e.g. Firefox) will open outside of Eclipse and ask for the 
 
 
 Click allow and close the window. Eclipse is now signed into your account. 
+
+To logout, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Sign out of Google... menu item.
+
+For now, if you need to use more than one account, you'll need to sign out of the first account and sign into the second. Multi-account support is in development.
+
 
 ## Deploy the Project to App Engine
 
