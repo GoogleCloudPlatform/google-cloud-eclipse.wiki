@@ -87,6 +87,7 @@ To sign in, either click the little Google G in the lower right hand corner of t
 
 Your system browser (e.g. Firefox) will open outside of Eclipse and ask for the three permissions it needs to manage your App Engine applications:
 
+[[images/requestpermissions.png]]
 
 Click allow and close the window. Eclipse is now signed into your account. 
 
