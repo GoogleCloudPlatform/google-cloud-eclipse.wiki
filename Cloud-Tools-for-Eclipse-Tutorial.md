@@ -121,3 +121,5 @@ To deploy the project to App Engine Standard:
 * Select **Deploy to App Engine Standard**
 
 This will launch a background job that deploys the project to App Engine. The output of the job is visible in the Console View.
+
+The new project is not promoted by default. You can promote it manually using `gcloud --promote` at the command line. 
