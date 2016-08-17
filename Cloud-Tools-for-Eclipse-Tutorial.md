@@ -81,7 +81,14 @@ Debugging multi-module projects is not supported. This isn't a common need, but 
 
 ## Sign In to Google
 
-Login from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/397) and only minimally functional in the current release.
+You can sign in to a single Google account at a time. (Multiuser support is in development.) This account will be used when you deploy your project to App Engine. 
+
+To sign in, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Sign in to Google... menu item. 
+
+Your system browser (e.g. Firefox) will open outside of Eclipse and ask for the three permissions it needs to manage your App Engine applications:
+
+
+Click allow and close the window. Eclipse is now signed into your account. 
 
 ## Deploy the Project to App Engine
 
