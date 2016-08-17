@@ -77,6 +77,8 @@ If you're familiar with that, you just need to use the
 
 Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
+Debugging multi-module projects is not supported. This isn't a common need, but does mean that if you debug several projects in a row, you'll need to remove the first project from the server before trying to debug the second. 
+
 ## Sign In to Google
 
 Login from within Eclipse is in [active development](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/397) and only minimally functional in the current release.
