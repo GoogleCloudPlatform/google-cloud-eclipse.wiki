@@ -114,7 +114,7 @@ Prerequisites:
 
   * Verify that the **Google App Engine Standard Java** facet is selected
 
-* App Engine project ID is set in the appengine-web.xml using the `%lt;application%gt;` element. (This will soon change to ask the user to specify the project ID at deploy time instead.)
+* App Engine project ID is set in the appengine-web.xml using the `<application>` element. (This will soon change to ask the user to specify the project ID at deploy time instead.)
 
 To deploy the project to App Engine Standard:
 
