@@ -123,4 +123,4 @@ To deploy the project to App Engine Standard:
 
 This will launch a background job that deploys the project to App Engine. The output of the job is visible in the Console View.
 
-The new project is not promoted by default. You can promote it manually using `gcloud --promote` at the command line. 
+The new project is not promoted by default. You can promote it manually using `gcloud --promote` at the command line, or in the Versions panel of the App Engine section of the Google Cloud Console. 
