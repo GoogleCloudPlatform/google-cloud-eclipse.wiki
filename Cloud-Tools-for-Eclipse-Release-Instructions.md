@@ -9,9 +9,12 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
 1. Build the binary with
    ```
-mvn -Doauth.client.id=<OAuth client ID> -Doauth.client.secret=<OAuth client secret> -Dga.tracking.id=<Analytics tracking ID> clean install
+    mvn -Doauth.client.id=<OAuth client ID> \
+        -Doauth.client.secret=<OAuth client secret> \
+        -Dga.tracking.id=<Analytics tracking ID> \
+        clean install
    ```
-   * For the details about the system properties, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
+   * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
 1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the gcloud-for-eclipse-testing project.
 1. Open cloud-storage.
