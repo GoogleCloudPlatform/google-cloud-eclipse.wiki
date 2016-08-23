@@ -49,13 +49,3 @@ populated from system properties in the auto-gen process. That is, for
 example, `mvn -Doauth.client.id=id1234 templating:filter-sources` or
 `mvn -Doauth.client.id=id1234 package` will result in injecting `id1234`
 as an OAuth client ID.
-
-### Injecting Constants for Debugging
-
-You can also easily inject values for an Eclipse debug session, since Eclipse
-auto-generates the Java classes (if configured to do auto-build).  Providing
-relevant system properties when launching a dev instance of Eclipse and deleting
-a file to re-generate will do the job.
-
-
-    
