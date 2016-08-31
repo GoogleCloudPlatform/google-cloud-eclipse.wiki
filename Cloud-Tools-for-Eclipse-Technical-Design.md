@@ -153,12 +153,10 @@ Individual servers, that is instances of a runtime, are each configured with por
 
 ## Code validations for problems specific to the App Engine Standard environment
 
-C4E will reference a white list of Java classes available in the App Engine Standard environment. 
+C4E will reference a white list of Java classes available in the App Engine Standard environment. This is supplied from [appengine-plugins-core](https://github.com/GoogleCloudPlatform/appengine-plugins-core). 
 It checks that only Google App Engine supported JRE types are used by a CompilationUnit, and no classes are imported from `com.google.appengine.repackaged`.
 
 It will be possible for the user to exclude classes and packages from these checks; e.g. testing packages that are not deployed to the server.
-
-*TBD: canonical whitelist location for programmatic use*
 
 Configuration files (e.g. appengine-web.xml, web.xml, etc.) will be scanned for assorted problems.
 
