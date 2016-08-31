@@ -177,10 +177,9 @@ For the entire list of available Google API scopes, see [here](https://developer
 
 Login requires supplying an OAuth client ID and its associated client secret that identify a client product. We have created these ID and secret in the `Cloud Tools for Eclipse` GCP project. (Navigate to `API Manager` > `Credentials`.) The actual values are not hard-coded in our code-base and thus should be injected when building a release as described in [README.md](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/blob/master/README.md).
 
-*TBD: if we deploy before authing, should we simply fail or present a login screen?*
+If the user deploys before logging in, Eclipse presents the login window in the external browser. 
 
-*TBD: Should we switch to use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library? The library provides IDE agnostic functionality for authorizing code to deploy, monitor, 
-and manage GCP resources.*
+We use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library which offers IDE agnostic functionality for authorizing code to deploy, monitor, and manage GCP resources. This enables us to share code with IntelliJ.
 
 ## Deploy web application
 
