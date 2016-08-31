@@ -185,10 +185,10 @@ We use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library
 
 ### Prerequisites:
 
-In order to deploy, several things must first be done in the DevConsole
+In order to deploy, several things must first be done in the [Cloud Console](console.developers.google.com)
 outside of Eclipse. In particular,
 
-1. The environment you're deploying to must be enabled in the [Google Developer Console](https://console.cloud.google.com/). 
+1. The environment you're deploying to must be enabled in the [Cloud Console](https://console.cloud.google.com/). 
 
 2. Billing should be turned on. (Required for GCE, GKE, and App Engine Flex).
 
@@ -196,14 +196,9 @@ outside of Eclipse. In particular,
 
 ### Deployment Details
 
-Deployment will be managed via WTP's `org.eclipse.jst.server.generic.antpublisher`. We supply an ant script named `gcp.xml` that contains targets to deploy and undeploy the application. 
-WTP executes these targets at user request. 
+Deployment will be managed via [appengine-plugins-core](https://github.com/GoogleCloudPlatform/appengine-plugins-core). 
 
-These targets invoke [`gcloud preview app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy) with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
-
-These targets will then invoke `gcloud preview app deploy`. Here we run into a problem. `gcloud` does not support deployment of either war directories or appengine-web.xml files. It needs an app.yaml file instead. Unless this is fixed, we "stage" the application to generate an 
-`app.yaml` from our appengine-web.xml file. The maven gcloud plugin has 
-[code for doing this](https://github.com/GoogleCloudPlatform/gcloud-maven-plugin/blob/85b6b6143a1a1378bfb824d32385fdc214cd55a9/src/main/java/com/google/appengine/gcloudapp/GCloudAppStage.java) we can imitate. 
+These targets invoke [`gcloud beta app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy) with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
 
 ## Client-side Usage Tracking via Google Analytics
 
