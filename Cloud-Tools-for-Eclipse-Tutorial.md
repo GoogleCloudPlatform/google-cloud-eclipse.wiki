@@ -19,7 +19,7 @@
 
 You'll be warned that [the plug-in is unsigned](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/89). Say OK. 
 
-## Create a New App Engine Project
+## Create a New Eclipse Project
 
 1. File > New > Project...
 
@@ -124,4 +124,4 @@ To deploy the project to App Engine Standard:
 
 A background job launches that deploys the project to App Engine. The output of the job is visible in the Console View.
 
-The new project is not promoted by default. You can promote it manually using `gcloud --promote` at the command line, or in the Versions panel of the App Engine section of the Google Cloud Console. 
+By default, the code is immediately promoted to receive all traffic for the App Engine project.  If you prefer not to do that and want to manually promote it later using gcloud or the Cloud Console, uncheck "Promote the deployed version to receive all traffic" in the Eclipse project's App Engine Deployment properties page.
