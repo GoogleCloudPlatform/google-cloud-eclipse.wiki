@@ -43,7 +43,7 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 ## GCP integration
 
-For most interactions with the Google Cloud Platform, C4E will rely on the [app-tools-lib-for-java](https://github.com/GoogleCloudPlatform/app-tools-lib-for-java) library rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/). The details are hidden from the user.
+For most interactions with the Google Cloud Platform, C4E will rely on the [appengine-plugins-core](https://github.com/GoogleCloudPlatform/appengine-plugins-core) library rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/). The details are hidden from the user.
 
 The user needs to manually install `gcloud` on their local system,
 and possibly tell Eclipse where to find it (if it's not in one of several common locations).
