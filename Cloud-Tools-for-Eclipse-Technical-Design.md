@@ -162,7 +162,7 @@ Configuration files (e.g. appengine-web.xml, web.xml, etc.) will be scanned for 
 
 ## Authentication and Authorization
 
-C4E launches a built-in browser where users can log in and consent to granting certain access permissions to C4E. Assuming the user consents, the server sends an OAuth 2.0 access token back. C4E stores the token on a temporary stash and presents it when necessary, e.g., with future App Engine deployments.
+C4E launches an external system browser (e.g. Chrome) where users can log in and grant necessary permissions to C4E. Assuming the user consents, the server sends an OAuth 2.0 access token back. C4E stores the token on a temporary stash and presents it when necessary, e.g., with future App Engine deployments.
 
 ### OAuth 2.0 Scopes Requested
 
@@ -178,8 +178,6 @@ For the entire list of available Google API scopes, see [here](https://developer
 Login requires supplying an OAuth client ID and its associated client secret that identify a client product. We have created these ID and secret in the `Cloud Tools for Eclipse` GCP project. (Navigate to `API Manager` > `Credentials`.) The actual values are not hard-coded in our code-base and thus should be injected when building a release as described in [README.md](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/blob/master/README.md).
 
 *TBD: if we deploy before authing, should we simply fail or present a login screen?*
-
-*TBD: UI. Where do we put the "login" button/menu item/ etc.?*
 
 *TBD: Should we switch to use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library? The library provides IDE agnostic functionality for authorizing code to deploy, monitor, 
 and manage GCP resources.*
