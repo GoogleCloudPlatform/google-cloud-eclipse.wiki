@@ -122,7 +122,7 @@ The wizard generates a new project containing these files and directories:
 * README file
 * Maven pom.xml file
 
-All classes will be loaded from maven central. 
+All library jars will be loaded from maven central. 
 
 The project is set to build with Java 7 (the latest version supported
 by App Engine Standard).
