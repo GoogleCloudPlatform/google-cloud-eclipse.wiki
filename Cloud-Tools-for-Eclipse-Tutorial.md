@@ -39,11 +39,11 @@ try editing HelloAppEngine.java inside src/main/java so that it generates HTML i
 ### Maven Project Creation Flow
 
   If instead you choose to create a new Maven-based Google App Engine Standard Project, 
-  the flow is much the same. However, you'll need to type a Maven group ID and artifact ID:
+  the flow is much the same. However, you need to type a Maven group ID and artifact ID:
 
   [[images/mavenbasedappenginestandard.png]]
 
-  Then you'll be asked to pick from one of several maven archetypes:
+  Then you are asked to pick from one of several maven archetypes:
 
   [[images/selectarchetype.png]]
 
@@ -77,7 +77,7 @@ If you're familiar with that, you just need to use the
 
 Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
-Debugging multi-module projects is not supported. This isn't a common need, but does mean that if you debug several projects in a row, you'll need to remove the first project from the server before trying to debug the second. 
+Debugging multi-module projects is not supported. This isn't a common need; but it does mean that if you debug several projects in a row, you need to remove the first project from the server before trying to debug the second. 
 
 ## Sign In to Google
 
@@ -93,7 +93,7 @@ Click allow and close the window. Eclipse is now signed into your account.
 
 To logout, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Sign out of Google... menu item.
 
-For now, if you need to use more than one account, you'll need to sign out of the first account and sign into the second. Multi-account support is in development.
+For now, if you need to use more than one account, you have to sign out of the first account and then sign into the second. Multi-account support is in development.
 
 
 ## Deploy the Project to App Engine
@@ -104,7 +104,7 @@ Prerequisites:
 
 * The [appengine-web.xml](https://cloud.google.com/appengine/docs/java/config/appref) file must be in the WEB-INF folder of your web application. 
 
-* The project must have the App Engine Project facet:
+* The project must have the App Engine Project facet. If you created it using the wizard, it should already have this facet. Otherwise,
 
   * Right click on the project
 
@@ -112,9 +112,7 @@ Prerequisites:
 
   * Click on **Project Facets**
 
-  * Verify that the **Google App Engine Standard Java** facet is selected
-
-* App Engine project ID is set in the appengine-web.xml using the `%lt;application%gt;` element. (This will soon change to ask the user to specify the project ID at deploy time instead.)
+  * Check the **Google App Engine Standard Java** checkbox if it's not already checked and press the OK button.
 
 To deploy the project to App Engine Standard:
 
@@ -123,4 +121,4 @@ To deploy the project to App Engine Standard:
 
 This will launch a background job that deploys the project to App Engine. The output of the job is visible in the Console View.
 
-The new project is not promoted by default. You can promote it manually using `gcloud --promote` at the command line. 
+The new project is not promoted by default. You can promote it manually using `gcloud --promote` at the command line, or in the Versions panel of the App Engine section of the Google Cloud Console. 

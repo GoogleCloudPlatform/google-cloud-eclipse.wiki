@@ -9,12 +9,15 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
 1. Build the binary with
    ```
-mvn -Doauth.client.id=<OAuth client ID> -Doauth.client.secret=<OAuth client secret> -Dga.tracking.id=<Analytics tracking ID> clean install
+    mvn -Doauth.client.id=<OAuth client ID> \
+        -Doauth.client.secret=<OAuth client secret> \
+        -Dga.tracking.id=<Analytics tracking ID> \
+        clean install
    ```
-   * For the details about the system properties, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
+   * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
 1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the gcloud-for-eclipse-testing project.
-1. Open cloud-storage.
+1. Open cloud-storage on the Resources card.
 1. Open gcloud-for-eclipse-testing
 1. Replace all the files and folders you find there with the ones you just built. You need to upload
 
@@ -49,13 +52,3 @@ populated from system properties in the auto-gen process. That is, for
 example, `mvn -Doauth.client.id=id1234 templating:filter-sources` or
 `mvn -Doauth.client.id=id1234 package` will result in injecting `id1234`
 as an OAuth client ID.
-
-### Injecting Constants for Debugging
-
-You can also easily inject values for an Eclipse debug session, since Eclipse
-auto-generates the Java classes (if configured to do auto-build).  Providing
-relevant system properties when launching a dev instance of Eclipse and deleting
-a file to re-generate will do the job.
-
-
-    
