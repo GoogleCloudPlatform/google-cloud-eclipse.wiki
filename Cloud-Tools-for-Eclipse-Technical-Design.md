@@ -133,7 +133,7 @@ The sample for the Flexible environment is almost identical to the sample
 for the standard environment except:
 
 * The project will be tagged with an App Engine Flexible nature. 
-* app.yaml replaces appengine-web.xml
+* app.yaml replaces appengine-web.xml and sets `vm: true`
 * The javac source and target are set to Java 8 
 
 ## Load existing projects 
