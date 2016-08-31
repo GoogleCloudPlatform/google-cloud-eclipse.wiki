@@ -104,7 +104,7 @@ Prerequisites:
 
 * The [appengine-web.xml](https://cloud.google.com/appengine/docs/java/config/appref) file must be in the WEB-INF folder of your web application. 
 
-* The project must have the App Engine Project facet:
+* The project must have the App Engine Project facet. If you created it using the wizard, it should already have this facet. Otherwise,
 
   * Right click on the project
 
@@ -112,9 +112,7 @@ Prerequisites:
 
   * Click on **Project Facets**
 
-  * Verify that the **Google App Engine Standard Java** facet is selected
-
-* App Engine project ID is set in the appengine-web.xml using the `<application>` element. (This will soon change to ask the user to specify the project ID at deploy time instead.)
+  * Check the **Google App Engine Standard Java** checkbox if it's not already checked and press the OK button.
 
 To deploy the project to App Engine Standard:
 
