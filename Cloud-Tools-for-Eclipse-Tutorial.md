@@ -22,10 +22,10 @@ You'll be warned that [the plug-in is unsigned](https://github.com/GoogleCloudPl
 > **Warning**: The word *project* is overloaded in what follows. Two kinds of 
 > projects are discussed here: 
 > * An *Eclipse Project*, including an Eclipse App Engine Project, comprises 
->   the code on your local development workstation. It is created inside Eclipse.
+>   the code on your local development workstation. It has facets and is created inside Eclipse.
 > * An *App Engine Project* is the deployed server side project running on the Google Cloud Platform. It is created in the Cloud Console, and supplies a project ID.
 
-## Create a New Eclipse Project
+## Create a New Eclipse App Engine Project
 
 1. File > New > Project...
 
