@@ -17,3 +17,7 @@ Once you have installed Cloud Tools for Eclipse:
 ### Cloud SQL
 
 __TBD: write docs describing how to use standard Eclipse MySQL tooling with Cloud SQL.__
+
+### Client Library Browser
+
+__TBD: write docs describing how to install [Google client libraries](https://developers.google.com/api-client-library/java/) into a project. __
