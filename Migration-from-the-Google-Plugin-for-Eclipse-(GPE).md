@@ -5,8 +5,11 @@ The Google Plugin for Eclipse will not be supported past Eclipse 4.6 Neon. Devel
 * For App Engine, install Cloud Tools for Eclipse instead.
 * For GWT, install the [GWT Eclipse plugin](https://github.com/gwt-plugins/gwt-eclipse-plugin).
 
+TBD: *Add instructions for uninstalling GPE *
+
 No changes to your code are required. 
 
-Once you have installed Cloud Tools for Eclipse, assign the App Engine Standard Java facet to your existing project.
+Once you have installed Cloud Tools for Eclipse:
 
- 
+1. Assign the App Engine Standard Java facet to your existing project.
+2. *TBD: Is there a GPE facet to remove?*
