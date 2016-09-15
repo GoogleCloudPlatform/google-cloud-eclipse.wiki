@@ -131,4 +131,8 @@ To deploy the project to App Engine Standard:
 
 A background job launches that deploys the project to App Engine. The output of the job is visible in the Console View.
 
-By default, the code is immediately promoted to receive all traffic for the App Engine project.  If you'd rather manually promote it later using gcloud or the Cloud Console, uncheck "Promote the deployed version to receive all traffic" in the Eclipse project's App Engine Deployment properties page.
+By default, the previous version is stopped and your new code is immediately promoted to receive all traffic for the App Engine project.  If you'd rather manually promote it later using gcloud or the Cloud Console, uncheck "Promote the deployed version to receive all traffic". If you don't want to stop the previous version, uncheck "Stop previous version".
+
+You can specify a specific version for your newly deployed application, if you check "Override generated version".
+
+
