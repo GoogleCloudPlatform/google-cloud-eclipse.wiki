@@ -6,7 +6,8 @@
 1. Launch the [Eclipse IDE for Java EE Developers 4.5](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2) or later.
 2. _Help > Install New Software_...
 3. Click _Add_ button to the right of the _Work with:_ field.
-4. Paste the URL of the update site (available on request) into the Location field. 
+4. Paste the URL of the update site 
+https://storage.googleapis.com/gcloud-for-eclipse-testing/ into the Location field. 
 5. Type a name of your choice into the name field.
 6. Click OK.
 7. Click the checkbox by "Cloud Tools for Eclipse."
