@@ -125,9 +125,9 @@ To deploy the project to App Engine Standard:
 
 * Right click/Ctrl-click on the project to open the context menu
 * Select **Deploy to App Engine Standard**
-* A dialog pops up asking you for the Project ID. Enter the ID you received from the cloud console and press OK.
+* A dialog pops up asking you for the Project ID and other deployment parameters. Enter the ID you received from the cloud console and press OK.
 
-[[images/enterprojectid.png]]
+[[images/deploydialog.png]]
 
 A background job launches that deploys the project to App Engine. The output of the job is visible in the Console View.
 
