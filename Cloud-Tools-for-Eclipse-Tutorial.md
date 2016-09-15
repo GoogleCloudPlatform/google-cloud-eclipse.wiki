@@ -75,7 +75,8 @@ If you're familiar with that, you just need to use the
 
 6. Click Finish.
 7. Log messages will appear in the console as the server starts up. 
-8. Open a browser and navigate to [http://localhost:8080](http://localhost:8080). You'll see a static HTML page with a link to the servlet.
+8. Eclipse opens its internal web browser on your application. You can also open 
+   an external browser and navigate to [http://localhost:8080](http://localhost:8080). Either way, you'll see a static HTML page with a link to the servlet.
 
     [[images/helloappengine.png]]
 
