@@ -19,7 +19,13 @@
 
 You'll be warned that [the plug-in is unsigned](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/89). Say OK. 
 
-## Create a New App Engine Project
+> **Warning**: The word *project* is overloaded in what follows. Two kinds of 
+> projects are discussed here: 
+> * An *Eclipse Project*, including an Eclipse App Engine Project, comprises 
+>   the code on your local development workstation. It has facets and is created inside Eclipse.
+> * An *App Engine Project* is the deployed server side project running on the Google Cloud Platform. It is created in the Cloud Console, and supplies a project ID.
+
+## Create a New Eclipse App Engine Project
 
 1. File > New > Project...
 
@@ -69,7 +75,8 @@ If you're familiar with that, you just need to use the
 
 6. Click Finish.
 7. Log messages will appear in the console as the server starts up. 
-8. Open a browser and navigate to [http://localhost:8080](http://localhost:8080). You'll see a static HTML page with a link to the servlet.
+8. Eclipse opens its internal web browser on your application. You can also open 
+   an external browser and navigate to [http://localhost:8080](http://localhost:8080). Either way, you'll see a static HTML page with a link to the servlet.
 
     [[images/helloappengine.png]]
 
@@ -118,7 +125,10 @@ To deploy the project to App Engine Standard:
 
 * Right click/Ctrl-click on the project to open the context menu
 * Select **Deploy to App Engine Standard**
+* A dialog pops up asking you for the Project ID. Enter the ID you received from the cloud console and press OK.
 
-This will launch a background job that deploys the project to App Engine. The output of the job is visible in the Console View.
+[[images/enterprojectid.png]]
 
-The new project is not promoted by default. You can promote it manually using `gcloud --promote` at the command line, or in the Versions panel of the App Engine section of the Google Cloud Console. 
+A background job launches that deploys the project to App Engine. The output of the job is visible in the Console View.
+
+By default, the code is immediately promoted to receive all traffic for the App Engine project.  If you'd rather manually promote it later using gcloud or the Cloud Console, uncheck "Promote the deployed version to receive all traffic" in the Eclipse project's App Engine Deployment properties page.

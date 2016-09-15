@@ -43,7 +43,7 @@ There will be a single *feature* and and multiple *plugins*. Note that here "fea
 
 ## GCP integration
 
-For most interactions with the Google Cloud Platform, C4E will rely on the [app-tools-lib-for-java](https://github.com/GoogleCloudPlatform/app-tools-lib-for-java) library rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/). The details are hidden from the user.
+For most interactions with the Google Cloud Platform, C4E will rely on the [appengine-plugins-core](https://github.com/GoogleCloudPlatform/appengine-plugins-core) library rather than invoking network services directly. This library shells out to the [`gcloud` tool](https://cloud.google.com/sdk/). The details are hidden from the user.
 
 The user needs to manually install `gcloud` on their local system,
 and possibly tell Eclipse where to find it (if it's not in one of several common locations).
@@ -122,7 +122,7 @@ The wizard generates a new project containing these files and directories:
 * README file
 * Maven pom.xml file
 
-All classes will be loaded from maven central. 
+All library jars will be loaded from maven central. 
 
 The project is set to build with Java 7 (the latest version supported
 by App Engine Standard).
@@ -133,7 +133,7 @@ The sample for the Flexible environment is almost identical to the sample
 for the standard environment except:
 
 * The project will be tagged with an App Engine Flexible nature. 
-* app.yaml replaces appengine-web.xml
+* app.yaml replaces appengine-web.xml and sets `vm: true`
 * The javac source and target are set to Java 8 
 
 ## Load existing projects 
@@ -153,18 +153,16 @@ Individual servers, that is instances of a runtime, are each configured with por
 
 ## Code validations for problems specific to the App Engine Standard environment
 
-C4E will reference a white list of Java classes available in the App Engine Standard environment. 
+C4E will reference a white list of Java classes available in the App Engine Standard environment. This is supplied from [appengine-plugins-core](https://github.com/GoogleCloudPlatform/appengine-plugins-core). 
 It checks that only Google App Engine supported JRE types are used by a CompilationUnit, and no classes are imported from `com.google.appengine.repackaged`.
 
 It will be possible for the user to exclude classes and packages from these checks; e.g. testing packages that are not deployed to the server.
-
-*TBD: canonical whitelist location for programmatic use*
 
 Configuration files (e.g. appengine-web.xml, web.xml, etc.) will be scanned for assorted problems.
 
 ## Authentication and Authorization
 
-C4E launches a built-in browser where users can log in and consent to granting certain access permissions to C4E. Assuming the user consents, the server sends an OAuth 2.0 access token back. C4E stores the token on a temporary stash and presents it when necessary, e.g., with future App Engine deployments.
+C4E launches an external system browser (e.g. Chrome) where users can log in and grant necessary permissions to C4E. Assuming the user consents, the server sends an OAuth 2.0 access token back. C4E stores the token on a temporary stash and presents it when necessary, e.g., with future App Engine deployments.
 
 ### OAuth 2.0 Scopes Requested
 
@@ -179,21 +177,18 @@ For the entire list of available Google API scopes, see [here](https://developer
 
 Login requires supplying an OAuth client ID and its associated client secret that identify a client product. We have created these ID and secret in the `Cloud Tools for Eclipse` GCP project. (Navigate to `API Manager` > `Credentials`.) The actual values are not hard-coded in our code-base and thus should be injected when building a release as described in [README.md](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/blob/master/README.md).
 
-*TBD: if we deploy before authing, should we simply fail or present a login screen?*
+If the user deploys before logging in, Eclipse presents the login window in the external browser. 
 
-*TBD: UI. Where do we put the "login" button/menu item/ etc.?*
-
-*TBD: Should we switch to use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library? The library provides IDE agnostic functionality for authorizing code to deploy, monitor, 
-and manage GCP resources.*
+We use the [ide-login](https://github.com/GoogleCloudPlatform/ide-login) library which offers IDE agnostic functionality for authorizing code to deploy, monitor, and manage GCP resources. This enables us to share code with IntelliJ.
 
 ## Deploy web application
 
 ### Prerequisites:
 
-In order to deploy, several things must first be done in the DevConsole
+In order to deploy, several things must first be done in the [Cloud Console](console.developers.google.com)
 outside of Eclipse. In particular,
 
-1. The environment you're deploying to must be enabled in the [Google Developer Console](https://console.cloud.google.com/). 
+1. The environment you're deploying to must be enabled in the [Cloud Console](https://console.cloud.google.com/). 
 
 2. Billing should be turned on. (Required for GCE, GKE, and App Engine Flex).
 
@@ -201,14 +196,9 @@ outside of Eclipse. In particular,
 
 ### Deployment Details
 
-Deployment will be managed via WTP's `org.eclipse.jst.server.generic.antpublisher`. We supply an ant script named `gcp.xml` that contains targets to deploy and undeploy the application. 
-WTP executes these targets at user request. 
+Deployment will be managed via [appengine-plugins-core](https://github.com/GoogleCloudPlatform/appengine-plugins-core). 
 
-These targets invoke [`gcloud preview app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy) with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
-
-These targets will then invoke `gcloud preview app deploy`. Here we run into a problem. `gcloud` does not support deployment of either war directories or appengine-web.xml files. It needs an app.yaml file instead. Unless this is fixed, we "stage" the application to generate an 
-`app.yaml` from our appengine-web.xml file. The maven gcloud plugin has 
-[code for doing this](https://github.com/GoogleCloudPlatform/gcloud-maven-plugin/blob/85b6b6143a1a1378bfb824d32385fdc214cd55a9/src/main/java/com/google/appengine/gcloudapp/GCloudAppStage.java) we can imitate. 
+These targets invoke [`gcloud beta app deploy`](https://cloud.google.com/sdk/gcloud/reference/preview/app/deploy) with the correct arguments to locate the user's authorization credentials and upload the artifacts to Google servers.
 
 ## Client-side Usage Tracking via Google Analytics
 
