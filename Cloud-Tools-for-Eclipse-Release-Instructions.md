@@ -22,7 +22,6 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
 1. Replace all the files and folders you find there with the ones you just built. You need to upload
 
     *     gcp-repo/target/category.xml
-    *     gcp-repo/target/google-cloud-plugin-eclipse.repo-0.1.0-SNAPSHOT.zip
     *     gcp-repo/target/repository/artifacts.jar
     *     gcp-repo/target/repository/content.jar
     *     gcp-repo/target/repository/features
