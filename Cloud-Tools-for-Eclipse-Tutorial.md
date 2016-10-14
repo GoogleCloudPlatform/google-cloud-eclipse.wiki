@@ -99,9 +99,7 @@ Your system browser (e.g. Firefox) will open outside of Eclipse and ask for the 
 
 Click allow and close the window. Eclipse is now signed into your account. 
 
-To logout, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Sign out of Google... menu item.
-
-For now, if you need to use more than one account, you have to sign out of the first account and then sign into the second. Multi-account support is in development.
+To logout, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Manage Google Accounts... menu item.
 
 
 ## Deploy the Project to App Engine
