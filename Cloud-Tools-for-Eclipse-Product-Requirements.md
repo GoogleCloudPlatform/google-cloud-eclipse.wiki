@@ -40,7 +40,7 @@ CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-
 
 ## Load existing projects 
 
-If [M2Eclipse](http://www.eclipse.org/m2e/) is installed in Eclipse, then an existing Maven based project can be imported into Eclipse. 
+If your version of Eclipse supports Maven (Eclipse 4.6 Neon or Eclipse 4.5 Mars for JEE), then you can import existing Maven based project into Eclipse:
 
 1. File > Import
 
@@ -63,13 +63,10 @@ Eclipse launches a local server on your workstation that hosts your application.
 
 Log messages from the server will appear in the Eclipse console.
 
-*TBD* There are two runtimes available — App Engine Standard (Generic Server Framework) and App Engine Standard (Custom). You have to choose which one to run on. We plan to reduce this to one.
+To run your application using the App Engine Standard runtime, once you select **Run As > Run on Server** the **Run on Server** wizard opens. There you can create a new App Engine Standard runtime or use an existing one. 
 
-To run your application using the App Engine Standard runtime, once you select **Run As > Run on Server** the **Run on Server** wizard opens. There you can create a new App Engine Standard runtime or use an existing one. *(This does not work yet)*
 * To create a new App Engine Standard runtime, you select the **Manually define a new server** radio button and in the **Select the server type:** list, select the **App Engine Standard** option and click **Next**. Now you can define your new server by selecting the Cloud SDK directory and then click **Finish**.
 * To run your application on an existing App Engine Standard runtime, you select the **Choose an existing server** option in the **Run on Server** wizard and select an instance of the App Engine Standard server you would like to use and click **Next**. Then you can move the resources to the server and click **Finish**. 
-
-*TBD* You need to do a lot of manual configuration is a dialog that pops up. We should be able to autoconfigure all of this and not bother the user.
 
 Or, in a maven based project,
 
@@ -89,6 +86,9 @@ If instead of **Run As > Run on Server** you select **Debug As > Debug on Server
 
 ## Code validations for problems specific to the App Engine Standard environment
 
+
+*TBD* [not yet implemented](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/48)
+
 If you reference [a non-whitelisted class](https://cloud.google.com/appengine/docs/java/jrewhitelist) in an application targeted to the App Engine Standard environment, GEP will put a red squiggly line under the reference. (The other environments do not place any limits on which Java classes you may use.)
 
 You can exclude particular classes from this validation (e.g. test classes not actually deployed to the server), either individually or as a group. 
@@ -101,27 +101,14 @@ To deploy the application to the Google Cloud Platform:
 
 2. Get a project ID (formerly known as an application ID) from the Developer console.
 
-3. Add the project ID to your Eclipse project in the GCP settings dialog. (Project > Properties > Google > GCP > *environment* or  Google > GCP settings in the project context menu)
-
-4. Sign in to Google from inside Eclipse by clicking the Sign In to Google button. This opens a web browser where you can enter your login credentials.
-
-5. Select *Run > Deploy* or from the context menu *Deploy*
+3. Select *Run > Deploy* or from the context menu *Deploy*
 
 ### Deploy to App Engine Standard
 
 1. Get the project ID from the Developer Console.
 
-1. Set the project ID in the project by either:
-
-  + Setting the value in the *&lt;application&gt;* element in WEB-INF/appengine-web.xml
-
-  + Setting the value in Project > Properties > Google > App Engine > Project ID field
-
-  + If both are set, then the value in the Project ID field wins.
-
-1. Sign in to Google from Eclipse by clicking the Google Login button.
-
 1. From the project's context menu, select *Deploy to App Engine Standard*.
+
 
 ### Configuring the App Engine Standard deployment
 
