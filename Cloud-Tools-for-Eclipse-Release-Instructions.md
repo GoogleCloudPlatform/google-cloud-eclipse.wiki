@@ -14,6 +14,7 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
         -Dga.tracking.id=<Analytics tracking ID> \
         clean install
    ```
+   * Builds are much faster and less flaky on Linux than other platforms.
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
 1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing).
