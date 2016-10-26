@@ -1,7 +1,7 @@
 ## Install the Plug-in
 
-0. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). 
-0. If not previously installed, install the app-engine-java components into the gcloud SDK:
+0. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). You need 131 or later. (Use `gcloud -v` to check the installed version. If it's pre-131 run `gcloud components update`.) 
+0. If not previously installed, install the app-engine-java components 1.9.44 or later into the gcloud SDK:
     `$ gcloud components install app-engine-java`
 1. Launch the [Eclipse IDE for Java EE Developers 4.5](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2) or later.
 2. _Help > Install New Software_...
