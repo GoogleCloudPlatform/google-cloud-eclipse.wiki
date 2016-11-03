@@ -17,10 +17,11 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
    * Builds are much faster and less flaky on Linux than other platforms.
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
-1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing).
+1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the [google-cloud-eclipse project](https://pantheon.corp.google.com/storage/browser/google-cloud-eclipse/?project=google.com:google-cloud-eclipse).
 1. Open cloud-storage on the Resources card.
-1. Open gcloud-for-eclipse-testing
-1. Replace all the files and folders you find there with the ones you just built. You need to upload
+1. Open google-cloud-eclipse
+1. Make a new directory named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.)
+1. Upload the following files and folders you just built into the empty bucket:
 
     *     gcp-repo/target/category.xml
     *     gcp-repo/target/repository/artifacts.jar
@@ -28,9 +29,14 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
     *     gcp-repo/target/repository/features
     *     gcp-repo/target/repository/plugins
 
-  Note that all of these go into the gcloud-for-eclipse-testing bucket. Nothing goes into gcloud-for-eclipse-testing/repository
+  Note that all of these go into the google-cloud-eclipse/*version* bucket. Nothing goes into google-cloud-eclipse/*version*/repository
 
-1. Check the Share Publicly link for each of these files, including those inside gcp-repo/target/repository/features and gcp-repo/target/repository/plugins
+1. Check the Share Publicly link for each of these files, including those inside gcp-repo/target/repository/features and gcp-repo/target/repository/plugins (TODO: Is this still necessary with Lorry?)
+1. Clone the old Lorry entry.
+1. If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
+1. If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
+1. If it's a stable release, create a new versioned URL such as https://dl.google.com/eclipse/google-cloud-eclipse/*version* that points to the new version.
+1. Send the URLs of the newly created Lorry entries to a teammate for approval. 
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
 1. Make sure you can install from the update site into a clean instance of Eclipse for Java EE. 
 
