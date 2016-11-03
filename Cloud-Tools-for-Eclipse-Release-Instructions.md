@@ -31,7 +31,7 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
 
   Note that all of these go into the cloud-tools-for-eclipse/*version* directory. Nothing goes into cloud-tools-for-eclipse/*version*/repository
 
-1. Check the Share Publicly link for each of these files, including those inside gcp-repo/target/repository/features and gcp-repo/target/repository/plugins (TODO: Is this still necessary with Lorry?)
+1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
 1. Clone the old Lorry entry.
 1. If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
 1. If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
