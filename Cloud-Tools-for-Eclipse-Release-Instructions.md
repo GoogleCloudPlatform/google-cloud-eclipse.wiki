@@ -17,9 +17,9 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
    * Builds are much faster and less flaky on Linux than other platforms.
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
-1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the [google-cloud-eclipse project](https://pantheon.corp.google.com/storage/browser/google-cloud-eclipse/?project=google.com:google-cloud-eclipse).
+1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the [cloud-tools-for-eclipse project](https://pantheon.corp.google.com/storage/browser/cloud-tools-for-eclipse/?project=google.com:cloud-tools-for-eclipse).
 1. Open cloud-storage on the Resources card.
-1. Open google-cloud-eclipse
+1. Open cloud-tools-for-eclipse
 1. Make a new directory named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.)
 1. Upload the following files and folders you just built into the empty bucket:
 
@@ -29,7 +29,7 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
     *     gcp-repo/target/repository/features
     *     gcp-repo/target/repository/plugins
 
-  Note that all of these go into the google-cloud-eclipse/*version* bucket. Nothing goes into google-cloud-eclipse/*version*/repository
+  Note that all of these go into the cloud-tools-for-eclipse/*version* directory. Nothing goes into cloud-tools-for-eclipse/*version*/repository
 
 1. Check the Share Publicly link for each of these files, including those inside gcp-repo/target/repository/features and gcp-repo/target/repository/plugins (TODO: Is this still necessary with Lorry?)
 1. Clone the old Lorry entry.
