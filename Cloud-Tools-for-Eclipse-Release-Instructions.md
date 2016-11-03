@@ -21,7 +21,7 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
 1. Open cloud-storage on the Resources card.
 1. Open cloud-tools-for-eclipse
 1. Make a new directory named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.)
-1. Upload the following files and folders you just built into the empty bucket:
+1. Upload the following files and folders you just built into the empty directory created in the previous step:
 
     *     gcp-repo/target/category.xml
     *     gcp-repo/target/repository/artifacts.jar
