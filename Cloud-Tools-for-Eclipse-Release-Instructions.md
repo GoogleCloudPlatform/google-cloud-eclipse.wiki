@@ -32,14 +32,14 @@ For fishfood, we follow a fairly manual process and don't worry excessively abou
   Note that all of these go into the cloud-tools-for-eclipse/*version* directory. Nothing goes into cloud-tools-for-eclipse/*version*/repository
 
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
-1. Clone the old Lorry entry.
+1. Update Lorry.
   1. Search for "google-cloud-eclipse".
   1. Clone the approved version of the link.
   1. Update the target in the cloned entry.
-1. If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
-1. If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
-1. ~~If it's a stable release, create a new versioned URL such as https://dl.google.com/eclipse/google-cloud-eclipse/*version* that points to the new version.~~
-1. Send the URLs of the newly created Lorry entries to a teammate for approval. 
+     1. If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
+     1. If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
+     1. ~~If it's a stable release, create a new versioned URL such as https://dl.google.com/eclipse/google-cloud-eclipse/*version* that points to the new version.~~
+  1. Send the URLs of the newly created Lorry entries to a teammate for approval. 
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
 1. Make sure you can install from the update site into a clean instance of Eclipse for Java EE. 
 
