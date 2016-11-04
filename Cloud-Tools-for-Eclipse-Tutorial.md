@@ -7,7 +7,7 @@
 2. _Help > Install New Software_...
 3. Click _Add_ button to the right of the _Work with:_ field.
 4. Paste the URL of the update site 
-https://storage.googleapis.com/gcloud-for-eclipse-testing/ into the Location field. 
+https://dl.google.com/eclipse/google-cloud-eclipse/beta/ into the Location field. 
 5. Type a name of your choice into the name field.
 6. Click OK.
 7. Click the checkbox by "Cloud Tools for Eclipse."
