@@ -8,12 +8,12 @@
 1. Launch the [Eclipse IDE for Java EE Developers 4.5](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2) or later.
 2. _Help > Install New Software_...
 3. Paste the URL of the update site 
-https://dl.google.com/eclipse/google-cloud-eclipse/beta/ into the Location field and hit enter.
-4. Click the checkbox by "Cloud Tools for Eclipse."
+https://dl.google.com/eclipse/google-cloud-eclipse/beta/ into the _Work with:_ field and hit _Enter_. Eclipse will fetch a list of the remote repository contents.
+4. Click the checkbox by "_Cloud Tools for Eclipse_."
 5. Ensure _Contact all update sites during the install to find required software_ is checked.
-6. Click Next.
+6. Click _Next_.
 7. Accept the license agreement.
-8. Click Finish.
+8. Click _Finish_.
 
 [[images/addrepository.png]]
 
