@@ -25,6 +25,8 @@ There are two flows for creating a new project: Maven-based, and non-Maven-based
     [[images/nativeappenginestandardwizard.png]]
 
 2. Type a name for the project and (optionally) a Java package.
+  * You can optionally select libraries ([App Engine API](https://cloud.google.com/appengine/docs/java/apis), [App Engine Endpoints](https://cloud.google.com/endpoints/docs/frameworks/java/), and [Objectify](https://github.com/objectify/objectify/wiki)) to add to the build path of the project.
+
 3. Click Finish. 
 
 A project is created inside Eclipse which can be edited in the usual way. For example, 
