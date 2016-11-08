@@ -20,7 +20,7 @@ Cloud Tools for Eclipse uses the standard [Eclipse Web Tools Project flow](http:
 
     [[images/helloappengine.png]]
 
-#Debugging the Project Locally
+#Debugging the project locally
 
 Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
