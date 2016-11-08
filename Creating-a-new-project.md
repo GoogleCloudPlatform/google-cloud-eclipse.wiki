@@ -13,7 +13,7 @@ There are two flows for creating a new project: Maven-based, and non-Maven-based
 
     [[images/newproject.png]]
 
-2. In the filter box type "goo"
+2. In the filter box type "goo".
 3. You should see two wizards, "Google App Engine Standard Java Project" and "Maven-based Google App Engine Standard Java Project". 
 
     [[images/selectawizard.png]]
@@ -21,6 +21,9 @@ There are two flows for creating a new project: Maven-based, and non-Maven-based
 ##Non-Maven
 
 1. To create a non-Maven-based App Engine project, select the "Google App Engine Standard Java Project" wizard.
+
+    [[images/nativeappenginestandardwizard.png]]
+
 2. Type a name for the project and (optionally) a Java package.
 3. Click Finish. 
 
