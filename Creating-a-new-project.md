@@ -1,1 +1,34 @@
-#Creating a new project
+There are two flows for creating a new project: Maven-based, and non-Maven based.  The Maven-based flow generates a new App Engine Standard project, with a simple servlet, based on the [app-maven-plugin](https://github.com/GoogleCloudPlatform/app-maven-plugin). The non-Maven-based flow generates a native Eclipse project which is only buildable and runnable inside the IDE itself. 
+
+#Create a new App Engine Project
+
+1. File > New > Project...
+
+    [[images/newproject.png]]
+
+2. In the filter box type "goo"
+3. You should see two wizards, "Google App Engine Standard Java Project" and "Maven-based Google App Engine Standard Java Project". 
+
+    [[images/selectawizard.png]]
+
+##Non-Maven
+
+1. To create a non-Maven-based App Engine project, select the "Google App Engine Standard Java Project" wizard.
+2. Type a name for the project and (optionally) a Java package.
+3. Click Finish. 
+
+A project is created inside Eclipse which can be edited in the usual way. For example, 
+try editing HelloAppEngine.java inside src/main/java so that it generates HTML instead of plain text. 
+
+##Maven
+
+1. To create a Maven-based App Engine project, select the "Maven-based Google App Engine Standard Java Project" wizard.
+2. Enter a [Maven group ID and artifact ID](https://maven.apache.org/guides/mini/guide-naming-conventions.html):
+
+  [[images/mavenbasedappenginestandard.png]]
+
+3. Choose a Maven Archetype.
+
+  [[images/selectarchetype.png]]
+
+The classpath will be setup to build and run with Maven instead of the Eclipse Java builder. The project will also be buildable and runnable from the command line.
