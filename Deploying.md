@@ -30,7 +30,7 @@ To logout, either click the little Google G in the lower right hand corner of th
 
   * Check the **Google App Engine Standard Java** checkbox if it's not already checked and press the OK button.
 
-To deploy the project to App Engine Standard:
+**To deploy the project to App Engine Standard:**
 
 1. Right click/Ctrl-click on the project to open the context menu
 2. Select **Deploy to App Engine Standard**
