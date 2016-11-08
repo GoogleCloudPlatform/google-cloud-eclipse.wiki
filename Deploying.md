@@ -1,4 +1,4 @@
-This section will take you the steps of authenticating with Google and deploying your project to Google App Engine.
+This section will take you through the steps of authenticating with Google and deploying your project to Google App Engine.
 
 # Sign In to Google
 
@@ -6,11 +6,11 @@ You can sign in to a single Google account that is used to deploy your project t
 
 To sign in, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Sign in to Google... menu item. 
 
-Your system browser (e.g. Firefox, Chrome, Internet Explorer, etc) will open outside of Eclipse and ask for the three permissions it needs to manage your App Engine applications:
+Your system browser (e.g. Firefox, Chrome, Internet Explorer, etc.) will open outside of Eclipse and ask for the three permissions it needs to manage your App Engine applications:
 
 [[images/requestpermissions.png]]
 
-Click allow and close the window. Eclipse is now signed into your account. 
+Click Allow and close the window. Eclipse is now signed into your account. 
 
 To logout, either click the little Google G in the lower right hand corner of the Eclipse window or select the File > Manage Google Accounts... menu item.
 
@@ -28,7 +28,7 @@ To logout, either click the little Google G in the lower right hand corner of th
 
   * Click on **Project Facets**
 
-  * Check the **Google App Engine Standard Java** checkbox if it's not already checked and press the OK button.
+  * Check the **Google App Engine Standard Java** checkbox if it's not already checked and click the OK button.
 
 **To deploy the project to App Engine Standard:**
 
