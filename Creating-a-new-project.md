@@ -18,7 +18,7 @@ There are two flows for creating a new project: Maven-based, and native. The lat
 
     [[images/selectawizard.png]]
 
-##Native Project
+##Native Eclipse Project
 
 1. To create a non-Maven-based App Engine project, select the "Google App Engine Standard Java Project" wizard.
 2. Type a name for the project and (optionally) a Java package:
@@ -32,7 +32,7 @@ There are two flows for creating a new project: Maven-based, and native. The lat
 A project is created inside Eclipse which can be edited in the usual way. For example, 
 try editing HelloAppEngine.java inside src/main/java so that it generates HTML instead of plain text. 
 
-##Maven-based Project
+##Maven-based Eclipse Project
 
 1. To create a Maven-based App Engine project, select the "Maven-based Google App Engine Standard Java Project" wizard.
 2. Enter a [Maven group ID and artifact ID](https://maven.apache.org/guides/mini/guide-naming-conventions.html):
