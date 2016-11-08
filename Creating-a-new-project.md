@@ -21,10 +21,10 @@ There are two flows for creating a new project: Maven-based, and non-Maven-based
 ##Non-Maven
 
 1. To create a non-Maven-based App Engine project, select the "Google App Engine Standard Java Project" wizard.
+2. Type a name for the project and (optionally) a Java package:
 
     [[images/nativeappenginestandardwizard.png]]
 
-2. Type a name for the project and (optionally) a Java package.
   * You can optionally select libraries ([App Engine API](https://cloud.google.com/appengine/docs/java/apis), [App Engine Endpoints](https://cloud.google.com/endpoints/docs/frameworks/java/), and [Objectify](https://github.com/objectify/objectify/wiki)) to add to the build path of the project.
 
 3. Click Finish. 
@@ -38,6 +38,8 @@ try editing HelloAppEngine.java inside src/main/java so that it generates HTML i
 2. Enter a [Maven group ID and artifact ID](https://maven.apache.org/guides/mini/guide-naming-conventions.html):
 
   [[images/mavenbasedappenginestandard.png]]
+
+  * You can optionally select libraries ([App Engine API](https://cloud.google.com/appengine/docs/java/apis), [App Engine Endpoints](https://cloud.google.com/endpoints/docs/frameworks/java/), and [Objectify](https://github.com/objectify/objectify/wiki)) to add to the build dependencies (pom.xml) of the project.
 
 3. Choose a Maven Archetype.
 
