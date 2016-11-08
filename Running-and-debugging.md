@@ -25,10 +25,9 @@ Cloud Tools for Eclipse uses the standard [Eclipse Web Tools Project flow](http:
 
 Same as above, just select Debug As > Debug on Server instead of Run As > Run on Server. The server stops at any breakpoints you've set, and shows the Eclipse debugger view.
 
-> **Warning**: Debugging multi-module projects is not supported. This isn't a common need; but it does mean that if you debug several projects in a row, you need to remove the first project from the server before trying to debug the second. 
+# Tips
 
-#Changing the browser default
+If you develop different combinations of projects, you can create separate server configurations with different project combinations.
 
 By default Eclipse opens links using its internal web browser. You can choose a different
 browser via _Preferences > General > Web Browser_ and selecting _Use external web browser_.
-
