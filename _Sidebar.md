@@ -14,7 +14,8 @@ User Docs
 
 Contributor Docs
 
-* [Cloud Tools for Eclipse Product Requirements](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/zContrib_Cloud-Tools-for-Eclipse-Product-Requirements)
-* [Cloud Tools for Eclipse Technical Design](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/zContrib_Cloud-Tools-for-Eclipse-Technical-Design)
-* [Cloud Tools for Eclipse Release Instructions](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/zContrib_Cloud-Tools-for-Eclipse-Release-Instructions)
+* [Contributor Instructions](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/blob/master/CONTRIBUTING.md)
+* [Product Requirements](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/zContrib_Cloud-Tools-for-Eclipse-Product-Requirements)
+* [Technical Design](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/zContrib_Cloud-Tools-for-Eclipse-Technical-Design)
+* [Release Instructions](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/zContrib_Cloud-Tools-for-Eclipse-Release-Instructions)
 
