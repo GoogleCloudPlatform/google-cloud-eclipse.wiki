@@ -1,4 +1,11 @@
-There are two flows for creating a new project: Maven-based, and non-Maven based. The non-Maven-based flow generates a native Eclipse project which is only buildable and runnable inside the IDE itself. The Maven-based flow generates a new App Engine Standard project, with a simple servlet, based on the [app-maven-plugin](https://github.com/GoogleCloudPlatform/app-maven-plugin). 
+
+> **Warning**: The word *project* is overloaded in what follows. Two kinds of 
+> projects are discussed here: 
+> * An *Eclipse Project*, including an Eclipse App Engine Project, comprises 
+>   the code on your local development workstation. It has facets and is created inside Eclipse.
+> * An *App Engine Project* is the deployed server side project running on the Google Cloud Platform. It is created in the Cloud Console, and supplies a project ID.
+
+There are two flows for creating a new project: Maven-based, and non-Maven based. The non-Maven-based flow generates a native Eclipse project which is only buildable and runnable inside the IDE itself. The Maven-based flow generates a new App Engine Standard project, with a simple servlet, based on the [appengine-maven-plugin](https://github.com/GoogleCloudPlatform/app-maven-plugin). 
 
 #Create a new App Engine Project
 
