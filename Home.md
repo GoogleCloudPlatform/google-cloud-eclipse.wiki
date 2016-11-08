@@ -1,5 +1,3 @@
-#Cloud Tools for Eclipse
-
 Welcome to the documentation wiki for the Cloud Tools for Eclipse!
 
 ##What is it?
@@ -27,13 +25,13 @@ The Cloud Tools for Eclipse is intended to replace the Cloud features of GPE. Th
 ###[Installation and setup](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Installation-and-setup)
 ###[Creating a new project](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Creating-a-new-project)
 ###[Running and debugging](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Running-and-debugging)
-###[Deploying](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Deploying}
+###[Deploying](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Deploying)
 
 ##Support
 
 Please help us improve the Cloud Tools for Eclipse by filing issues and feature requests. The more the merrier!
 
-You can also post questions to the general discussion group for Google's Cloud Developer Tools, located at <https://groups.google.com/forum/?fromgroups#!forum/google-cloud-dev>.
+You can also post questions to the general discussion group for Google's Cloud Developer Tools, located [here](https://groups.google.com/forum/?fromgroups#!forum/google-cloud-dev).
 
 ##Contributing
 
