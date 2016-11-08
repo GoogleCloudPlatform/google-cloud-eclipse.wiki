@@ -7,7 +7,7 @@
 
 There are two flows for creating a new project: Maven-based, and native. The latter flow generates a native Eclipse project, with a simple servlet, which is only buildable and runnable inside the IDE itself. The Maven-based flow generates a new App Engine Standard project, with a simple servlet, based on the [appengine-maven-plugin](https://github.com/GoogleCloudPlatform/app-maven-plugin).
 
-#Create a new App Engine Project
+#Create a new Eclipse App Engine Project
 
 1. File > New > Project...
 
