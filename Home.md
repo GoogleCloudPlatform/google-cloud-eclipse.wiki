@@ -25,7 +25,7 @@ Cloud Tools for Eclipse is intended to replace the Cloud features of GPE. The re
 ###[Installation and setup](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Installation-and-setup)
 
 If you're just looking for the update site, it's:
-**https://dl.google.com/eclipse/google-cloud-eclipse/beta/**
+**htt<span>ps://dl.go</span>ogle.com/eclipse/google-cloud-eclipse/beta/**
 
 ###[Creating a new project](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Creating-a-new-project)
 ###[Running and debugging](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Running-and-debugging)
