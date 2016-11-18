@@ -13,9 +13,9 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
           `git push origin <this_release_name>`
 1. Build the binary with
    ```
-    mvn -Doauth.client.id=_<OAuth client ID>_ \
-        -Doauth.client.secret=_<OAuth client secret>_ \
-        -Dga.tracking.id=_<Analytics tracking ID>_ \
+    mvn -Doauth.client.id=<OAuth client ID> \
+        -Doauth.client.secret=<OAuth client secret> \
+        -Dga.tracking.id=<Analytics tracking ID>_ \
         clean install
    ```
    * Builds are much faster and less flaky on Linux than other platforms.
