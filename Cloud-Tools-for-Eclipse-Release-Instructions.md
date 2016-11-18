@@ -1,12 +1,16 @@
 Currently, we follow a fairly manual process. We want to automate this and make it more robust.
 
-1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github.
+TBD: tagging isn't working very well. Maybe build off a protected branch instead?
+
+1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. 
 1. In your local client, checkout the master branch:
      `git checkout master`
 1. Sync with origin/master:
          `git pull`
 1. Checkout a release branch: `git checkout -b <this_release_name>`. Release name can be the same as the tag used in step 1.
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
+1. Push the release branch to github:
+          `git push origin <this_release_name>`
 1. Build the binary with
    ```
     mvn -Doauth.client.id=<OAuth client ID> \
@@ -17,24 +21,25 @@ Currently, we follow a fairly manual process. We want to automate this and make 
    * Builds are much faster and less flaky on Linux than other platforms.
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
-1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the [cloud-tools-for-eclipse project](https://pantheon.corp.google.com/storage/browser/cloud-tools-for-eclipse/?project=google.com:cloud-tools-for-eclipse).
+1. Login into the [cloud console in a browser](https://console.developers.google.com) and open the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing).
 1. Open cloud-storage on the Resources card.
-1. Open cloud-tools-for-eclipse
-1. Upload the following files and folders you just built into the empty directory created in the previous step:
+1. Open gcloud-for-eclipse-testing
+1. Upload the following one file and two folders you just built into the empty directory created in the previous step:
 
     *     gcp-repo/target/repository/content.jar
     *     gcp-repo/target/repository/features
     *     gcp-repo/target/repository/plugins
 
-  Note that all of these go into the cloud-tools-for-eclipse/*version* directory. Nothing goes into cloud-tools-for-eclipse/*version*/repository
+  Note that all of these go into the gcloud-for-eclipse-testing directory. Nothing goes into gcloud-for-eclipse-testing/repository
 
-1. Run kokoro "Build with parameters" on the google-cloud-eclipse project. (TBD: should we use a separate branch?)
-1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. It will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805
-1. Use gsutil to copy that bucket to your local workstation.
+1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
+1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
+1. Use gsutil to copy that bucket to a directory named `signed` your local workstation:
+        `gsutil cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .`
 1. Run Eclipse from the command line to generate artifacts.jar:
  `"/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher -metadataRepositoryName 'Google Cloud Tools for Eclipse' -metadataRepository file:/Users/elharo/signed -artifactRepositoryName 'Google Cloud Tools for Eclipse' -artifactRepository file:///Users/elharo/signed -source /Users/elharo/plugin -publishArtifacts -compress`
-1. Upload your newly created artifacts.jar into the GCS bucket kokoro created.
-1. Make a new directory named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.)
+1. Upload your newly created artifacts.jar from your local `plugin` directory (or whatever argument you gave for -source) into the GCS bucket kokoro previously created.
+1. Make a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
 1. Copy kokoro's GCS bucket into your newly created, versioned bucket. 
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
 1. Update Lorry.
