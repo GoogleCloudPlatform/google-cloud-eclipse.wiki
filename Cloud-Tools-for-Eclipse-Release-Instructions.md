@@ -31,7 +31,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
     $ gsutil cp -r gcp-repo/target/repository/plugins gs://gcloud-for-eclipse-testing
     ```
 
-1. Give kokoro read permissions to your newly uploaded files:
+1. Grant kokoro read permissions to your newly uploaded files:
      ```
       $ gsutil acl ch -r -u kokoro-dedicated@system.gserviceaccount.com:READ gs://gcloud-for-eclipse-testing 
      ```
