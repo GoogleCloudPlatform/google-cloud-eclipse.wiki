@@ -40,7 +40,11 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
 1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
 1. Use gsutil to copy that bucket to a directory named `signed` on your local workstation:
-        `gsutil cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .`
+        ```
+        $ mkdir signed
+        $ cd signed
+        $ gsutil cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .
+        ```
 1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g. 
 
      ```
@@ -50,7 +54,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
       -metadataRepository file:/Users/elharo/finished/repository \
       -artifactRepositoryName 'Google Cloud Tools for Eclipse' \
       -artifactRepository file:/Users/elharo/finished/repository \
-      -source /Users/elharo/plugin \
+      -source /Users/elharo/signed \
       -publishArtifacts
       ```
 1. Create a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
