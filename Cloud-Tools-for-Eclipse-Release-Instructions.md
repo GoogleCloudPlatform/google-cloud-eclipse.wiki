@@ -39,11 +39,11 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
 
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
 1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
-1. Use gsutil to copy that bucket to a directory named `signed` your local workstation:
+1. Use gsutil to copy that bucket to a directory named `signed` on your local workstation:
         `gsutil cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .`
-1. Run Eclipse from the command line to generate artifacts.jar:
+1. Run Eclipse from the command line to generate artifacts.jar. E.g. 
  `"/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher -metadataRepositoryName 'Google Cloud Tools for Eclipse' -metadataRepository file:/Users/elharo/signed -artifactRepositoryName 'Google Cloud Tools for Eclipse' -artifactRepository file:///Users/elharo/signed -source /Users/elharo/plugin -publishArtifacts -compress`
-1. Make a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
+1. Create a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
 1. Upload your newly created artifacts.jar, content.jar, and features and plugins directories from your local `signed` directory (or whatever argument you gave for -source) into the new versioned GCS bucket.
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
 1. Verify that you can install the plugin into Eclipse from the public link. 
