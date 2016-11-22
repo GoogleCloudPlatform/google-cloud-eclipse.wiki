@@ -24,8 +24,9 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
 1. Run `gcloud auth login` in a terminal and login with your google.com credentials. 
 1. `$ gcloud config set project google.com:gcloud-for-eclipse-testing`
 1. Delete everything in the gcloud-for-eclipse-testing bucket. _TBD: command_
-1. With gsutil upload the following one file and two folders you just built into the gcloud-for-eclipse-testing bucket in the the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing):
+1. With gsutil upload the following two files and two folders you just built into the gcloud-for-eclipse-testing bucket in the the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing):
     ```
+    $ gsutil cp gcp-repo/target/repository/artifacts.jar gs://gcloud-for-eclipse-testing
     $ gsutil cp gcp-repo/target/repository/content.jar gs://gcloud-for-eclipse-testing
     $ gsutil cp -r gcp-repo/target/repository/features gs://gcloud-for-eclipse-testing
     $ gsutil cp -r gcp-repo/target/repository/plugins gs://gcloud-for-eclipse-testing
@@ -45,6 +46,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
 1. Make a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
 1. Upload your newly created artifacts.jar, content.jar, and features and plugins directories from your local `signed` directory (or whatever argument you gave for -source) into the new versioned GCS bucket.
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
+1. Verify that you can install the plugin into Eclipse from the public link. 
 1. Update Lorry.
   1. Search for "google-cloud-eclipse".
   1. Clone the approved version of the link.
