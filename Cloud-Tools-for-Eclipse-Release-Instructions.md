@@ -50,7 +50,6 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
   1. Clone the approved version of the link.
      * If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
      * If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
-     * ~~If it's a stable release, create a new versioned URL such as https://dl.google.com/eclipse/google-cloud-eclipse/*version* that points to the new version.~~
   1. Update the target in the cloned entry.
   1. Send the URLs of the newly created Lorry entries to a teammate for approval. 
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
