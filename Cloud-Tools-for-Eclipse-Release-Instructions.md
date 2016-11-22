@@ -31,6 +31,11 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
     $ gsutil cp -r gcp-repo/target/repository/plugins gs://gcloud-for-eclipse-testing
     ```
 
+1. Give kokoro read permissions to your newly uploaded files:
+     ```
+      $ gsutil acl ch -r -u kokoro-dedicated@system.gserviceaccount.com:READ gs://gcloud-for-eclipse-testing 
+     ```
+
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
 1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
 1. Use gsutil to copy that bucket to a directory named `signed` your local workstation:
