@@ -58,8 +58,9 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
       -source /Users/elharo/signed \
       -publishArtifacts
       ```
+1. Run org.eclipse.equinox.p2.publisher.CategoryPublisher _(details in progress)_
 1. Create a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
-1. Upload your newly created artifacts.jar, content.jar, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into the new versioned GCS bucket.
+1. Upload your newly created artifacts.xml, content.xml, category.xml, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into the new versioned GCS bucket.
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
 1. Verify that you can install the plugin into Eclipse from the public link. 
 1. Update Lorry.
