@@ -22,6 +22,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
 1. Run `gcloud auth login` in a terminal and login with your google.com credentials. 
+1. `$ gcloud config set project google.com:gcloud-for-eclipse-testing`
 1. Open gcloud-for-eclipse-testing
 1. With gsutil upload the following one file and two folders you just built into the gcloud-for-eclipse-testing bucket in the the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing):
 
