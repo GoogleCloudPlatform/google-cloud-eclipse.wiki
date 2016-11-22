@@ -26,6 +26,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
 1. Delete everything in the gcloud-for-eclipse-testing bucket. _TBD: command_
 1. With gsutil upload the following two files and two folders you just built into the gcloud-for-eclipse-testing bucket in the the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing):
     ```
+    $ gsutil cp gcp-repo/target/category.xml gs://gcloud-for-eclipse-testing
     $ gsutil cp gcp-repo/target/repository/artifacts.jar gs://gcloud-for-eclipse-testing
     $ gsutil cp gcp-repo/target/repository/content.jar gs://gcloud-for-eclipse-testing
     $ gsutil cp -r gcp-repo/target/repository/features gs://gcloud-for-eclipse-testing
