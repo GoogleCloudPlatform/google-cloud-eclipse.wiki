@@ -42,9 +42,8 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
         `gsutil cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .`
 1. Run Eclipse from the command line to generate artifacts.jar:
  `"/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher -metadataRepositoryName 'Google Cloud Tools for Eclipse' -metadataRepository file:/Users/elharo/signed -artifactRepositoryName 'Google Cloud Tools for Eclipse' -artifactRepository file:///Users/elharo/signed -source /Users/elharo/plugin -publishArtifacts -compress`
-1. Upload your newly created artifacts.jar from your local `plugin` directory (or whatever argument you gave for -source) into the GCS bucket kokoro previously created.
 1. Make a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
-1. Copy kokoro's GCS bucket into your newly created, versioned bucket. 
+1. Upload your newly created artifacts.jar, content.jar, and features and plugins directories from your local `signed` directory (or whatever argument you gave for -source) into the new versioned GCS bucket.
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
 1. Update Lorry.
   1. Search for "google-cloud-eclipse".
