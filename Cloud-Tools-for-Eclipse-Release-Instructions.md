@@ -25,10 +25,11 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
 1. `$ gcloud config set project google.com:gcloud-for-eclipse-testing`
 1. Delete everything in the gcloud-for-eclipse-testing bucket. _TBD: command_
 1. With gsutil upload the following one file and two folders you just built into the gcloud-for-eclipse-testing bucket in the the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing):
-
-    `gsutil cp gcp-repo/target/repository/content.jar gs://gcloud-for-eclipse-testing`
-    `gsutil cp -r gcp-repo/target/repository/features gs://gcloud-for-eclipse-testing`
-    `gsutil cp -r gcp-repo/target/repository/plugins gs://gcloud-for-eclipse-testing`
+    ```
+    $ gsutil cp gcp-repo/target/repository/content.jar gs://gcloud-for-eclipse-testing
+    $ gsutil cp -r gcp-repo/target/repository/features gs://gcloud-for-eclipse-testing
+    $ gsutil cp -r gcp-repo/target/repository/plugins gs://gcloud-for-eclipse-testing
+    ```
 
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
 1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
