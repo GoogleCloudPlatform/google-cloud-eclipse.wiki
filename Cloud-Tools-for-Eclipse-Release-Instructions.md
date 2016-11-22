@@ -51,7 +51,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
       -artifactRepositoryName 'Google Cloud Tools for Eclipse' \
       -artifactRepository file:/Users/elharo/signed \
       -source /Users/elharo/plugin \
-      -publishArtifacts -compress
+      -publishArtifacts
       ```
 1. Create a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
 1. Upload your newly created artifacts.jar, content.jar, and features and plugins directories from your local `signed` directory (or whatever argument you gave for -source) into the new versioned GCS bucket.
