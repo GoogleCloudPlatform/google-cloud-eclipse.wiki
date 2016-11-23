@@ -19,13 +19,13 @@ Cloud Tools for Eclipse is intended to replace the Cloud features of GPE. The re
 ###Requirements
 
 * Java 7 or later
-* Eclipse 4.5 (Mars) for JEE Developers or later
+* Eclipse 4.5 (Mars) or later
 * [The Google Cloud SDK](https://cloud.google.com/sdk)
 
 ###[Installation and setup](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Installation-and-setup)
 
 If you're just looking for the update site, it's:
-**htt<span>ps://dl.go</span>ogle.com/eclipse/google-cloud-eclipse/beta/**
+**https://dl.google.com/eclipse/google-cloud-eclipse/beta/**
 
 ###[Creating a new project](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Creating-a-new-project)
 ###[Running and debugging](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Running-and-debugging)
