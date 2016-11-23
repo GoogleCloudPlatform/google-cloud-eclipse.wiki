@@ -61,6 +61,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
       -source /Users/elharo/signed \
       -publishArtifacts
       ```
+    Note: you must use full paths for -metadataRepository, -artifactRepository, and -source. -metadataRepository and -artifactRepository take a file URL, while source uses only a path.
 1. Run org.eclipse.equinox.p2.publisher.CategoryPublisher _(details in progress)_
 1. Create a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
 1. Upload your newly created artifacts.xml, content.xml, category.xml, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into the new versioned GCS bucket.
