@@ -17,4 +17,4 @@ https://dl.google.com/eclipse/google-cloud-eclipse/beta/ into the _Work with:_ f
 
 [[images/addrepository.png]]
 
-Depending on what other packages are already installed in your version of Eclipse, you may or may not be warned that ["You are installing software that contains unsigned content. The authenticity or validity of this software cannot be established."](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/1017). Say OK. 
+Depending on what other packages are already installed in your version of Eclipse, you may or may not be warned that ["You are installing software that contains unsigned content. The authenticity or validity of this software cannot be established."](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/1017) Say OK. 
