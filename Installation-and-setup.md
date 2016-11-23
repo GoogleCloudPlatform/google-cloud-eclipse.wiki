@@ -5,7 +5,7 @@
 
 #Install the Cloud Tools for Eclipse
 
-1. Launch the [Eclipse IDE for Java EE Developers 4.5](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2) or later.
+1. Launch the [Eclipse IDE 4.5](https://eclipse.org/downloads/packages/release/Mars/2) or later.
 2. _Help > Install New Software_...
 3. Paste the URL of the update site 
 https://dl.google.com/eclipse/google-cloud-eclipse/beta/ into the _Work with:_ field and hit _Enter_. Eclipse will fetch a list of the remote repository contents.
@@ -17,4 +17,4 @@ https://dl.google.com/eclipse/google-cloud-eclipse/beta/ into the _Work with:_ f
 
 [[images/addrepository.png]]
 
-You'll be warned that [the plug-in is unsigned](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/89). Say OK. 
+Depending on what other packages are already installed in your version of Eclipse, you may or may not be warned that ["You are installing software that contains unsigned content. The authenticity or validity of this software cannot be established."](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/1017). Say OK. 
