@@ -80,7 +80,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
 1. Create a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
 1. Upload your newly created artifacts.xml, content.xml, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into the new versioned GCS bucket.
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
-1. Verify that you can install the plugin into Eclipse from the public link. 
+1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/_version_/. Links that begin with https://storage.cloud.google.com/ do not work. 
 1. Update Lorry.
   1. Search for "google-cloud-eclipse".
   1. Clone the approved version of the link.
