@@ -5,8 +5,8 @@
 User Docs
 * [[Installation and setup|Installation-and-setup]]
 * [[Creating a new project|Creating-a-new-project]]
-* [[Deploying|Deploying]]
 * [[Running and debugging|Running-and-debugging]]
+* [[Deploying|Deploying]]
 * [[Migration from the Google Plugin for Eclipse (GPE)|Migration-from-the-Google-Plugin-for-Eclipse-(GPE)]]
 * [[Cloud Tools for Eclipse Tutorial|Cloud-Tools-for-Eclipse-Tutorial]]
 
