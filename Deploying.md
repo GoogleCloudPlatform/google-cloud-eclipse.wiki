@@ -1,4 +1,4 @@
-This section will take you through the steps of authenticating with Google and deploying your project to Google App Engine.
+This page takes you through the steps of authenticating with Google and deploying your project to Google App Engine.
 
 # Sign In to Google
 
