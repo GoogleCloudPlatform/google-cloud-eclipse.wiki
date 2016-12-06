@@ -67,6 +67,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
       -publishArtifacts
       ```
     Note: you must use full paths for -metadataRepository, -artifactRepository, and -source. -metadataRepository and -artifactRepository take a file URL, while source uses only a path.
+1. *TBD* Where do we get category.xml from?
 1. Run org.eclipse.equinox.p2.publisher.CategoryPublisher.
 
      ```
