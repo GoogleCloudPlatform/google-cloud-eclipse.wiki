@@ -22,7 +22,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
 1. Run `gcloud auth login` in a terminal and login with your google.com credentials. 
-1. `$ gcloud config set project google.com:gcloud-for-eclipse-testing`
+1. `gcloud config set project google.com:gcloud-for-eclipse-testing`
 1. Delete everything in the gcloud-for-eclipse-testing bucket.
 
     ```
@@ -68,7 +68,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
       ```
     Note: you must use full paths for -metadataRepository, -artifactRepository, and -source. -metadataRepository and -artifactRepository take a file URL, while source uses only a path.
 1. Copy category.xml into your home directory:
-      $ gsutil cp gs://gcloud-for-eclipse-testing/category.xml ..
+      gsutil cp gs://gcloud-for-eclipse-testing/category.xml ..
 1. Run org.eclipse.equinox.p2.publisher.CategoryPublisher.
 
      ```
