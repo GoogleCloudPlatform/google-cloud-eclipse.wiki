@@ -39,6 +39,10 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
     ```
 
 1. (Optional) If you want to send out a testing link before signing the binaries you can share these files publicly and send the public link to trusted testers or team members.
+     ```
+     gsutil acl ch -r -u AllUsers:R gs://gcloud-for-eclipse-testing 
+     ```
+ 
 1. Grant kokoro read permissions to your newly uploaded files:
      ```
       gsutil acl ch -r -u kokoro-dedicated@system.gserviceaccount.com:READ gs://gcloud-for-eclipse-testing 
