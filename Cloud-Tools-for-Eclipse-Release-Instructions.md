@@ -57,7 +57,6 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
      $ gsutil cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .
      ```
 
-1. `rm artifacts.jar; rm content.jar`. i.e. delete the downloaded local copies of artifacts.jar and  content.jar. The next step will rebuild them.
 1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g. 
 
      ```
