@@ -8,7 +8,7 @@
 1. Launch the [Eclipse IDE 4.5](https://eclipse.org/downloads/packages/release/Mars/2) or later.
 2. _Help > Install New Software_...
 3. Paste the URL of the update site 
-https://dl.google.com/eclipse/google-cloud-eclipse/beta/ into the _Work with:_ field and hit _Enter_. Eclipse will fetch a list of the remote repository contents.
+**htt<span></span>ps://dl.google.com/eclipse/google-cloud-eclipse/beta/** into the _Work with:_ field and hit _Enter_. Eclipse will fetch a list of the remote repository contents.
 4. Click the checkbox by "_Cloud Tools for Eclipse_."
 5. Ensure _Contact all update sites during the install to find required software_ is checked.
 6. Click _Next_.
