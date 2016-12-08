@@ -1,5 +1,5 @@
 #Install the Cloud SDK
-1. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). You need version 131 or later. (Use `gcloud -v` to check the installed version. If it's pre-131 run `gcloud components update`.) 
+1. If not already installed, install the [Google Cloud SDK](https://cloud.google.com/sdk/). You need version 133 or later. (Use `gcloud -v` to check the installed version. If it's pre-133 run `gcloud components update`.) 
 2. If not previously installed, install the app-engine-java components 1.9.44 or later into the Cloud SDK:
     `$ gcloud components install app-engine-java`
 
