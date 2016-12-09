@@ -72,8 +72,9 @@ Currently, we follow a fairly manual process. We want to automate this and make 
       -publishArtifacts
       ```
     Note: you must use full paths for -metadataRepository, -artifactRepository, and -source. -metadataRepository and -artifactRepository take a file URL, while source uses only a path.
-1. Copy category.xml into your home directory:
-      gsutil cp gs://gcloud-for-eclipse-testing/category.xml ..
+1. Copy _category.xml_ into your home directory:
+      `gsutil cp gs://gcloud-for-eclipse-testing/category.xml ..`
+
 1. Run org.eclipse.equinox.p2.publisher.CategoryPublisher.
 
      ```
