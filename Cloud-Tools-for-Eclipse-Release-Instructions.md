@@ -86,21 +86,20 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -categoryQualifier 
      ```
 
-1. Upload your newly created artifacts.xml, content.xml, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into a versioned directory in the gs://cloud-tools-for-eclipse bucket.
+1. Upload your newly created artifacts.xml, content.xml, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into a versioned directory (e.g. 1.0-beta-6) in the gs://cloud-tools-for-eclipse bucket.
      ```
-     gsutil cp artifacts.xml gs://cloud-tools-for-eclipse/1.0-beta-6/
-     gsutil cp content.xml gs://cloud-tools-for-eclipse/1.0-beta-6/
-     gsutil cp -R features gs://cloud-tools-for-eclipse/1.0-beta-6/
-     gsutil -m cp -R plugins gs://cloud-tools-for-eclipse/1.0-beta-6/
+     gsutil cp artifacts.xml gs://cloud-tools-for-eclipse/*version*/
+     gsutil cp content.xml gs://cloud-tools-for-eclipse/*version*/
+     gsutil cp -R features gs://cloud-tools-for-eclipse/*version*/
+     gsutil -m cp -R plugins gs://cloud-tools-for-eclipse/*version*/
       ```
 
 1. Give the world read permissions to these files:
      ```
-     gsutil -m acl ch -r -u AllUsers:R gs://cloud-tools-for-eclipse/1.0-beta-6
+     gsutil -m acl ch -r -u AllUsers:R gs://cloud-tools-for-eclipse/*version*
      ```
 
-1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
-1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/_version_/. Links that begin with https://storage.cloud.google.com/ do not work. 
+1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/*version*/. Links that begin with https://storage.cloud.google.com/ do not work. 
 1. Update Lorry.
   1. Search for "google-cloud-eclipse".
   1. Clone the approved version of the link.
