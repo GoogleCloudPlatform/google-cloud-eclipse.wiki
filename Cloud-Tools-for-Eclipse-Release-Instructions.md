@@ -38,7 +38,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 
 1. (Optional) If you want to send out a testing link before signing the binaries you can share these files publicly and send the public link to trusted testers or team members.
      ```
-     gsutil acl ch -r -u AllUsers:R gs://gcloud-for-eclipse-testing 
+     gsutil -m acl ch -r -u AllUsers:R gs://gcloud-for-eclipse-testing 
      ```
  
 1. Grant kokoro read permissions to your newly uploaded files:
