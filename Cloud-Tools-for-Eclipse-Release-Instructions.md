@@ -85,8 +85,15 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -categoryDefinition file:/Users/elharo/category.xml 
      -categoryQualifier 
      ```
-1. Create a new GCS bucket named after the version (e.g. 1.0-beta-1, 1.0-beta-2, 1.0, 1.0.1, etc.) in the [cloud-tools-for-eclipse](https://pantheon.corp.google.com/storage/browser?project=cloud-tools-for-eclipse) project.
-1. Upload your newly created artifacts.xml, content.xml, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into the new versioned GCS bucket.
+
+1. Upload your newly created artifacts.xml, content.xml, and features and plugins directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for -artifactRepository) into a versioned directory in the gs://cloud-tools-for-eclipse bucket.
+     ```
+     gsutil cp artifacts.xml gs://cloud-tools-for-eclipse/1.0-beta-6/
+     gsutil cp content.xml gs://cloud-tools-for-eclipse/1.0-beta-6/
+     gsutil cp -R features gs://cloud-tools-for-eclipse/1.0-beta-6/
+     gsutil -m cp -R plugins gs://cloud-tools-for-eclipse/1.0-beta-6/
+      ````
+
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
 1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/_version_/. Links that begin with https://storage.cloud.google.com/ do not work. 
 1. Update Lorry.
