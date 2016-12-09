@@ -92,7 +92,12 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      gsutil cp content.xml gs://cloud-tools-for-eclipse/1.0-beta-6/
      gsutil cp -R features gs://cloud-tools-for-eclipse/1.0-beta-6/
      gsutil -m cp -R plugins gs://cloud-tools-for-eclipse/1.0-beta-6/
-      ````
+      ```
+
+1. Give the world read permissions to these files:
+     ```
+     gsutil -m acl ch -r -u AllUsers:R gs://cloud-tools-for-eclipse/1.0-beta-6
+     ```
 
 1. Check the Share Publicly link for each of these files, including those inside cloud-tools-for-eclipse/*version*/features and cloud-tools-for-eclipse/*version*/plugins
 1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/_version_/. Links that begin with https://storage.cloud.google.com/ do not work. 
