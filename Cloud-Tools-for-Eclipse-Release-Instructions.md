@@ -55,6 +55,10 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      gsutil -m cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .
      ```
 
+1. Verify the oAuth client ID and client secret are burned into the jar you downloaded:
+     ```
+     javap -private -classpath plugins/com.google.cloud.tools.eclipse.appengine.login_0.1.0.*.jar -constants  com.google.cloud.tools.eclipse.appengine.login.Constants
+     ````
 1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g. 
 
      ```
