@@ -50,9 +50,9 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
 1. Use gsutil to copy that bucket to a directory named `signed` on your local workstation:
      ```
-     $ mkdir signed
-     $ cd signed
-     $ gsutil cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .
+     mkdir signed
+     cd signed
+     gsutil -m cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .
      ```
 
 1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g. 
