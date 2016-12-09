@@ -1,7 +1,5 @@
 Currently, we follow a fairly manual process. We want to automate this and make it more robust.
 
-TBD: tagging isn't working very well. Maybe build off a protected branch instead?
-
 1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. 
 1. In your local client, checkout the master branch:
      `git checkout master`
@@ -35,7 +33,7 @@ TBD: tagging isn't working very well. Maybe build off a protected branch instead
     gsutil cp gcp-repo/target/repository/artifacts.jar gs://gcloud-for-eclipse-testing
     gsutil cp gcp-repo/target/repository/content.jar gs://gcloud-for-eclipse-testing
     gsutil cp -r gcp-repo/target/repository/features gs://gcloud-for-eclipse-testing
-    gsutil cp -r gcp-repo/target/repository/plugins gs://gcloud-for-eclipse-testing
+    gsutil -m cp -r gcp-repo/target/repository/plugins gs://gcloud-for-eclipse-testing
     ```
 
 1. (Optional) If you want to send out a testing link before signing the binaries you can share these files publicly and send the public link to trusted testers or team members.
