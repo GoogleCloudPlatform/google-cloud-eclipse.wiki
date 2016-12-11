@@ -20,7 +20,14 @@ Once you have installed Cloud Tools for Eclipse:
    Some projects may have other facets selected too. As long as they don't conflict with these three facets,
    leave them alone. 
 1. Click **OK**.
-1. *TBD* [The servlet API isn't found. We need to add it](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/1099).
+1. Select the project in the Package Explorer. 
+1. From the bottom of the context menu, select **Properties**.
+1. In the Properties dialog, select "Targeted Runtimes". 
+1. Click **New**.
+1. In the dialog that opens select **Google > App Engine Standard Runtime**.
+1. Click Finish.
+1. Verify the Runtime you just created is selected. 
+1. Click **OK** to close the dialog. 
 1. Select the project in the Package Explorer. 
 1. From the bottom of the context menu, select **Properties**.
 1. In the Properties dialog, select "Deployment Assembly".
