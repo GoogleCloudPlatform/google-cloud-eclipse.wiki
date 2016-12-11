@@ -2,10 +2,9 @@
 
 The Google Plugin for Eclipse will not be supported past Eclipse 4.6 Neon. Developers should uninstall it and replace its functionality as follows:
 
-* For App Engine, install Cloud Tools for Eclipse instead.
+* For App Engine, [install Cloud Tools for Eclipse](https://cloud.google.com/eclipse/docs/quickstart) instead. This uninstalls GPE at the same time. 
 * For GWT, install the [GWT Eclipse plugin](https://github.com/gwt-plugins/gwt-eclipse-plugin).
 
-__TBD: Add instructions for uninstalling GPE *__
 
 No changes to your code are required. 
 
