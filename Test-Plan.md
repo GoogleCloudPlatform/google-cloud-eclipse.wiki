@@ -20,8 +20,19 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 7. Click the G.
 
-8. A pop-uo should appear in the center of the screen. If any accounts are listed, click the "Sign Out..." button.
+8. A pop-up should appear in the center of the screen. If any accounts are listed, click the "Sign Out..." button.
 
 9. Click the G again. Your web browser should open showing a list of accounts. Login with whichever one you want to test deployment later. Follow the flow and you should see "Received verification code. You may now close this window...". Close the window.
 
-10. Back in Eclipse
+10. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project. 
+
+11. In HelloAppEngine.java change 
+
+    `response.getWriter().print("Hello App Engine!\r\n");`
+
+    to 
+
+    `response.getWriter().print("Hello _Today's date_!\r\n");`
+
+    and save the file. 
+
