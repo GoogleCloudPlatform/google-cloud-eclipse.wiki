@@ -6,6 +6,14 @@ If regressions are encountered, file and fix the relevant bugs. Then cut a new r
 
 Particular problems to look for are noted below. However, this is far from an exhaustive list. If you find anything suspicious, file a bug and alert the team. Feel free to look for additional problems not covered here, especially around any features that may have been added since the last release. 
 
+## Prerequisites
+
+1. Create a GCP project in the Cloud Console. Note the account you signed in with and the project ID. You'll need both of these later. 
+
+2. If necessary, create an App Engine App in this project. *TBD: link to instructions*
+
+## Install
+
 1. Open a clean instance of Eclipse 4.5 or 4.6. This should not be the same instance you use for day-to-day development. 
 
 2. Switch to a new empty workspace (**File > Switch Workspace > Other...**). 
@@ -16,6 +24,8 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 5. Restart Eclipse.
 
+## Login
+
 6. **Verify** You should see a small rainbow colored G in the lower right hand side of the Eclipse window. If not, the plugin may not be installed properly.
 
 7. Click the G.
@@ -23,6 +33,9 @@ Particular problems to look for are noted below. However, this is far from an ex
 8. A pop-up should appear in the center of the screen. If any accounts are listed, click the "Sign Out..." button.
 
 9. Click the G again. Your web browser should open showing a list of accounts. Login with whichever one you want to test deployment later. Follow the flow and you should see "Received verification code. You may now close this window...". Close the window.
+
+
+## Create a New Project and Run it Locally
 
 10. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project. 
 
@@ -43,3 +56,18 @@ Particular problems to look for are noted below. However, this is far from an ex
 14. A web browser (possibly internal to Eclipse) should open up and show you the Hello World HTML page. Click the link to "The servlet".
 
 15. **Verify** that you see "Hello _Today's date_!"
+
+## Deploy
+
+
+16. In the Eclipse Package Explorer, select your project and activate the context menu.
+
+17. Select **Deploy to App Engine Standard...**
+
+18.  **Verify** that the account you logged in with earlier is already selected.
+
+19. Type in the project ID you previously registered in the Cloud Console.
+
+20. Click Deploy. 
+
+21. **Verify**
