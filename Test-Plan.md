@@ -36,3 +36,10 @@ Particular problems to look for are noted below. However, this is far from an ex
 
     and save the file. 
 
+12. Right click and select **Run As > Run on Server** from the context menu.
+
+13. Click through the next two screens.
+
+14. A web browser (possibly internal to Eclipse) should open up and show you the Hello World HTML page. Click the link to "The servlet".
+
+15. **Verify** that you see "Hello _Today's date_!"
