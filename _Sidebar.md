@@ -18,4 +18,4 @@ Contributor Docs
 * [[Product Requirements|Cloud-Tools-for-Eclipse-Product-Requirements]]
 * [[Technical Design|Cloud-Tools-for-Eclipse-Technical-Design]]
 * [[Release Instructions|Cloud-Tools-for-Eclipse-Release-Instructions]]
-* [[Test Plan|Cloud-Tools-for-Eclipse-Test-Plan]]
+* [[Test Plan|Test-Plan]]
