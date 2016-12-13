@@ -63,7 +63,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Deploy
 
-Sometimes deployment can fail for reasons that have nothing to do with our code. For example, if you logged in with a different account than the one that owns the test GCP project, or you enter an incorrect project ID. If you need to correct these things to complete a deployment, that's fine. However, do not qualify the release until you have successfully deployed a project. 
+Sometimes deployment can fail for reasons that have nothing to do with our code. For example, if you log in with a different account than the one that owns the test GCP project, or you enter an incorrect project ID. If you need to correct these things to complete a deployment, that's fine. However, do not qualify the release until you have successfully deployed a project. 
 
 16. In the Eclipse Package Explorer, select your project and activate the context menu.
 
@@ -80,3 +80,7 @@ Sometimes deployment can fail for reasons that have nothing to do with our code.
 22. **Verify** Open ht<span></span>tps://_projectname_.appspot.com in a browser. Check that you see a link to the servlet. 
 
 23. **Verify** Click the link to the servlet. Make sure you see today's date. (i.e. that you're not just looking at an older version of the app.) On occasion, you may need to Shift-F5 to reload the page and/or wait a few minutes (< 10) for App Engine to start serving the new version of the page.)
+
+## Maven
+
+Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time using the "Maven App Engine Java Standard Project" wizard.
