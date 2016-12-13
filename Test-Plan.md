@@ -63,6 +63,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Deploy
 
+Sometimes deployment can fail for reasons that have nothing to do with our code. For example, if you logged in with a different account than the one that owns the test GCP project, or you enter an incorrect project ID. If you need to correct these things to complete a deployment, that's fine. However, do not qualify the release until you have successfully deployed a project. 
 
 16. In the Eclipse Package Explorer, select your project and activate the context menu.
 
