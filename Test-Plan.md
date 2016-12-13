@@ -74,4 +74,8 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 20. Click Deploy. 
 
-21. **Verify**
+21. **Verify** Watch the output in the Eclipse Console view. Make sure there are no obvious problems. You should see a line like "Deployed service [default] to [ht<span></span>tps://_projectname_.appspot.com]" near the end of the output.
+
+22. **Verify** Open ht<span></span>tps://_projectname_.appspot.com in a browser. Check that you see a link to the servlet. 
+
+23. **Verify** Click the link to the servlet. Make sure you see today's date. (i.e. that you're not just looking at an older version of the app.) On occasion, you may need to Shift-F5 to reload the page and/or wait a few minutes (< 10) for App Engine to start serving the new version of the page.)
