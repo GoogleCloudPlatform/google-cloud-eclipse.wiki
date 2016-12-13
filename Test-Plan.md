@@ -1,6 +1,8 @@
-What follows are the steps we go through for release qualification. Generally these will be performed after the plugin has been signed and uploaded to the version specific bucket in GCS; but before the Lorry entry has been approved. 
+What follows are the steps we follow to qualify a build for release. Generally these will be performed after the plugin has been signed and uploaded to the version specific bucket in GCS; but before the Lorry entry has been approved. 
 
-If no problems are encountered when following these steps, approve the Lorry entry.
+Ideally, these steps should be performed by a different person than the one who cut the release, but that is not required.
+
+If no problems are encountered when following these steps, approve the Lorry entry. (If you also cut the release, you have to ask a different team member to approve the Lorry entry.)
 
 If regressions are encountered, file and fix the relevant bugs. Then cut a new release with a new version.  If you discover existing unknown issues (not regressions) these are usually not release blockers, but that needs to be evaluated on a case-by-case basis.
 
