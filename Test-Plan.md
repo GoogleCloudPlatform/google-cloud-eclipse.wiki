@@ -10,7 +10,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Prerequisites
 
-1. Create a GCP project in the Cloud Console. Note the account you signed in with and the project ID. You'll need both of these later. 
+1. Create a GCP project in the Cloud Console. Note the account you signed in with and the project ID. You'll need both of these later. *TBD: check with IntelliJ team to see if they have a standard sample project we can use for testing. If not, figure out if we can create one.*
 
 2. If necessary, create an App Engine App in this project. *TBD: link to instructions*
 
