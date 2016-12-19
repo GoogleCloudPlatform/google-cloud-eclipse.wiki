@@ -61,7 +61,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      javap -private -classpath plugins/com.google.cloud.tools.eclipse.appengine.login_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.appengine.login.Constants
      javap -classpath plugins/com.google.cloud.tools.eclipse.usagetracker_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.usagetracker.Constants
      ````
-1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g. 
+1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g.
 
      ```
       "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog \
@@ -73,7 +73,8 @@ Currently, we follow a fairly manual process. We want to automate this and make 
       -source /Users/elharo/signed \
       -publishArtifacts
       ```
-    Note: you must use full paths for -metadataRepository, -artifactRepository, and -source. -metadataRepository and -artifactRepository take a file URL, while source uses only a path.
+    Note: `/Users/elharo/finished/repository` above is an empty directory you need to create.
+    Note: you must use full paths for `-metadataRepository`, `-artifactRepository`, and `-source`. `-metadataRepository` and `-artifactRepository` take a file URL, while `-source` uses only a path.
 1. Copy _category.xml_ into your home directory:
       `gsutil cp gs://gcloud-for-eclipse-testing/category.xml ..`
 
@@ -84,7 +85,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -nosplash -console -consolelog \
      -application org.eclipse.equinox.p2.publisher.CategoryPublisher \
      -metadataRepository file:/Users/elharo/finished/repository \
-     -categoryDefinition file:/Users/elharo/category.xml 
+     -categoryDefinition file:/Users/elharo/category.xml \
      -categoryQualifier 
      ```
 
