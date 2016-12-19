@@ -59,7 +59,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Verify the OAuth client ID, OAuth client secret, and Analytics tracking ID are burned into the jar you downloaded:
      ```
      javap -private -classpath plugins/com.google.cloud.tools.eclipse.appengine.login_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.appengine.login.Constants
-     javap -private -classpath plugins/com.google.cloud.tools.eclipse.usagetracker_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.usagetracker.Constants
+     javap -classpath plugins/com.google.cloud.tools.eclipse.usagetracker_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.usagetracker.Constants
      ````
 1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g. 
 
