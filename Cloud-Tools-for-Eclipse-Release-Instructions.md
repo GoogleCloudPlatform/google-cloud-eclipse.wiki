@@ -13,7 +13,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
    ```
     mvn -Doauth.client.id=<OAuth client ID> \
         -Doauth.client.secret=<OAuth client secret> \
-        -Dga.tracking.id=<Analytics tracking ID>_ \
+        -Dga.tracking.id=<Analytics tracking ID> \
         clean install
    ```
    * Builds are much faster and less flaky on Linux than other platforms.
