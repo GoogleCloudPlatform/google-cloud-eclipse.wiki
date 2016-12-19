@@ -49,7 +49,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
 1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
-1. Use gsutil to copy that bucket to a directory named `signed` on your local workstation:
+1. Use gsutil to copy that bucket to a directory named `signed` on your local workstation (be sure to replace the URI in the example below):
      ```
      mkdir signed
      cd signed
