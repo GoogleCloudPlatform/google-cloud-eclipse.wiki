@@ -92,8 +92,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Upload your newly created `artifacts.xml`, `content.xml`, and `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
      ```
      gsutil cp artifacts.xml content.xml gs://cloud-tools-for-eclipse/*version*/
-     gsutil cp -R features gs://cloud-tools-for-eclipse/*version*/
-     gsutil -m cp -R plugins gs://cloud-tools-for-eclipse/*version*/
+     gsutil -m cp -R features plugins gs://cloud-tools-for-eclipse/*version*/
       ```
 
 1. Give the world read permissions to these files:
