@@ -18,7 +18,9 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 1. Open a clean instance of Eclipse 4.5 or 4.6. This should not be the same instance you use for day-to-day development. 
 
-2. Switch to a new empty workspace (**File > Switch Workspace > Other...**). 
+2. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID. 
+
+3. Switch to a new empty workspace (**File > Switch Workspace > Other...**). 
 
 3. Install the plugin from the public versioned API such as "htt<span></span>ps://storage.googleapis.com/cloud-tools-for-eclipse/*version*/". If the plugin has previously been installed in this instance of Eclipse, you should be asked to update. 
 
