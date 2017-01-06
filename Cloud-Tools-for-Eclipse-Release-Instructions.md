@@ -9,6 +9,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
 1. Push the release branch to github:
           `git push origin <this_release_name>`
+   * If you have the tag with the same name locally that you created earlier, git will complain with an error `error: src refspec <some_name> matches more than one`. In that case, delete the local tag with `git tag -d <same_tag_name>` first.
 1. Build the binary with
    ```
     mvn -Doauth.client.id=<OAuth client ID> \
