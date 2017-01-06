@@ -65,15 +65,15 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g.
 
      ```
-      "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog \
-      -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher \
-      -metadataRepositoryName 'Google Cloud Tools for Eclipse' \
-      -metadataRepository file:/Users/elharo/finished/repository \
-      -artifactRepositoryName 'Google Cloud Tools for Eclipse' \
-      -artifactRepository file:/Users/elharo/finished/repository \
-      -source /Users/elharo/signed \
-      -publishArtifacts
-      ```
+     "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog \
+     -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher \
+     -metadataRepositoryName 'Google Cloud Tools for Eclipse' \
+     -metadataRepository file:/Users/elharo/finished/repository \
+     -artifactRepositoryName 'Google Cloud Tools for Eclipse' \
+     -artifactRepository file:/Users/elharo/finished/repository \
+     -source /Users/elharo/signed \
+     -publishArtifacts
+     ```
     Note: `/Users/elharo/finished/repository` above is an empty directory you need to create.
     Note: you must use full paths for `-metadataRepository`, `-artifactRepository`, and `-source`. `-metadataRepository` and `-artifactRepository` take a file URL, while `-source` uses only a path.
 1. Copy _category.xml_ into your home directory:
@@ -94,7 +94,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      ```
      gsutil cp artifacts.xml content.xml gs://cloud-tools-for-eclipse/*version*/
      gsutil -m cp -R features plugins gs://cloud-tools-for-eclipse/*version*/
-      ```
+     ```
 
 1. Give the world read permissions to these files:
      ```
