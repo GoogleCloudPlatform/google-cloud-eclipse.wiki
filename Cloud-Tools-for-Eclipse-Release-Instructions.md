@@ -62,7 +62,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      javap -private -classpath signed/plugins/com.google.cloud.tools.eclipse.appengine.login_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.appengine.login.Constants
      javap -classpath signed/plugins/com.google.cloud.tools.eclipse.usagetracker_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.usagetracker.Constants
      ````
-1. Run Eclipse from the command line to generate a new artifacts.jar and content.jar. E.g.
+1. Run Eclipse from the command line to generate a new `artifacts.xml` and a new `content.xml`. E.g.
 
      ```
      "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog \
