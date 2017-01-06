@@ -17,7 +17,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
         -Dga.tracking.id=<Analytics tracking ID> \
         clean install
    ```
-   * Close any open Eclipse instance in case its auto-build interferes the Maven build.
+   * Close any open Eclipse instance in case its auto-build interferes with the Maven build.
    * Builds are much faster and less flaky on Linux than other platforms.
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#compile-time-constant-injection).
 
