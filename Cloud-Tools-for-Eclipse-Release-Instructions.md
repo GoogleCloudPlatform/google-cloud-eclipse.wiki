@@ -108,7 +108,8 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      * If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
      * If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
   1. Update the target in the cloned entry.
-  1. Send the URLs of the newly created Lorry entries to a teammate for approval. 
+
+1. Send the URLs of the newly created Lorry entries to the teammate who will follow the [qualification process](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Test-Plan). Assuming no serious bugs are uncovered during testing, this teammate should approve the Lorry entry. 
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
 1. Make sure you can install from the update site into a clean instance of Eclipse for Java EE. 
 
