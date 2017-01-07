@@ -30,7 +30,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Login
 
-6. **Verify** You should see a small rainbow colored G in the lower right hand side of the Eclipse window. If not, the plugin may not be installed properly.
+6. **Verify** You should see a small rainbow colored G in the lower left hand side of the Eclipse window. If not, the plugin may not be installed properly.
 
 7. Click the G.
 
