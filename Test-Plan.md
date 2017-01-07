@@ -61,6 +61,12 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 15. **Verify** that you see "Hello _Today's date_!"
 
+16. Open the Servers pane in Eclipse.
+
+17. Select the running server and click the red square (Stop).
+
+18. Reload the servlet in the browser and verify that you can no longer connect to the server.
+
 ## Deploy
 
 Sometimes deployment can fail for reasons that have nothing to do with our code. For example, if you log in with a different account than the one that owns the test GCP project, or you enter an incorrect project ID. If you need to correct these things to complete a deployment, that's fine. However, do not qualify the release until you have successfully deployed a project. 
