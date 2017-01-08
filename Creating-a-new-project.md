@@ -25,7 +25,7 @@ There are two flows for creating a new project: Maven-based, and native. The lat
 
     [[images/nativeappenginestandardwizard.png]]
 
-  * You can optionally select libraries ([App Engine API](https://cloud.google.com/appengine/docs/java/apis), [App Engine Endpoints](https://cloud.google.com/endpoints/docs/frameworks/java/), and [Objectify](https://github.com/objectify/objectify/wiki)) to add to the build path of the project.
+  * You can optionally select libraries ([App Engine API](https://cloud.google.com/appengine/docs/java/apis), [Google Cloud Endpoints](https://cloud.google.com/endpoints/docs/frameworks/java/), and [Objectify](https://github.com/objectify/objectify/wiki)) to add to the build path of the project.
 
 3. Click Finish. 
 
