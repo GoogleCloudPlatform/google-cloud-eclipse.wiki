@@ -18,8 +18,11 @@ Once you have installed Cloud Tools for Eclipse:
 
    You may need to change the version to match the versions give above. 
    Some projects may have other facets selected too. As long as they don't conflict with these three facets,
-   leave them alone. 
-1. Click **OK**.
+   leave them alone.
+1. Click **Further configuration available...**
+1. Fill the location of your web root folder relative to the project.
+1. Click **OK**. The top dialog closes.
+1. Click **OK**. The next dialog closes and you see a progress bar while the project updates.
 1. Select the project in the Package Explorer. 
 1. From the bottom of the context menu, select **Properties**.
 1. In the Properties dialog, select "Targeted Runtimes". 
