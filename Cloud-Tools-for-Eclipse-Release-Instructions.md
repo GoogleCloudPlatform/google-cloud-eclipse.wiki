@@ -76,7 +76,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -publishArtifacts \
      -compress
      ```
-    ~~Note: `/Users/elharo/finished/repository` above is an empty directory you need to create.~~
+    Note: `/Users/elharo/finished/repository` is not `gcp-repo/target/repository` or `eclipse/ide-target-platform/target/repository` you built. The _Publisher_ will create a new repository in this directory.
 
     Note: you must use full paths for `-metadataRepository`, `-artifactRepository`, and `-source`. `-metadataRepository` and `-artifactRepository` take a file URL, while `-source` uses only a path.
 1. Copy _metadata.product_ and _metadata.p2.inf_ into your home directory, but make sure _metadata.p2.inf_ is renamed to _p2.inf_:
