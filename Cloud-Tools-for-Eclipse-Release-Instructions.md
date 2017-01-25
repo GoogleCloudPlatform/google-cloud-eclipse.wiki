@@ -98,9 +98,9 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -compress
      ```
 
-1. Upload your newly-created `artifacts.jar`, `content.jar`, and `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
+1. Upload your newly-created `artifacts.jar` and `content.jar`, with the `index.html` and `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
      ```
-     gsutil cp artifacts.jar content.jar gs://cloud-tools-for-eclipse/*version*/
+     gsutil cp artifacts.jar content.jar index.html gs://cloud-tools-for-eclipse/*version*/
      gsutil -m cp -R features plugins gs://cloud-tools-for-eclipse/*version*/
      ```
 
