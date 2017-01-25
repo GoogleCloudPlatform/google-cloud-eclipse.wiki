@@ -77,23 +77,26 @@ Currently, we follow a fairly manual process. We want to automate this and make 
     ~~Note: `/Users/elharo/finished/repository` above is an empty directory you need to create.~~
 
     Note: you must use full paths for `-metadataRepository`, `-artifactRepository`, and `-source`. `-metadataRepository` and `-artifactRepository` take a file URL, while `-source` uses only a path.
-1. Copy _category.xml_ into your home directory:
-      `gsutil cp gs://gcloud-for-eclipse-testing/category.xml ..`
+1. Copy _metadata.product_ and _metadata.p2.inf_ into your home directory, but make sure _metadata.p2.inf_ is renamed to _p2.inf_:
+      `gsutil cp gs://gcloud-for-eclipse-testing/metadata.product ..`
+      `gsutil cp gs://gcloud-for-eclipse-testing/_metadata.p2.inf ../p2.inf`
 
 1. Run org.eclipse.equinox.p2.publisher.CategoryPublisher.
 
      ```
      "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" \
      -nosplash -console -consolelog \
-     -application org.eclipse.equinox.p2.publisher.CategoryPublisher \
+     -application org.eclipse.equinox.p2.publisher.ProductPublisher \
      -metadataRepository file:/Users/elharo/finished/repository \
-     -categoryDefinition file:/Users/elharo/category.xml \
-     -categoryQualifier
+     -productFile file:/Users/elharo/metadata.product \
+     -flavor tooling \
+     -append \
+     -compress
      ```
 
-1. Upload your newly created `artifacts.xml`, `content.xml`, and `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
+1. Upload your newly created `artifacts.xml`, `content.jar`, and `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
      ```
-     gsutil cp artifacts.xml content.xml gs://cloud-tools-for-eclipse/*version*/
+     gsutil cp artifacts.xml content.jar gs://cloud-tools-for-eclipse/*version*/
      gsutil -m cp -R features plugins gs://cloud-tools-for-eclipse/*version*/
      ```
 
