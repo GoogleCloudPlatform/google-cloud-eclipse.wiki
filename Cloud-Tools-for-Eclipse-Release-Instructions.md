@@ -74,7 +74,8 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -source /Users/elharo/signed \
      -publishArtifacts
      ```
-    Note: `/Users/elharo/finished/repository` above is an empty directory you need to create.
+    ~~Note: `/Users/elharo/finished/repository` above is an empty directory you need to create.~~
+
     Note: you must use full paths for `-metadataRepository`, `-artifactRepository`, and `-source`. `-metadataRepository` and `-artifactRepository` take a file URL, while `-source` uses only a path.
 1. Copy _category.xml_ into your home directory:
       `gsutil cp gs://gcloud-for-eclipse-testing/category.xml ..`
