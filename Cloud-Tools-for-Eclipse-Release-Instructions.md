@@ -30,7 +30,8 @@ Currently, we follow a fairly manual process. We want to automate this and make 
     ```
 1. With gsutil upload the following files and folders you just built into the gcloud-for-eclipse-testing bucket in the the [gcloud-for-eclipse-testing project](https://pantheon.corp.google.com/storage/browser/gcloud-for-eclipse-testing/?project=google.com:gcloud-for-eclipse-testing):
     ```
-    gsutil cp gcp-repo/target/category.xml gs://gcloud-for-eclipse-testing
+    gsutil cp gcp-repo/metadata.product gs://gcloud-for-eclipse-testing
+    gustil cp gcp-repo/metadata.p2.inf gs://gcloud-for-eclipse-testing
     gsutil cp gcp-repo/target/repository/index.html gs://gcloud-for-eclipse-testing
     gsutil cp gcp-repo/target/repository/artifacts.jar gs://gcloud-for-eclipse-testing
     gsutil cp gcp-repo/target/repository/content.jar gs://gcloud-for-eclipse-testing
@@ -62,7 +63,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      javap -private -classpath plugins/com.google.cloud.tools.eclipse.login_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.login.Constants
      javap -classpath plugins/com.google.cloud.tools.eclipse.usagetracker_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.usagetracker.Constants
      ````
-1. Run Eclipse from the command line to generate a new `artifacts.xml` and a new `content.xml`. E.g.
+1. Run Eclipse from the command line to generate a new `artifacts.jar` and a new `content.jar`. E.g.
 
      ```
      "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog \
@@ -72,7 +73,8 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -artifactRepositoryName 'Google Cloud Tools for Eclipse' \
      -artifactRepository file:/Users/elharo/finished/repository \
      -source /Users/elharo/signed \
-     -publishArtifacts
+     -publishArtifacts \
+     -compress
      ```
     ~~Note: `/Users/elharo/finished/repository` above is an empty directory you need to create.~~
 
@@ -81,7 +83,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
       `gsutil cp gs://gcloud-for-eclipse-testing/metadata.product ..`
       `gsutil cp gs://gcloud-for-eclipse-testing/_metadata.p2.inf ../p2.inf`
 
-1. Run org.eclipse.equinox.p2.publisher.CategoryPublisher.
+1. Run org.eclipse.equinox.p2.publisher.ProductPublisher.
 
      ```
      "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" \
@@ -94,9 +96,9 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      -compress
      ```
 
-1. Upload your newly created `artifacts.xml`, `content.jar`, and `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
+1. Upload your newly created `artifacts.jar`, `content.jar`, and `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
      ```
-     gsutil cp artifacts.xml content.jar gs://cloud-tools-for-eclipse/*version*/
+     gsutil cp artifacts.jar content.jar gs://cloud-tools-for-eclipse/*version*/
      gsutil -m cp -R features plugins gs://cloud-tools-for-eclipse/*version*/
      ```
 
