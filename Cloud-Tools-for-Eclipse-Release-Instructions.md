@@ -53,7 +53,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 
 1. Run `release/release_after_kokoro.sh`. You need to set `$ECLISPE_HOME` to your local Eclipse installation directory.
   * When asked to enter the Kokor GCS bucket URL, copy and paste the URL to the GCS bucket link found on the Kokoro build page.
-  * For the details that the script does, consult the section [Steps Covered by `release/release_after_kokoro.sh`](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Cloud-Tools-for-Eclipse-Release-Instructions/_edit#steps-covered-by-releaserelease_after_kokorosh).
+  * For the details that the script does, consult the section [Steps Covered by `release/release_after_kokoro.sh`](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Cloud-Tools-for-Eclipse-Release-Instructions#steps-covered-by-releaserelease_after_kokorosh).
 
 1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/*version*/. Links that begin with https://storage.cloud.google.com/ do not work. 
 1. Update Lorry.
