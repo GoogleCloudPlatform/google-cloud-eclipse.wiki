@@ -50,69 +50,10 @@ Currently, we follow a fairly manual process. We want to automate this and make 
      ```
 
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
-1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
-1. Use gsutil to copy that bucket to a directory named `signed` on your local workstation (be sure to replace the URI in the example below):
-     ```
-     mkdir signed
-     cd signed
-     gsutil -m cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .
-     ```
 
-1. Verify the OAuth client ID, OAuth client secret, and Analytics tracking ID are burned into the jar you downloaded:
-     ```
-     javap -private -classpath plugins/com.google.cloud.tools.eclipse.login_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.login.Constants
-     javap -classpath plugins/com.google.cloud.tools.eclipse.usagetracker_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.usagetracker.Constants
-     ````
-1. Run Eclipse p2 _Features and Bundles Publisher_ from the command line to generate a new `artifacts.jar` and a new `content.jar`. E.g.
-
-     ```
-     "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog \
-     -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher \
-     -metadataRepositoryName 'Google Cloud Tools for Eclipse' \
-     -metadataRepository file:/Users/elharo/finished/repository \
-     -artifactRepositoryName 'Google Cloud Tools for Eclipse' \
-     -artifactRepository file:/Users/elharo/finished/repository \
-     -source /Users/elharo/signed \
-     -publishArtifacts \
-     -compress
-     ```
-    Note: `/Users/elharo/finished/repository` is not `gcp-repo/target/repository` or `eclipse/ide-target-platform/target/repository` you built. The _Publisher_ will create a new repository in this directory.
-
-    Note: you must use full paths for `-metadataRepository`, `-artifactRepository`, and `-source`. `-metadataRepository` and `-artifactRepository` take a file URL, while `-source` uses only a path.
-1. Copy _metadata.product_ and _metadata.p2.inf_ into your home directory, but make sure _metadata.p2.inf_ is renamed to _p2.inf_:
-      ```
-      gsutil cp gs://gcloud-for-eclipse-testing/metadata.product ..
-      gsutil cp gs://gcloud-for-eclipse-testing/metadata.p2.inf ../p2.inf
-      ```
-
-1. Run the Eclipse p2 _Product Publisher_ to add our custom p2 metadata to the repository.
-
-     ```
-     "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" \
-     -nosplash -console -consolelog \
-     -application org.eclipse.equinox.p2.publisher.ProductPublisher \
-     -metadataRepository file:/Users/elharo/finished/repository \
-     -productFile file:/Users/elharo/metadata.product \
-     -flavor tooling \
-     -append \
-     -compress
-     ```
-
-1. Upload your newly-created `artifacts.jar` and `content.jar`, with the `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
-     ```
-     gsutil cp artifacts.jar content.jar gs://cloud-tools-for-eclipse/*version*/
-     gsutil -m cp -R features plugins gs://cloud-tools-for-eclipse/*version*/
-     ```
-
-1. Upload `index.html` from the `signed` directory into the same `gs://cloud-tools-for-eclipse` bucket.
-     ```
-     gsutil cp index.html gs://cloud-tools-for-eclipse/*version*/
-     ```
-
-1. Give the world read permissions to these files:
-     ```
-     gsutil -m acl ch -r -u AllUsers:R gs://cloud-tools-for-eclipse/*version*
-     ```
+1. Run `release/release_after_kokoro.sh`. You need to set `$ECLISPE_HOME` to your local Eclipse installation directory.
+  * When asked to enter the Kokor GCS bucket URL, copy and paste the URL to the GCS bucket link found on the Kokoro build page.
+  * For the details that the script does, consult the section [Steps Covered by `release/release_after_kokoro.sh`](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Cloud-Tools-for-Eclipse-Release-Instructions/_edit#steps-covered-by-releaserelease_after_kokorosh).
 
 1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/*version*/. Links that begin with https://storage.cloud.google.com/ do not work. 
 1. Update Lorry.
@@ -125,6 +66,73 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Send the URLs of the newly created Lorry entries to the teammate who will follow the [qualification process](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Test-Plan). Assuming no serious bugs are uncovered during testing, this teammate should approve the Lorry entry. 
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
 1. Make sure you can install from the update site into a clean instance of Eclipse for Java EE. 
+
+## Steps Covered by `release/release_after_kokoro.sh`
+  1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
+
+  1. Use gsutil to copy that bucket to a directory named `signed` on your local workstation (be sure to replace the URI in the example below):
+     ```
+     mkdir signed
+     cd signed
+     gsutil -m cp -R gs://signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805/gfile/signed/* .
+     ```
+
+  1. Verify the OAuth client ID, OAuth client secret, and Analytics tracking ID are burned into the jar you downloaded:
+     ```
+     javap -private -classpath plugins/com.google.cloud.tools.eclipse.login_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.login.Constants
+     javap -classpath plugins/com.google.cloud.tools.eclipse.usagetracker_0.1.0.*.jar -constants com.google.cloud.tools.eclipse.usagetracker.Constants
+     ````
+
+  1. Run Eclipse p2 _Features and Bundles Publisher_ from the command line to generate a new `artifacts.jar` and a new `content.jar`. E.g.
+     ```
+     "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" -nosplash -consolelog \
+     -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher \
+     -metadataRepositoryName 'Google Cloud Tools for Eclipse' \
+     -metadataRepository file:/Users/elharo/finished/repository \
+     -artifactRepositoryName 'Google Cloud Tools for Eclipse' \
+     -artifactRepository file:/Users/elharo/finished/repository \
+     -source /Users/elharo/signed \
+     -publishArtifacts \
+     -compress
+     ```
+
+    Note: `/Users/elharo/finished/repository` is not `gcp-repo/target/repository` or `eclipse/ide-target-platform/target/repository` you built. The _Publisher_ will create a new repository in this directory.
+
+    Note: you must use full paths for `-metadataRepository`, `-artifactRepository`, and `-source`. `-metadataRepository` and `-artifactRepository` take a file URL, while `-source` uses only a path.
+
+  1. Copy _metadata.product_ and _metadata.p2.inf_ into your home directory, but make sure _metadata.p2.inf_ is renamed to _p2.inf_:
+      ```
+      gsutil cp gs://gcloud-for-eclipse-testing/metadata.product ..
+      gsutil cp gs://gcloud-for-eclipse-testing/metadata.p2.inf ../p2.inf
+      ```
+
+  1. Run the Eclipse p2 _Product Publisher_ to add our custom p2 metadata to the repository.
+     ```
+     "/Applications/Eclipse Mars.app/Contents/MacOS/eclipse" \
+     -nosplash -console -consolelog \
+     -application org.eclipse.equinox.p2.publisher.ProductPublisher \
+     -metadataRepository file:/Users/elharo/finished/repository \
+     -productFile file:/Users/elharo/metadata.product \
+     -flavor tooling \
+     -append \
+     -compress
+     ```
+
+  1. Upload your newly-created `artifacts.jar` and `content.jar`, with the `features` and `plugins` directories from your local `/Users/elharo/finished/repository` directory (or whatever argument you gave for `-artifactRepository`) into a versioned directory (e.g. 1.0-beta-6) in the `gs://cloud-tools-for-eclipse` bucket.
+     ```
+     gsutil cp artifacts.jar content.jar gs://cloud-tools-for-eclipse/*version*/
+     gsutil -m cp -R features plugins gs://cloud-tools-for-eclipse/*version*/
+     ```
+
+  1. Upload `index.html` from the `signed` directory into the same `gs://cloud-tools-for-eclipse` bucket.
+     ```
+     gsutil cp index.html gs://cloud-tools-for-eclipse/*version*/
+     ```
+
+  1. Give the world read permissions to these files:
+     ```
+     gsutil -m acl ch -r -u AllUsers:R gs://cloud-tools-for-eclipse/*version*
+     ```
 
 ## Compile-time Constant Injection
 
