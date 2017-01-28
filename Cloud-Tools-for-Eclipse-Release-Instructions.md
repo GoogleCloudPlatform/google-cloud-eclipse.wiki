@@ -65,7 +65,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 
 1. Send the URLs of the newly created Lorry entries to the teammate who will follow the [qualification process](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Test-Plan). Assuming no serious bugs are uncovered during testing, this teammate should approve the Lorry entry. 
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
-1. Make sure you can install from the update site into a clean instance of Eclipse for Java EE. 
+1. Make sure you can install from the update site into a clean instance of Eclipse. 
 
 ## Steps Covered by `release/release_after_kokoro.sh`
   1. Assuming the build completes successfully, follow the link to the GCS bucket where kokoro stored the signed artifacts. The URL will look something like https://console.cloud.google.com/storage/browser/signedjars/staging/prod/google-cloud-eclipse/ubuntu/release/63/20161117-071805 though the numbers will change.
