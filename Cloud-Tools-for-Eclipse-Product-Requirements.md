@@ -36,8 +36,6 @@ Create sample applications for all four environments in a few clicks.
 
 CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application. A pom.xml is included with the Maven project. 
 
-*TBD*: [Java and HTML code is missing in the Maven project](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/198).
-
 ## Load existing projects 
 
 If your version of Eclipse supports Maven (Eclipse 4.6 Neon or Eclipse 4.5 Mars for JEE), then you can import existing Maven based project into Eclipse:
