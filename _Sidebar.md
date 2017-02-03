@@ -1,4 +1,4 @@
-## End User Documentation
+End User Documentation
 
 * [Installation and setup](https://cloud.google.com/eclipse/docs/quickstart)
 * [Creating a new project](https://cloud.google.com/eclipse/docs/creating-new-webapp)
