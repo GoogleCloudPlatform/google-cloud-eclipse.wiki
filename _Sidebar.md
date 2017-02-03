@@ -1,3 +1,12 @@
+## End User Documentation
+
+* [Installation and setup](https://cloud.google.com/eclipse/docs/quickstart)
+* [Creating a new project](https://cloud.google.com/eclipse/docs/creating-new-webapp)
+* [Running and debugging](https://cloud.google.com/eclipse/docs/running-and-debugging)
+* [Deploying](https://cloud.google.com/eclipse/docs/deploying)
+* [Migration from the Google Plugin for Eclipse (GPE)](https://cloud.google.com/eclipse/docs/converting)
+* [Cloud Tools for Eclipse Tutorial](https://cloud.google.com/eclipse/docs/converting)
+
 Contributor Docs
 
 * [Contributor Instructions](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/blob/master/CONTRIBUTING.md)
