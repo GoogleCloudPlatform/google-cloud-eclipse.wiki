@@ -46,7 +46,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
  
 1. Grant kokoro read permissions to your newly uploaded files:
      ```
-     gsutil acl ch -r -u kokoro-dedicated@system.gserviceaccount.com:READ gs://gcloud-for-eclipse-testing
+     gsutil -m acl ch -r -u kokoro-dedicated@system.gserviceaccount.com:READ gs://gcloud-for-eclipse-testing
      ```
 
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch.
