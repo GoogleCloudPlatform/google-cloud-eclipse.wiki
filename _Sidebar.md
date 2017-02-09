@@ -14,3 +14,4 @@ Contributor Docs
 * [[Technical Design|Cloud-Tools-for-Eclipse-Technical-Design]]
 * [[Release Instructions|Cloud-Tools-for-Eclipse-Release-Instructions]]
 * [[Test Plan|Test-Plan]]
+* [[Release Details|Release-Details]]
