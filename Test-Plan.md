@@ -81,7 +81,7 @@ Sometimes deployment can fail for reasons that have nothing to do with our code.
 
 18.  **Verify** that the account you logged in with earlier is already selected.
 
-19. Type in the project ID you previously registered in the Cloud Console.
+19. Select the project ID you previously registered in the Cloud Console from the list.
 
 20. Click Deploy. 
 
