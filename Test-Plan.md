@@ -20,7 +20,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 2. Install the [Google Plugin for Eclipse](https://developers.google.com/eclipse/docs/getting_started).
 
-3. Switch to a new empty workspace (**File > Switch Workspace > Other...**). 
+3. Switch to a new empty workspace (**File > Switch Workspace > Other...**), unless you have started with a new, empty workspace in step 1.
 
 4. Install the plugin from the public versioned API such as "htt<span></span>ps://storage.googleapis.com/cloud-tools-for-eclipse/*version*/". 
 
