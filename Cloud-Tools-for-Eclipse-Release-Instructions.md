@@ -1,5 +1,6 @@
 Currently, we follow a fairly manual process. We want to automate this and make it more robust.
 
+1. Update the version number in features/com.google.cloud.tools.eclipse.suite.e45.feature/pom.xml and features/com.google.cloud.tools.eclipse.suite.e45.feature/feature.xml. Commit/push/review/merge.
 1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. 
 1. In your local client, checkout the master branch:
      `git checkout master`
