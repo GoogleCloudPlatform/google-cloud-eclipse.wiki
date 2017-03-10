@@ -6,7 +6,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
       * gcp-repo/metadata.p2.inf
       * gcp-repo/metadata.product
 
-   Commit/push/review/merge.
+   Commit/push/review/merge. See [#1565](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1565) for an example of the necessary changes.
 1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. 
 1. In your local client, checkout the master branch:
      `git checkout master`
