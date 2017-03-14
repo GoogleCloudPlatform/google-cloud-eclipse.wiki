@@ -7,16 +7,13 @@ Currently, we follow a fairly manual process. We want to automate this and make 
       * gcp-repo/metadata.product
 
    Commit/push/review/merge. See [#1565](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1565) for an example of the necessary changes.
-1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. 
+1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. The tag name should be something like v1.0.1A. If we've had to do this multiple times before releasing we go v1.0.1B, v1.0.1C, and so forth.
 1. In your local client, checkout the master branch:
      `git checkout master`
 1. Sync with origin/master:
          `git pull`
-1. Checkout a release branch: `git checkout -b <this_release_name>`. Release name can be the same as the tag used in step 1.
+1. Checkout the tag: `git checkout <tag>`.
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
-1. Push the release branch to github:
-          `git push origin <this_release_name>`
-   * If you have the tag with the same name locally that you created earlier, git will complain with an error `error: src refspec <some_name> matches more than one`. In that case, delete the local tag with `git tag -d <same_tag_name>` first.
 1. Build the binary with
    ```
     mvn -Doauth.client.id=<OAuth client ID> \
