@@ -32,7 +32,7 @@ Create sample applications for all four environments in a few clicks.
 
 4. Press the Next button.
 
-5. Fill out the form to supply a Project Name and package. (The remaining defaults are fine for initial local development until you're ready to deploy to the cloud.)
+5. Fill out the form to a package. (The remaining defaults are fine for initial local development until you're ready to deploy to the cloud.)
 
 CT4E will create a new Eclipse project, complete with WEB-INF folder, appengine-web.xml file, servlet web.xml file, Java classes, HTML documents, and other minimal boilerplate for a simple Hello World application. A pom.xml is included with the Maven project. 
 
@@ -48,9 +48,6 @@ If your version of Eclipse supports Maven (Eclipse 4.6 Neon or Eclipse 4.5 Mars 
 
 1. Click Finish.
 
-
-*TBD: Gradle support*
-
 Other projects can be configured manually. (*TBD: how?*)
 
 ## Run your web application on your local workstation for manual testing
@@ -61,26 +58,14 @@ Eclipse launches a local server on your workstation that hosts your application.
 
 Log messages from the server will appear in the Eclipse console.
 
-To run your application using the App Engine Standard runtime, once you select **Run As > Run on Server** the **Run on Server** wizard opens. There you can create a new App Engine Standard runtime or use an existing one. 
-
-* To create a new App Engine Standard runtime, you select the **Manually define a new server** radio button and in the **Select the server type:** list, select the **App Engine Standard** option and click **Next**. Now you can define your new server by selecting the Cloud SDK directory and then click **Finish**.
-* To run your application on an existing App Engine Standard runtime, you select the **Choose an existing server** option in the **Run on Server** wizard and select an instance of the App Engine Standard server you would like to use and click **Next**. Then you can move the resources to the server and click **Finish**. 
-
-Or, in a maven based project,
-
-1. Run As > Run Configurations
-2. Maven Build > DevAppServer
-3. Click the Run button
-4. Load http://localhost:8080 in browser.
+To run your application using the App Engine Standard runtime, once you select **Run As > App Engine**. 
 
 ## Debug your web application on your local workstation using the familiar Eclipse debugger
 
 
 You can set breakpoints in your Java code as with any other Java application.
 
-If instead of **Run As > Run on Server** you select **Debug As > Debug on Server**, then Eclipse will halt execution of the application and open the debugger when the breakpoint is reached.
-
-*TBD* [not yet working with maven](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/issues/225)
+If instead of **Run As > App Engine** you select **Debug As > App Engine**, then Eclipse will halt execution of the application and open the debugger when the breakpoint is reached.
 
 ## Code validations for problems specific to the App Engine Standard environment
 
