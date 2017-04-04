@@ -25,7 +25,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
    * Builds are much faster and less flaky on Linux than other platforms.
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Release-Details#compile-time-constant-injection).
 
-1. Run `gcloud auth login` in a terminal and login with your google.com credentials. 
+1. Run `gcloud auth login` in a terminal and login with your google.com credential. 
 1. `gcloud config set project google.com:gcloud-for-eclipse-testing`
 1. Delete everything in the gcloud-for-eclipse-testing bucket.
 
@@ -58,8 +58,8 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Wait for kokoro to complete successfully. Note that depending on how overloaded kokoro servers are, this may take several hours. The build doesn't really take that long, but the resources are oversubscribed so at peak times it takes a while before kokoro starts our job. 
 
 1. Run `release/release_after_kokoro.sh`. (You need to set `$ECLIPSE_HOME` to your local Eclipse installation directory to run it.)
-  * When asked to enter the Kokoro GCS bucket URL, copy and paste the URL of the GCS bucket link found on the Kokoro build page.
-  * For the details about what the script does, consult the section [Steps Covered by `release/release_after_kokoro.sh`](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Release-Details#steps-covered-by-releaserelease_after_kokorosh).
+   * When asked to enter the Kokoro GCS bucket URL, copy and paste the URL of the GCS bucket link found on the Kokoro build page.
+   * For the details about what the script does, consult the section [Steps Covered by `release/release_after_kokoro.sh`](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Release-Details#steps-covered-by-releaserelease_after_kokorosh).
 
 1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/*version*/. Links that begin with https://storage.cloud.google.com/ do not work. 
 1. Update Lorry.
