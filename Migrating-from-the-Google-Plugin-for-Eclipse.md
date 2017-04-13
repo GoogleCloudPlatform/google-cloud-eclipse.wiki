@@ -2,7 +2,7 @@ The Google Plugin for Eclipse supported a broad range of Google products. It wil
 
 ## App Engine Standard
 
-App Engine Standard development is available in [Cloud Tools for Eclipse](https://cloud.google.com/eclipse/). To migrate your existing GPE project to 
+App Engine standard environment development is supported by [Cloud Tools for Eclipse](https://cloud.google.com/eclipse/). To migrate your existing GPE project to 
 Cloud Tools for Eclipse:
 
 1. If you're using Eclipse 4.4 or earlier, upgrade to Eclipse 4.5 or later.
