@@ -5,7 +5,7 @@
 * [Running and debugging](https://cloud.google.com/eclipse/docs/running-and-debugging)
 * [Deploying](https://cloud.google.com/eclipse/docs/deploying)
 * [Cloud Tools for Eclipse Tutorial](https://cloud.google.com/eclipse/docs/converting)
-* [[Migration from the Google Plugin for Eclipse (GPE)|(Migration from the Google Plugin for Eclipse]]
+* [[Migration from the Google Plugin for Eclipse (GPE)|Migrating-from-the-Google-Plugin-for-Eclipse]]
 
 ## Contributor Documentation
 
