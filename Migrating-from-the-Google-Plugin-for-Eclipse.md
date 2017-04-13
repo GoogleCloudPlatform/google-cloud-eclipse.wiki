@@ -10,6 +10,11 @@ Apps Script projects can be edited directly in Google Drive. All of your Apps Sc
 
 ## GWT
 
+Install the [GWT Eclipse plugin](http://gwt-plugins.github.io/documentation/).
+
 ## Android
+
+Android Studio can convert your existing Eclipse Android projects into Android Studio projects with Gradle-based build files. For more information, see [Migrating from Eclipse](https://developer.android.com/studio/intro/migrate.html#migrate-eclipse).
+
 
 ## Cloud Endpoints
