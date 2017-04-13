@@ -4,8 +4,8 @@
 * [Creating a new project](https://cloud.google.com/eclipse/docs/creating-new-webapp)
 * [Running and debugging](https://cloud.google.com/eclipse/docs/running-and-debugging)
 * [Deploying](https://cloud.google.com/eclipse/docs/deploying)
-* [Migration from the Google Plugin for Eclipse (GPE)](https://cloud.google.com/eclipse/docs/converting)
 * [Cloud Tools for Eclipse Tutorial](https://cloud.google.com/eclipse/docs/converting)
+* [[Migration from the Google Plugin for Eclipse (GPE)|(Migration from the Google Plugin for Eclipse]]
 
 ## Contributor Documentation
 
