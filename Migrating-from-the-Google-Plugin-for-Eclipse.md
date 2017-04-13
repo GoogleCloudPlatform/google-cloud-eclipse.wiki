@@ -17,7 +17,9 @@ Local run, local debugging, and deployment will now be available for the project
 
 ## Apps Script
 
-Apps Script projects can be edited directly in Google Drive. All of your Apps Script projects are already available in Google Drive. No additional export or import is required. 
+Apps Script projects can be edited directly in your web browser using the [Google Drive script editor](https://developers.google.com/apps-script/overview). 
+
+All of your Apps Script projects are already available in Google Drive. No additional export or conversion is required. 
 
 ## GWT
 
