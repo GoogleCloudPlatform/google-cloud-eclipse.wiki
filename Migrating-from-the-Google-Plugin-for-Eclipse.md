@@ -2,11 +2,16 @@ The Google Plugin for Eclipse supported a broad range of Google products. It wil
 
 ## App Engine Standard
 
-First [install Cloud Tools for Eclipse](https://cloud.google.com/eclipse/docs/quickstart). This will uninstall GPE. 
+App Engine Standard development is available in [Cloud Tools for Eclipse](https://cloud.google.com/eclipse/). To migrate your existing GPE project to 
+Cloud Tools for Eclipse:
 
-Select the Eclipse project you want to convert in the Package Explorer or Project Explorer. 
+1. If you're using Eclipse 4.4 or earlier, upgrade to Eclipse 4.5 or later.
 
-Open the context menu and select **Configure > Convert to App Engine Project**.
+2. [Install Cloud Tools for Eclipse](https://cloud.google.com/eclipse/docs/quickstart). This will uninstall GPE. 
+
+3. Select the Eclipse project you want to convert in the Package Explorer or Project Explorer. 
+
+4. Open the context menu and select **Configure > Convert to App Engine Project**.
 
 Local run, local debugging, and deployment will now be available for the project.
 
@@ -19,6 +24,8 @@ Apps Script projects can be edited directly in Google Drive. All of your Apps Sc
 Install the [GWT Eclipse plugin](http://gwt-plugins.github.io/documentation/).
 
 ## Android
+
+[Android Studio](https://developer.android.com/studio/index.html) is the official IDE for Android development.
 
 Android Studio can convert your existing Eclipse Android projects into Android Studio projects with Gradle-based build files. For more information, see [Migrating from Eclipse](https://developer.android.com/studio/intro/migrate.html#migrate-eclipse).
 
