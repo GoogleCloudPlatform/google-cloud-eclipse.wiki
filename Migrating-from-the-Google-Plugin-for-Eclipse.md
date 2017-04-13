@@ -2,7 +2,13 @@ The Google Plugin for Eclipse supported a broad range of Google products. It wil
 
 ## App Engine Standard
 
+First [install Cloud Tools for Eclipse](https://cloud.google.com/eclipse/docs/quickstart). This will uninstall GPE. 
 
+Select the Eclipse project you want to convert in the Package Explorer or Project Explorer. 
+
+Open the context menu and select **Configure > Convert to App Engine Project**.
+
+Local run, local debugging, and deployment will now be available for the project.
 
 ## Apps Script
 
