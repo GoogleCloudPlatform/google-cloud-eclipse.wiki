@@ -25,6 +25,15 @@ All of your Apps Script projects are already available in Google Drive. No addit
 
 Install the [GWT Eclipse plugin](http://gwt-plugins.github.io/documentation/).
 
+You will probably see build errors in your GWT projects. To resolve them:
+
+1. Select the Project in the Project Explorer.
+
+2. Open the context menu.
+
+3. Select **Configure > Enable GWT SDM builder**
+
+
 ## Android
 
 [Android Studio](https://developer.android.com/studio/index.html) is the official IDE for Android development.
