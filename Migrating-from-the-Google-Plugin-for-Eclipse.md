@@ -38,7 +38,7 @@ You will probably see build errors in your GWT projects. To resolve them:
 
 [Android Studio](https://developer.android.com/studio/index.html) is the official IDE for Android development.
 
-Android Studio can convert your existing Eclipse Android projects into Android Studio projects with Gradle-based build files. For more information, see [Migrating from Eclipse](https://developer.android.com/studio/intro/migrate.html#migrate-eclipse).
+Android Studio can convert your existing Eclipse Android projects into Android Studio projects with Gradle-based build files. For detailed instructions, read [Migrating from Eclipse](https://developer.android.com/studio/intro/migrate.html#migrate-eclipse).
 
 
 ## Cloud Endpoints
