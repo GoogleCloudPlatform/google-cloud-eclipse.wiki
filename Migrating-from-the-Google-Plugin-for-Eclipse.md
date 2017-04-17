@@ -42,3 +42,5 @@ Android Studio can convert your existing Eclipse Android projects into Android S
 
 
 ## Cloud Endpoints
+
+GPE supported [Cloud Endpoints v1](https://cloud.google.com/appengine/docs/standard/java/endpoints/). You may wish to upgrade to [Cloud Endpoints v2](https://cloud.google.com/appengine/docs/standard/java/endpoints/migrating). 
