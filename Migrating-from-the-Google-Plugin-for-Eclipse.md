@@ -49,12 +49,16 @@ No IDE, Eclipse included, currently provides integrated support for Cloud Endpoi
 
 If you wish to continue using Cloud Endpoints v1, you can likewise import your backend project into Eclipse as you would any other Java project. The simplest approach for working with Endpoints v1 without GPE is to leverage the [com.google.appengine:appengine-maven-plugin](https://cloud.google.com/appengine/docs/standard/java/endpoints/helloendpoints-java-maven) and the Eclipse m2e integration.
 
-If your project is not already built with maven, you need to add a `pom.xml` file. Assuming your project was initially created with the GPE New Project  wizard that `pom.xml` should look like this:
+If your project is not already built with maven, you need to add a `pom.xml` file.
 
-????
+1. If necessary, install the m2e plugin.
 
+2. Select the project in the Project Explorer.
 
-If you've customized the layout of the source folders or libraries, adjust accordingly.
+3. From the context menu, select **Configure > Convert to Maven Project**. This adds a `pom.xml` file to the project and sets the project up to use the Maven builder.
+
+4. Add the following `dependency` to that pom.xml:
+
 
 
 
