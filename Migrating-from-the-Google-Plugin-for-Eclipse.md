@@ -60,7 +60,34 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
 4. Add the following `dependency` to that pom.xml:
 
 
+```
+        <dependency>
+            <groupId>com.google.appengine</groupId>
+            <artifactId>appengine-endpoints</artifactId>
+            <version>1.9.50</version>
+        </dependency>
+```
 
+and add this plugin to the `plugins` section:
+
+
+```
+            <plugin>
+                <groupId>com.google.appengine</groupId>
+                <artifactId>appengine-maven-plugin</artifactId>
+                <version>1.9.50</version>
+                <configuration>
+                    <enableJarClasses>false</enableJarClasses>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>endpoints_get_discovery_doc</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+```
 
 
 
