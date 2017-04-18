@@ -61,32 +61,32 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
 
 
 ```
-        <dependency>
-            <groupId>com.google.appengine</groupId>
-            <artifactId>appengine-endpoints</artifactId>
-            <version>1.9.50</version>
-        </dependency>
+<dependency>
+    <groupId>com.google.appengine</groupId>
+    <artifactId>appengine-endpoints</artifactId>
+    <version>1.9.50</version>
+</dependency>
 ```
 
 and add this plugin to the `plugins` section:
 
 
 ```
-            <plugin>
-                <groupId>com.google.appengine</groupId>
-                <artifactId>appengine-maven-plugin</artifactId>
-                <version>1.9.50</version>
-                <configuration>
-                    <enableJarClasses>false</enableJarClasses>
-                </configuration>
-                <executions>
-                    <execution>
-                        <goals>
-                            <goal>endpoints_get_discovery_doc</goal>
-                        </goals>
-                    </execution>
-                </executions>
-            </plugin>
+<plugin>
+    <groupId>com.google.appengine</groupId>
+    <artifactId>appengine-maven-plugin</artifactId>
+    <version>1.9.51</version>
+    <configuration>
+        <enableJarClasses>false</enableJarClasses>
+    </configuration>
+    <executions>
+        <execution>
+            <goals>
+                <goal>endpoints_get_discovery_doc</goal>
+            </goals>
+        </execution>
+    </executions>
+</plugin>
 ```
 
 
