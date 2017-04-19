@@ -64,11 +64,11 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
 <dependency>
     <groupId>com.google.appengine</groupId>
     <artifactId>appengine-endpoints</artifactId>
-    <version>1.9.50</version>
+    <version>1.9.51</version>
 </dependency>
 ```
 
-and add this plugin to the `plugins` section:
+5. and add this plugin to the `plugins` section:
 
 
 ```
