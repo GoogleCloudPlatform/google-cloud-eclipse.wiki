@@ -95,24 +95,24 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
   </dependencies>
 ```
 
-5. and add this plugin to the `plugins` section:
+5. Add this plugin to the `plugins` section:
 
 
 ```
 <plugin>
-    <groupId>com.google.appengine</groupId>
-    <artifactId>appengine-maven-plugin</artifactId>
-    <version>1.9.51</version>
-    <configuration>
-        <enableJarClasses>false</enableJarClasses>
-    </configuration>
-    <executions>
-        <execution>
-            <goals>
-                <goal>endpoints_get_discovery_doc</goal>
-            </goals>
-        </execution>
-    </executions>
+  <groupId>com.google.appengine</groupId>
+  <artifactId>appengine-maven-plugin</artifactId>
+  <version>1.9.51</version>
+  <configuration>
+    <enableJarClasses>false</enableJarClasses>
+  </configuration>
+  <executions>
+    <execution>
+      <goals>
+        <goal>endpoints_get_discovery_doc</goal>
+      </goals>
+    </execution>
+  </executions>
 </plugin>
 ```
 
