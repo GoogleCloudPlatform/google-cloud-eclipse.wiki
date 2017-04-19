@@ -57,15 +57,42 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
 
 3. From the context menu, select **Configure > Convert to Maven Project**. This adds a `pom.xml` file to the project and sets the project up to use the Maven builder.
 
-4. Add the following `dependency` to that pom.xml:
+4. Add the following `dependencies` to that pom.xml:
 
 
 ```
-<dependency>
-    <groupId>com.google.appengine</groupId>
-    <artifactId>appengine-endpoints</artifactId>
-    <version>1.9.51</version>
-</dependency>
+  <dependencies>
+    <dependency>
+      <groupId>com.google.appengine</groupId>
+      <artifactId>appengine-endpoints</artifactId>
+      <version>1.9.51</version>
+    </dependency>
+    <dependency>
+      <groupId>org.eclipse.persistence</groupId>
+      <artifactId>javax.persistence</artifactId>
+      <version>2.1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>javax.inject</groupId>
+      <artifactId>javax.inject</artifactId>
+      <version>1</version>
+    </dependency>
+    <dependency>
+      <groupId>javax.servlet</groupId>
+      <artifactId>javax.servlet-api</artifactId>
+      <version>3.1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>com.google.code.findbugs</groupId>
+      <artifactId>jsr305</artifactId>
+      <version>3.0.2</version>
+    </dependency>
+    <dependency>
+      <groupId>com.google.appengine.orm</groupId>
+      <artifactId>datanucleus-appengine</artifactId>
+      <version>2.1.2</version>
+    </dependency>
+  </dependencies>
 ```
 
 5. and add this plugin to the `plugins` section:
