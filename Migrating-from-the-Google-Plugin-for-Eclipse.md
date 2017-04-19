@@ -95,6 +95,8 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
   </dependencies>
 ```
 
+   If your application depends on other libraries, you need those dependencies too.
+
 5. Add this plugin to the `plugins` section:
 
 
