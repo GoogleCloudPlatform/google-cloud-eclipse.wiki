@@ -108,7 +108,7 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
 </plugin>
 ```
 
-To generate discovery docs use the `endpoints-framework:discoveryDocs` goal.
+Once your `pom.xml` is set up, to generate discovery docs use the `endpoints-framework:discoveryDocs` goal.
 
 ```
 $ mvn endpoints-framework:discoveryDocs
