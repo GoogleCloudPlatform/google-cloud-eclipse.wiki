@@ -121,4 +121,6 @@ To generate client libraries use the goal `endpoints-framework:clientLibs`
 $ mvn endpoints-framework:clientLibs
 ```
 
-You can map these goals to Eclipse run configurations for easy access from the **Run** menu.
+You can map these goals to Eclipse **Maven Build** run configurations for easy access from the **Run** menu.
+
+
