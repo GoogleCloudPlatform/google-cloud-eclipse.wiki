@@ -102,21 +102,23 @@ If your project is not already built with maven, you need to add a `pom.xml` fil
 
 ```
 <plugin>
-  <groupId>com.google.appengine</groupId>
-  <artifactId>appengine-maven-plugin</artifactId>
-  <version>1.9.51</version>
-  <configuration>
-    <enableJarClasses>false</enableJarClasses>
-  </configuration>
-  <executions>
-    <execution>
-      <goals>
-        <goal>endpoints_get_discovery_doc</goal>
-      </goals>
-    </execution>
-  </executions>
+    <groupId>com.google.cloud.tools</groupId>
+    <artifactId>endpoints-framework-maven-plugin</artifactId>
+    <version>1.0.0-beta3</version>
 </plugin>
 ```
 
+To generate discovery docs use the `endpoints-framework:discoveryDocs` goal.
+
+```
+$ mvn endpoints-framework:discoveryDocs
+```
 
 
+To generate client libraries use the goal `endpoints-framework:clientLibs`
+
+```
+$ mvn endpoints-framework:clientLibs
+```
+
+You can map these goals to Eclipse run configurations for easy access from the **Run** menu.
