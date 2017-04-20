@@ -123,4 +123,5 @@ $ mvn endpoints-framework:clientLibs
 
 You can map these goals to Eclipse **Maven Build** run configurations for easy access from the **Run** menu.
 
+![Eclipse Maven Build configuration](https://cloud.google.com/eclipse/docs/images/mvnendpointsrunconfiguration.png)
 
