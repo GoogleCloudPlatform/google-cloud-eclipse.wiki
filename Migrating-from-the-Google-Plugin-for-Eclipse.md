@@ -125,3 +125,7 @@ You can map these goals to Eclipse **Maven Build** run configurations for easy a
 
 ![Eclipse Maven Build configuration](https://cloud.google.com/eclipse/docs/images/mvnendpointsrunconfiguration.png)
 
+
+## Android + Cloud Endpoints
+
+[Android Studio supports Cloud Endpoints](https://cloud.google.com/tools/android-studio/endpoints/add_module).
