@@ -34,6 +34,13 @@ You will probably see build errors in your GWT projects. To resolve them:
 3. Select **Configure > Enable GWT SDM builder**
 
 
+## App Engine + GWT
+
+App Engine code runs on the server. GWT code runs on the client, though it's compiled and served from the server. Ideally you should divide these into separate projects, an App Enginge Eclipse project and a GWT Eclipse project.
+
+Once you've done that, you can convert the App Engine standard environment GPE project to Cloud Tools for Eclipse and the GWT project to the GWT Eclipse Plugin, as described above.  
+
+
 ## Android
 
 [Android Studio](https://developer.android.com/studio/index.html) is the official IDE for Android development.
