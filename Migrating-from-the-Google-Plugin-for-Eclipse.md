@@ -141,5 +141,6 @@ You can map these goals to Eclipse **Maven Build** run configurations for easy a
 
 Cloud Tools for Eclipse does not autoenhance entity classes.
 
-You can [install the DataNucleus Eclipse plugin](http://www.datanucleus.org/products/datanucleus/jdo/guides/eclipse.html) for this functionaliyy.
+You can [install the DataNucleus Eclipse plugin](http://www.datanucleus.org/products/datanucleus/jdo/guides/eclipse.html) for this functionality or use
+[Maven](http://www.datanucleus.org/products/accessplatform_3_0/jpa/maven.html).
 
