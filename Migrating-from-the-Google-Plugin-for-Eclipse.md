@@ -136,3 +136,10 @@ You can map these goals to Eclipse **Maven Build** run configurations for easy a
 ## Android + Cloud Endpoints
 
 [Android Studio supports Cloud Endpoints](https://cloud.google.com/tools/android-studio/endpoints/add_module).
+
+## DataNucleus (JPA & JDO) 
+
+Cloud Tools for Eclipse does not autoenhance entity classes.
+
+You can [install the DataNucleus Eclipse plugin](http://www.datanucleus.org/products/datanucleus/jdo/guides/eclipse.html) for this functionaliyy.
+
