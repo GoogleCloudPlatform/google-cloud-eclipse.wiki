@@ -1,9 +1,8 @@
 Currently, we follow a fairly manual process. We want to automate this and make it more robust.
 
-1. Update the version number in these four files:
+1. Update the version number in these three files:
       * features/com.google.cloud.tools.eclipse.suite.e45.feature/pom.xml    
       * features/com.google.cloud.tools.eclipse.suite.e45.feature/feature.xml
-      * gcp-repo/metadata.p2.inf
       * gcp-repo/metadata.product
 
    Commit/push/review/merge. See [#1565](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1565) for an example of the necessary changes.
