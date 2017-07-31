@@ -93,7 +93,7 @@ Sometimes deployment can fail for reasons that have nothing to do with our code.
 
 ## Maven
 
-Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time using the "Maven App Engine Java Standard Project" wizard.
+Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time checking the "Create as Maven project" in the wizard.
 
 
 ## Error Log
