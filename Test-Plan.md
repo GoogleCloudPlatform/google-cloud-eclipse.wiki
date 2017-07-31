@@ -95,6 +95,36 @@ Sometimes deployment can fail for reasons that have nothing to do with our code.
 
 Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time checking the "Create as Maven project" in the wizard.
 
+## Datalfow
+
+1. _Files_ > _New_ > _Other..._ > _Google Cloud Platform_ > _Google Cloud Dataflow Java Program_
+
+1. Enter _Group ID:_ and _Artifact ID:_. Verify _Finish_ is enabled. Click _Next >_.
+
+1. Select an _Account:_.
+
+1. Enter a valid project ID time, and let the field lost the focus. Click on the small down arrow in the staging location field to verify existing buckets in the project have been populated into the combo.
+
+1. Enter or select a valid staging location. Verify the info message "Verified bucket ... is accessible." and _Finish_ is enabled.
+
+1. Click _Finish_.
+
+1. _Run_ > _Run Configurations..._. Select _Dataflow Pipeline_ and click the new icon to create a new run configuration.
+
+1. In the _Main_ tab, select the project you created. Select or enter `com.example.StarterPipeline` in _Main class:_.
+
+1. Click _Run_. Verify the _Console_ window shows `INFO: WORLD` and `INFO: HELLO`.
+
+1. _Run_ > _Run Configurations..._. Select the configuration you created earlier, and select the _Pipeline Arguments_ tab.
+
+1. Select _DataflowRunner_. Wait for a second, and verify `Pipeline Options` change to list many more options.
+
+1. Uncheck _Use Default Dataflow options`. Enter _createtest/subfolder_ in the staging location. Verify _Create Bucket_ is enabled. (Don't forget to delete this bucket after finishing the test plan through the Developers Console.)
+
+1. Click _Create Bucket_. Click _Apply_ and then _Run_.
+
+1. Verify the _Console_ window shows logs about staging/uploading files and the Developers Console URL.
+
 
 ## Error Log
 
