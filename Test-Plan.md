@@ -117,7 +117,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. _Run_ > _Run Configurations..._. Select the configuration you created earlier, and select the _Pipeline Arguments_ tab.
 
-1. Select _DataflowRunner_. Wait for a second, and verify `Pipeline Options` change to list many more options.
+1. Select _DataflowRunner_. Wait for a second, and verify _Pipeline Options_ change to list many more options.
 
 1. Uncheck _Use Default Dataflow options_. Enter `createtest/subfolder` in the staging location. Verify _Create Bucket_ is enabled. (Don't forget to delete this bucket after finishing the test plan through the Developers Console.)
 
