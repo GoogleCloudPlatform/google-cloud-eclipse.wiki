@@ -1,9 +1,9 @@
 Currently, we follow a fairly manual process. We want to automate this and make it more robust.
 
 1. Update the version number in these three files:
-      * features/com.google.cloud.tools.eclipse.suite.e45.feature/pom.xml    
-      * features/com.google.cloud.tools.eclipse.suite.e45.feature/feature.xml
-      * gcp-repo/metadata.product
+      * `features/com.google.cloud.tools.eclipse.suite.e45.feature/pom.xml`
+      * `features/com.google.cloud.tools.eclipse.suite.e45.feature/feature.xml`
+      * `gcp-repo/metadata.product`, but drop the `.qualifier` and use the exact release version ([#2211](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/2211))
 
    Commit/push/review/merge. See [#1565](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1565) for an example of the necessary changes. (However, note that changes in `metadata.p2.inf` is no longer needed after [#2043](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2043)).
 1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. The tag name should be something like v1.0.1A. If we've had to do this multiple times before releasing we go v1.0.1B, v1.0.1C, and so forth.
