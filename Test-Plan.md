@@ -87,7 +87,7 @@ Sometimes deployment can fail for reasons that have nothing to do with our code.
 
 21. **Verify** Watch the output in the Eclipse Console view. Make sure there are no obvious problems. You should see a line like "Deployed service [default] to [ht<span></span>tps://_projectname_.appspot.com]" near the end of the output.
 
-22. **Verify** ht<span></span>tps://_projectname_.appspot.com should open in a browser, possibly the Eclipse internal browser. Check that you see a link to the servlet. 
+22. **Verify** https://_projectname_.appspot.com should open in a browser, possibly the Eclipse internal browser. Check that you see a link to the servlet. 
 
 23. **Verify** Click the link to the servlet. Make sure you see today's date. (i.e. that you're not just looking at an older version of the app.) On occasion, you may need to Shift-F5 to reload the page and/or wait a few minutes (< 10) for App Engine to start serving the new version of the page.)
 
@@ -101,7 +101,36 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 ## App Engine Flexible
 
-Test creating and deploying a flex app. Start with the flex wizard. Note that there is no local run for the flex case.
+24. Back in Eclipse, use the wizard to create a new Google App Engine Standard Flex project.
+
+25. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID. 
+
+26. In HelloAppEngine.java change 
+
+    `response.getWriter().print("Hello App Engine!\r\n");`
+
+    to 
+
+    `response.getWriter().print("Hello _Today's date_!\r\n");`
+
+    and save the file.  
+
+27. In the Eclipse Package Explorer, select your project and activate the context menu.
+
+28. Select **Deploy to App Engine Flexible...**
+
+29.  **Verify** that the account you logged in with earlier is already selected.
+
+30. Select the project ID you previously registered in the Cloud Console from the list.
+
+31. Click Deploy. 
+
+32. **Verify** Watch the output in the Eclipse Console view. Make sure there are no obvious problems. You should see a line like "Deployed service [default] to [ht<span></span>tps://_projectname_.appspot.com]" near the end of the output.
+
+33. **Verify** https://_projectname_.appspot.com should open in a browser, possibly the Eclipse internal browser. Check that you see a link to the servlet. 
+
+34. **Verify** Click the link to the servlet. Make sure you see today's date. (i.e. that you're not just looking at an older version of the app.) On occasion, you may need to Shift-F5 to reload the page and/or wait a few minutes (< 10) for App Engine to start serving the new version of the page.)
+
 
 ## Dataflow
 
