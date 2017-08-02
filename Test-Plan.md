@@ -95,11 +95,15 @@ Sometimes deployment can fail for reasons that have nothing to do with our code.
 
 Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time checking the "Create as Maven project" in the wizard.
 
+## Java 8
+
+Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time using Java 8.
+
 ## App Engine Flexible
 
 Test creating and deploying a flex app. Start with the flex wizard. Note that there is no local run for the flex case.
 
-## Datalfow
+## Dataflow
 
 1. _Files_ > _New_ > _Other..._ > _Google Cloud Platform_ > _Google Cloud Dataflow Java Program_
 
