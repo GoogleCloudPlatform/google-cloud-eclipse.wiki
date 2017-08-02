@@ -140,7 +140,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Select an _Account:_.
 
-1. Enter a valid project ID time, and let the field lose the focus. Click on the small down arrow in the staging location field to verify existing buckets in the project have been populated into the combo.
+1. Enter a valid project ID, and let the field lose the focus. Click on the small down arrow in the staging location field to verify existing buckets in the project have been populated into the combo.
 
 1. Enter or select a valid staging location. Verify the info message "Verified bucket ... is accessible." and _Finish_ is enabled.
 
