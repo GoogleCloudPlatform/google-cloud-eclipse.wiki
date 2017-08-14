@@ -15,3 +15,4 @@ Contributor Docs
 * [[Release Instructions|Cloud-Tools-for-Eclipse-Release-Instructions]]
 * [[Test Plan|Test-Plan]]
 * [[Release Details|Release-Details]]
+* [[Compile Time Constant Injection|Compile-Time-Constant-Injection]]
