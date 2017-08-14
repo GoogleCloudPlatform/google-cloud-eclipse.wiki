@@ -78,8 +78,8 @@ hard-coding these values and hamper their public visibilty.
 | Google Analytics Tracking ID | usagetracking | `ga.tracking.id`      |
 
 The Java classes that hold these constant values are auto-generated
-from template Java source files, using [templating-maven-plugin]
-(http://www.mojohaus.org/templating-maven-plugin/).  The values are
+from template Java source files, using the
+[templating-maven-plugin](http://www.mojohaus.org/templating-maven-plugin/).  The values are
 populated from system properties in the auto-gen process. That is, for
 example, `mvn -Doauth.client.id=id1234 templating:filter-sources` or
 `mvn -Doauth.client.id=id1234 package` will result in injecting `id1234`
