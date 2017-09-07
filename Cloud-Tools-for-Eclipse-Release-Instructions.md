@@ -13,7 +13,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
          `git pull`
 1. Checkout the tag: `git checkout <tag>`.
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
-1. Drop the `.qualifier` in `gcp-repo/metadata.product` (e.g., `version="1.3.0.qualifier"` to `version="1.3.0"`) and use the exact release version ([#2211](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/2211)). Do not commit. `git status` should show that `gcp-repo/metadata.product` is the only file that changed.
+1. Drop the `.qualifier` in `gcp-repo/metadata.product` (e.g., `version="1.3.0.qualifier"` to `version="1.3.0"`) and use the exact release version ([rationale](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2363#issuecomment-327844378), [rationale (#2211)](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/2211)). Do not commit. `git status` should show that `gcp-repo/metadata.product` is the only file that changed.
 1. Build the binary with
    ```
     mvn -Doauth.client.id=<OAuth client ID> \
