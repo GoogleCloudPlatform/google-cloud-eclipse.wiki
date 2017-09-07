@@ -3,9 +3,9 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Update the version number in these three files:
       * `features/com.google.cloud.tools.eclipse.suite.e45.feature/pom.xml`
       * `features/com.google.cloud.tools.eclipse.suite.e45.feature/feature.xml`
-      * `gcp-repo/metadata.product`, but drop the `.qualifier` and use the exact release version ([#2211](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/2211))
+      * `gcp-repo/metadata.product`
 
-   Commit/push/review/merge. See [#2208](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2208) for an example of the necessary changes. (Don't forget to drop `.qualifier` in `metadata.product` as explained above.)
+   Commit/push/review/merge. See [#2208](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2208) for an example of the necessary changes.
 1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. The tag name should be something like v1.0.1A. If we've had to do this multiple times before releasing we go v1.0.1B, v1.0.1C, and so forth.
 1. In your local client, checkout the master branch:
      `git checkout master`
@@ -13,6 +13,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
          `git pull`
 1. Checkout the tag: `git checkout <tag>`.
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
+1. Drop the `.qualifier` in `gcp-repo/metadata.product` (e.g., `version="1.3.0.qualifier"` to `version="1.3.0"`) and use the exact release version ([#2211](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/2211)). Do not commit. `git status` should show that `gcp-repo/metadata.product` is the only file that changed.
 1. Build the binary with
    ```
     mvn -Doauth.client.id=<OAuth client ID> \
