@@ -162,6 +162,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Verify the _Console_ window shows logs about staging/uploading files and the Developers Console URL.
 
+1. Delete the bucket you created through the Developers Console after finishing the test plan through .
 
 ## Error Log
 
