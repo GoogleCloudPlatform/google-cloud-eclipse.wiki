@@ -55,9 +55,12 @@ Particular problems to look for are noted below. However, this is far from an ex
 
     to 
 
-    `response.getWriter().print("Hello _Today's date_!\r\n");`
+    ```
+    LogServiceException ex = new LogServiceException(" _Today's date_");
+    response.getWriter().print("Hello App Engine on " + ex.getMessage() + "\r\n");
+    ```
 
-    and save the file. 
+    Use the quickfix to import `LogServiceException` and save the file. 
 
 13. Right click the project in the Package Explorer and select **Run As > App Engine** from the context menu.
 
