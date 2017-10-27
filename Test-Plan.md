@@ -6,7 +6,7 @@ If no problems are encountered when following these steps, approve the Lorry ent
 
 If regressions are encountered, file and fix the relevant bugs. Then cut a new release with a new version.  If you discover existing unknown issues (not regressions) these are usually not release blockers, but that needs to be evaluated on a case-by-case basis.
 
-Particular problems to look for are noted below. However, this is far from an exhaustive list. If you find anything suspicious, file a bug and alert the team. Feel free to look for additional problems not covered here, especially around any features that may have been added since the last release. 
+Particular problems to look for are noted below. However, this is far from an exhaustive list. If you find anything suspicious, file a bug and alert the team. Feel free to look for additional problems not covered here, especially around any features that have been added or refactored since the last release. 
 
 ## Prerequisites
 
