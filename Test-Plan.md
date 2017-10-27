@@ -161,6 +161,8 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Uncheck _Use Default Dataflow options_. This should enabled all the fields under the checkbox. (FYI, all the fields under the checkbox are supposed to be disabled when the checkbox is ticked, but due to a bug, you might see some of them are enabled beforehand.)
 
+1. Select an account and a project ID.
+
 1. Enter `<a unique, non-existing bucket name to create>/subfolder` in the staging location. You'll see an error message that the bucket is not accessible. Verify _Create Bucket_ is enabled.
 
 1. Click _Create Bucket_. The dialog should show a message that the bucket is created. Click _Apply_ and then _Run_.
