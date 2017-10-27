@@ -139,11 +139,11 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. _Files_ > _New_ > _Other..._ > _Google Cloud Platform_ > _Google Cloud Dataflow Java Program_
 
-1. Enter _Group ID:_ and _Artifact ID:_. Verify _Finish_ is enabled. Click _Next >_.
+1. Enter `com.example` for _Group ID:_ and some value for _Artifact ID:_. Verify _Finish_ is enabled. Click _Next >_.
 
 1. Select an _Account:_.
 
-1. Enter a valid project ID, and let the field lose the focus. Click on the small down arrow in the staging location field to verify existing buckets in the project have been populated into the combo.
+1. Select a valid, Dataflow-enabled project ID. Click on the small down arrow of the staging location field to verify existing buckets have been populated into the combo.
 
 1. Enter or select a valid staging location. Verify the info message "Verified bucket ... is accessible." and _Finish_ is enabled.
 
@@ -159,14 +159,16 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Select _DataflowRunner_. Wait for a second, and verify _Pipeline Options_ change to list many more options.
 
-1. Uncheck _Use Default Dataflow options_. Enter `createtest/subfolder` in the staging location. Verify _Create Bucket_ is enabled. (Don't forget to delete this bucket after finishing the test plan through the Developers Console.)
+1. Uncheck _Use Default Dataflow options_. This should enabled all the fields under the checkbox. (FYI, all the fields under the checkbox are supposed to be disabled when the checkbox is ticked, but due to a bug, you might see some of them are enabled beforehand.)
 
-1. Click _Create Bucket_. Click _Apply_ and then _Run_.
+1. Enter `<a unique, non-existing bucket name to create>/subfolder` in the staging location. You'll see an error message that the bucket is not accessible. Verify _Create Bucket_ is enabled.
+
+1. Click _Create Bucket_. The dialog should show a message that the bucket is created. Click _Apply_ and then _Run_.
 
 1. Verify the _Console_ window shows logs about staging/uploading files and the Developers Console URL.
 
-1. Delete the bucket you created through the Developers Console after finishing the test plan through .
+1. Cleanup: Delete the bucket you created through the Developers Console after finishing the test plan.
 
 ## Error Log
 
-**Verify**  Open the Error log (not the same thing as the problems view) and verify that no exceptions have been thrown at any point during this process. 
+**Verify**  Open the Error log (not the same thing as the problems view) and verify that no exceptions have been thrown at any point during this process.
