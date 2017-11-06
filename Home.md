@@ -6,6 +6,7 @@
 * [Deploying](https://cloud.google.com/eclipse/docs/deploying)
 * [Cloud Tools for Eclipse Tutorial](https://cloud.google.com/eclipse/docs/converting)
 * [[Migration from the Google Plugin for Eclipse (GPE)|Migrating-from-the-Google-Plugin-for-Eclipse]]
+* [[Release Calendar|Release-Calendar]]
 
 ## Contributor Documentation
 
