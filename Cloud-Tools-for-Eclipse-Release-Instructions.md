@@ -5,7 +5,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
       * `features/com.google.cloud.tools.eclipse.suite.e45.feature/feature.xml`
       * `gcp-repo/metadata.product`
 
-   Commit/push/review/merge. See [#2208](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2208) for an example of the necessary changes. Make sure you delete the branch after merging, to avoid potential branch/tag naming conflicts.
+   Commit/push/review/merge. See [#2208](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2208) for an example of the necessary changes. Make sure you delete the branch after merging, both locally and remotely, to avoid potential branch/tag naming conflicts.
 1. [Tag the release](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in github. This is just for source code. We don't publish the binaries or update site from Github. The tag name should be something like v1.0.1A. If we've had to do this multiple times before releasing we go v1.0.1B, v1.0.1C, and so forth.
 1. In your local client, checkout the master branch:
      `git checkout master`
