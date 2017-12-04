@@ -19,7 +19,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
     mvn -Doauth.client.id=<OAuth client ID> \
         -Doauth.client.secret=<OAuth client secret> \
         -Dga.tracking.id=<Analytics tracking ID> \
-        clean install
+        clean verify
    ```
    * Close any open Eclipse instance in case its auto-build interferes with the Maven build.
    * Builds are much faster and less flaky on Linux than other platforms.
