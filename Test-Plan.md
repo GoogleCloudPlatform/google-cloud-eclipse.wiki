@@ -167,7 +167,9 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Enter `<a unique, non-existing bucket name to create>/subfolder` in the staging location. You'll see an error message that the bucket is not accessible. Verify _Create Bucket_ is enabled.
 
-1. Click _Create Bucket_. The dialog should show a message that the bucket is created. Click _Apply_ and then _Run_.
+1. Click _Create Bucket_. The dialog should show a message that the bucket is created.
+
+1. Click _Apply_ and then _Run_.
 
 1. Verify the _Console_ window shows logs about staging/uploading files and the Developers Console URL.
 
