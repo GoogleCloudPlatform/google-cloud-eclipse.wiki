@@ -161,7 +161,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Select _DataflowRunner_. Wait for a second, and verify _Pipeline Options_ change to list many more options.
 
-1. Uncheck _Use Default Dataflow options_. This should enabled all the fields under the checkbox. (FYI, all the fields under the checkbox are supposed to be disabled when the checkbox is ticked, but due to a bug, you might see some of them are enabled beforehand.)
+1. Uncheck _Use Default Dataflow options_. This should enable all the fields under the checkbox. (FYI, all the fields under the checkbox are supposed to be disabled when the checkbox is ticked, but due to a bug, you might see some of them are enabled beforehand.)
 
 1. Select an account and a project ID.
 
