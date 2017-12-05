@@ -139,7 +139,9 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. _Files_ > _New_ > _Other..._ > _Google Cloud Platform_ > _Google Cloud Dataflow Java Program_
 
-1. Enter `com.example` for _Group ID:_ and some value for _Artifact ID:_. Verify _Finish_ is enabled. Click _Next >_.
+1. Enter `com.example` for _Group ID:_ and some value for _Artifact ID:_. Verify _Finish_ is enabled. 
+
+1. Click _Next >_.
 
 1. Select an _Account:_.
 
