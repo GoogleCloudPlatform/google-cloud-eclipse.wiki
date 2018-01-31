@@ -1,6 +1,6 @@
 | Release | Planned date | Status    | Notes
 |---------|:------------:|-----------|:----------|
 | 1.6.0   | 2018-02-28   | Planned   | |
-| 1.5.1   | 2018-01-31   | Planned   | |
+| [1.5.1](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/releases/tag/v1.5.1B)   | 2018-01-29   | Released   | |
 | [1.5.0](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/releases/tag/v1.5.0D)   | 2017-12-06   | Released   | |
 | [1.4.1](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/releases/tag/v1.4.1A)   | 2017-10-30   | Released   |           |
