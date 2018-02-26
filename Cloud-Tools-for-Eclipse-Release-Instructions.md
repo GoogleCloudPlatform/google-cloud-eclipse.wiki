@@ -14,12 +14,19 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 1. Checkout the tag: `git checkout <tag>`.
 1. Use `git status` to verify there are no local changes. Make sure you see "nothing to commit, working directory clean".
 1. Drop the `.qualifier` in `gcp-repo/metadata.product` (e.g., `version="1.3.0.qualifier"` to `version="1.3.0"`) and use the exact release version ([rationale](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2363#issuecomment-327844378), [rationale (#2211)](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/2211)). Do not commit. `git status` should show that `gcp-repo/metadata.product` is the only file that changed.
+1. Your machine may hit https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/2852. If so,
+   - Download and unpack [XULRunner 24](http://ftp.mozilla.org/pub/xulrunner/releases/24.0/runtimes/), if you not have done so.
+   - Give the following additional arguments when running `mvn clean verify` in the next step.
+      ```
+      -Dswt.gtk3=0
+      -Dos-jvm-flags="-Dorg.eclipse.swt.browser.XULRunnerPath=<path to the unpacked XULRunner 24>"
+      ```
 1. Build the binary with
    ```
-    mvn -Doauth.client.id=<OAuth client ID> \
-        -Doauth.client.secret=<OAuth client secret> \
-        -Dga.tracking.id=<Analytics tracking ID> \
-        clean verify
+   mvn -Doauth.client.id=<OAuth client ID> \
+       -Doauth.client.secret=<OAuth client secret> \
+       -Dga.tracking.id=<Analytics tracking ID> \
+       clean verify
    ```
    * Close any open Eclipse instance in case its auto-build interferes with the Maven build.
    * Builds are much faster and less flaky on Linux than other platforms.
