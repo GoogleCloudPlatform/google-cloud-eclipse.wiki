@@ -62,7 +62,7 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 
 1. Run [kokoro](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/release/) "Build with parameters" on the google-cloud-eclipse project using your release branch (which is the tag name you created earlier).
 
-1. Wait for kokoro to complete successfully. Note that depending on how overloaded kokoro servers are, this may take hours. The build doesn't really take that long, but the resources are oversubscribed so at peak times it takes a while before kokoro starts our job. 
+1. Wait for kokoro to complete successfully. (This doesn't usually take long.)
 
 1. Run `release/release_after_kokoro.sh`. (You need to set `$ECLIPSE_HOME` to your local Eclipse installation directory to run it.)
    * When asked to enter the Kokoro GCS bucket URL, copy and paste the URL of the GCS bucket link found on the Kokoro build page.
