@@ -16,7 +16,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Install
 
-1. Open a clean instance of Eclipse 4.5, 4.6, or 4.7. This should not be the same instance you use for day-to-day development. 
+1. Open a clean instance of Eclipse 4.6 or 4.7. This should not be the same instance you use for day-to-day development. 
 
 2. ~~Install the [Google Plugin for Eclipse](https://developers.google.com/eclipse/docs/getting_started).~~ GPE has been deprecated. No public install links exist.
 
