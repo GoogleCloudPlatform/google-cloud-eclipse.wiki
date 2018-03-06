@@ -70,12 +70,12 @@ Currently, we follow a fairly manual process. We want to automate this and make 
 
 1. Verify that you can install the plugin into Eclipse from the public link. This looks like https://storage.googleapis.com/cloud-tools-for-eclipse/*version*/. Links that begin with https://storage.cloud.google.com/ do not work. 
 1. Update Lorry.
-  1. Search for "google-cloud-eclipse".
-  1. Clone the approved version of the link.
-     * If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
-     * If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
-  1. Update the target in the cloned entry.
-  1. Update the embargo date in the cloned entry. Generally, we only release Monday-Thursday between 10:00 AM and 3:00 PM so someone will be around if the release goes sideways.
+   1. Search for "google-cloud-eclipse".
+   1. Clone the approved version of the link.
+      * If it's a beta release, update the /eclipse/google-cloud-eclipse/beta URL to point to the new version.
+      * If it's a stable release, update the /eclipse/google-cloud-eclipse/stable URL to point to the new version.
+   1. Update the target in the cloned entry.
+   1. Update the embargo date in the cloned entry. Generally, we only release Monday-Thursday between 10:00 AM and 3:00 PM so someone will be around if the release goes sideways.
 
 1. Send the direct URL of the update site and the URL of the newly created Lorry entry to the teammate who will follow the [qualification process](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Test-Plan). Assuming no serious bugs are uncovered during testing, this teammate should approve the Lorry entry. 
 1. Find a version of Eclipse with the old version installed and Help > Check for Updates to verify the new version is found.
