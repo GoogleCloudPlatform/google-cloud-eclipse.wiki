@@ -175,6 +175,17 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Cleanup: Delete the bucket you created through the Developers Console after finishing the test plan.
 
+## GCP Status
+
+1. Verify the GCP status widget setting matches that in the GCP menu item.
+2. Click on the GCP status widget to open the status.cloud.google.com page. Verify the status matches.
+3. Disconnect from the network and click on the GCP status widget.
+   - The status widget should show an red error sign.
+   - There should be a status page load failed error dialog.
+   - The status hover / GCP menu item should show _java.net.UnknownHostException: status.cloud.google.com_
+4. Reconnect and wait approx 3 minutes and the status widget should reflect the GCP status again.
+
+
 ## Error Log
 
 **Verify**  Open the Error log (not the same thing as the problems view) and verify that no exceptions have been thrown at any point during this process.
