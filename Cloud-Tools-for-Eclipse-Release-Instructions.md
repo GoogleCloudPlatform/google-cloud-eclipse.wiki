@@ -23,12 +23,13 @@ Currently, we follow a fairly manual process. We want to automate this and make 
       ```
 1. Build the binary with
    ```
-   mvn -Doauth.client.id=<OAuth client ID> \
-       -Doauth.client.secret=<OAuth client secret> \
-       -Dga.tracking.id=<Analytics tracking ID> \
-       clean verify
+   xvfb-run mvn -Doauth.client.id=<OAuth client ID> \
+                -Doauth.client.secret=<OAuth client secret> \
+                -Dga.tracking.id=<Analytics tracking ID> \
+                clean verify
    ```
-   * Close any open Eclipse instance in case its auto-build interferes with the Maven build.
+   * **_Close any open Eclipse instance in case its auto-build interferes with the Maven build._**
+   * Running with `xvfb-run` is optional but highly recommended. Without it, test Eclipse instances will pop up on the monitor during tests, and integration tests fail easily if such test Eclipse instances lose focus.
    * Builds are much faster and less flaky on Linux than other platforms.
    * For the details about the system properties above, see Section [Compile Time Constant Injection](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Release-Details#compile-time-constant-injection).
 
