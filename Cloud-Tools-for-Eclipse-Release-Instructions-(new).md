@@ -24,4 +24,4 @@
    - Assuming no serious bugs are uncovered during testing, this teammate should approve the Lorry entry.
 1. Verify you can install the new release:
    - On Eclipse with the old version installed, do _Help_ > _Check for Updates_.
-   - On a clean instance of Eclipse, install from `http://dl.google.com/eclipse/google-cloud-eclipse/stable/`.
+   - On a clean instance of Eclipse, install from the official stable URL: `https://dl.google.com/dl/eclipse/google-cloud-eclipse/stable/`.
