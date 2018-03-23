@@ -19,7 +19,9 @@
    1. Search for "google-cloud-eclipse".
    1. Clone the approved version of the most recent *stable* link.
    1. Update the target in the cloned entry.
-   1. Update the embargo date in the cloned entry. Generally, Mon-Thu between 10AM and 3PM.
-1. Send the direct URL of the update site and the URL of the newly created Lorry entry to the teammate who will follow the [qualification process](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Test-Plan). Assuming no serious bugs are uncovered during testing, this teammate should approve the Lorry entry. 
-1. Find a version of Eclipse with the old version installed and _Help_ > _Check for Updates_ to verify the new version is found.
-1. Make sure you can install from the update site into a clean instance of Eclipse. 
+   1. Update the embargo date too. Generally, Mon-Thu between 10AM and 3PM.
+1. Send 1) the direct URL of the update site; and 2) the URL of the newly created Lorry entry to the teammate who will follow the [qualification process](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/wiki/Test-Plan).
+   - Assuming no serious bugs are uncovered during testing, this teammate should approve the Lorry entry.
+1. Verify you can install the new release:
+   - On Eclipse with the old version installed, do _Help_ > _Check for Updates_.
+   - On a clean instance of Eclipse, install from `http://dl.google.com/eclipse/google-cloud-eclipse/stable/`.
