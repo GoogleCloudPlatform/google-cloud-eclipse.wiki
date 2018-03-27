@@ -12,7 +12,12 @@
 1. Trigger a release build on the command-line internally.
    * For the exact command, see the comment of the Kokoro job config: `devtools/kokoro/config/prod/google-cloud-eclipse/ubuntu/new_release.cfg`
    * This launches two Kokoro builds in succession. If everything goes OK, you will get two success email notifications. (It will take at least 30 minutes.) If something goes wrong, check logs: [[First Build]](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/new_release/) / [[Second Build]](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/jar_signing/)
-1. After receiving the second success email notification (with the title "[Kokoro] SUCCESS: google-cloud-eclipse/ubuntu/jar_signing"), blah blah blah.
+   * It is OK to trigger multiple builds concurrently (usually unnecessary).
+1. Once you receive the second success email notification with the title "[Kokoro] SUCCESS: google-cloud-eclipse/ubuntu/jar_signing"), copy the built repo into a permanent location.
+   1. Verify the title is about the "jar_signing" build, not the "new_release" build.
+   1. Take note of the GCS bucket link in the email. (You can always get the link later through the [UI](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/jar_release/).)
+   1. Clear the target location, if necessary.
+   1. Copy the repo.
 1. Verify that you can install the plugin into Eclipse. Update site URL: `https://storage.googleapis.com/cloud-tools-for-eclipse/<version>/` (e.g., `1.6.1` for `<version>`).
    * Links that begin with `https://storage.cloud.google.com/` do not work.
 1. Create a Lorry entry.
