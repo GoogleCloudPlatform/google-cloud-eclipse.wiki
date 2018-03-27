@@ -26,7 +26,7 @@
    1. Take note of the GCS bucket location in the email. (You can always get the link later through the [UI](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/jar_release/).)
    1. Clear the target location, if necessary. Be careful not to delete already live repos.
    ```
-   gsutil -m rm gs://cloud-tools-for-eclipse/<version e.g., 1.2.3>
+   gsutil -m rm gs://cloud-tools-for-eclipse/<version e.g., 1.2.3>/**
    ```
    1. Copy the repo. Be careful not to overwrite already live repos.
    ```
