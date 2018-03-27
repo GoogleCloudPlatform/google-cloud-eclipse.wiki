@@ -22,7 +22,7 @@
 ### Post Build
 
 1. Once you receive the second success email notification with the title "_[Kokoro] SUCCESS: google-cloud-eclipse/ubuntu/jar_signing_"), copy the built repo into a permanent location.
-   1. Verify the title is about the "_jar_signing_" build, not the "new_release" build.
+   1. Verify the email title is about the "_jar_signing_" build, not the "new_release" build.
    1. Take note of the GCS bucket location in the email. (You can always get the link later through the [UI](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/jar_release/).)
    1. Clear the target location, if necessary. Be careful not to delete already live repos.
    `gsutil -m rm gs://cloud-tools-for-eclipse/<version e.g., 1.2.3>`
