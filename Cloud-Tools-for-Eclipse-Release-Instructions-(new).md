@@ -26,7 +26,8 @@
    1. Email title: "[Kokoro] SUCCESS: google-cloud-eclipse/ubuntu/**_jar_signing_**"
    1. Take note of the "Artifact location" URL in the email. (You can also get the link through the [Kokoro UI](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/jar_release/).)
    1. Run `release/copy_repo_to_final_location.py`.
-1. Verify that you can install the plugin into Eclipse. Update site URL: `https://storage.googleapis.com/cloud-tools-for-eclipse/<version, e.g., 9.9.9>/`.
+      - This copies the repo to a permanent GCS location, which our official CT4E install URL will eventually point to: `gs://cloud-tools-for-eclipse/<version>`
+1. Verify that you can install the plugin into Eclipse. Install URL: `https://storage.googleapis.com/cloud-tools-for-eclipse/<version, e.g., 9.9.9>/`.
    * Links that begin with `https://storage.cloud.google.com/` do not work.
 1. Create a Lorry entry.
    1. Search for "google-cloud-eclipse".
