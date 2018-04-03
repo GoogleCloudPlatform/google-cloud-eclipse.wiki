@@ -18,19 +18,15 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 1. Open a clean instance of Eclipse 4.6 or 4.7. This should not be the same instance you use for day-to-day development. 
 
-2. ~~Install the [Google Plugin for Eclipse](https://developers.google.com/eclipse/docs/getting_started).~~ GPE has been deprecated. No public install links exist.
+2. Switch to a new empty workspace (**File > Switch Workspace > Other...**), unless you have started with a new, empty workspace in step 1.
 
-3. Switch to a new empty workspace (**File > Switch Workspace > Other...**), unless you have started with a new, empty workspace in step 1.
+3. Install the plugin from the public versioned API such as "htt<span></span>ps://storage.googleapis.com/cloud-tools-for-eclipse/*version*/". 
 
-4. Install the plugin from the public versioned API such as "htt<span></span>ps://storage.googleapis.com/cloud-tools-for-eclipse/*version*/". 
-
-5. ~~**Verify** Eclipse should uninstall the GPE as part of the Cloud Tools for Eclipse install.~~
-
-6. **Verify** If a warning about unsigned content pops up, make sure none of the jars it's warning about are our first party jars. For example, it's OK if Eclipse warns you that com.google.guava is unsigned. However it's not OK if Eclipse warns you that com.google.cloud.tools.eclipse.util or com.google.cloud.tools.appengine is unsigned.
+4. **Verify** If a warning about unsigned content pops up, make sure none of the jars it's warning about are our first party jars. For example, it's OK if Eclipse warns you that com.google.guava is unsigned. However it's not OK if Eclipse warns you that com.google.cloud.tools.eclipse.util or com.google.cloud.tools.appengine is unsigned.
 
   Note: this error is a problem with the build process, not the code. Thus it does not require you to file a bug. However it must be fixed before the release can proceed. 
 
-7. Restart Eclipse.
+5. Restart Eclipse.
 
 ## Login
 
