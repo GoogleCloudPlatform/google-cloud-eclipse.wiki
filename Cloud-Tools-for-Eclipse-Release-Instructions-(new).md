@@ -2,11 +2,11 @@
 
 1. Update the version number in these three files. Commit/push/review/merge.
    ```
-   features/com.google.cloud.tools.eclipse.suite.e45.feature/pom.xml
-   features/com.google.cloud.tools.eclipse.suite.e45.feature/feature.xml
+   features/com.google.cloud.tools.eclipse.suite.feature/pom.xml
+   features/com.google.cloud.tools.eclipse.suite.feature/feature.xml
    gcp-repo/metadata.product
    ```
-   - See [#2208](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/2208) for an example of the necessary changes.
+   - See [#3003](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/3003) for an example of the necessary changes.
    - Make sure to delete the branch after merging, both locally and remotely, to avoid potential branch/tag naming conflicts.
 1. [Tag the repo](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in GitHub. The tag name should be something like "v1.6.1A".
    * This tag snapshots the current code state of the repo. We will build a release against this code state marked by this tag.
