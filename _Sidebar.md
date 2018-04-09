@@ -13,7 +13,6 @@ Contributor Docs
 * [[Product Requirements|Cloud-Tools-for-Eclipse-Product-Requirements]]
 * [[Technical Design|Cloud-Tools-for-Eclipse-Technical-Design]]
 * [[Release Instructions|Cloud-Tools-for-Eclipse-Release-Instructions]]
-* [[Release Instructions (old)|Cloud-Tools-for-Eclipse-Release-Instructions-(old)]]
 * [[Test Plan|Test-Plan]]
 * [[Release Details|Release-Details]]
 * [[Compile Time Constant Injection|Compile-Time-Constant-Injection]]
