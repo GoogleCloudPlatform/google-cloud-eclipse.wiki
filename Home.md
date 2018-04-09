@@ -15,6 +15,5 @@
 * [[Product Requirements|Cloud-Tools-for-Eclipse-Product-Requirements]]
 * [[Technical Design|Cloud-Tools-for-Eclipse-Technical-Design]]
 * [[Release Instructions|Cloud-Tools-for-Eclipse-Release-Instructions]]
-* [[Release Instructions (new)|Cloud-Tools-for-Eclipse-Release-Instructions-(new)]]
 * [[Test Plan|Test-Plan]]
 
