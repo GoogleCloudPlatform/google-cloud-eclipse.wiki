@@ -17,7 +17,7 @@
 1. Trigger a release build on the command-line internally. Use the tag for which you want to build.
    * For the exact command, see the comment of the Kokoro job config: `devtools/kokoro/config/prod/google-cloud-eclipse/ubuntu/new_release.cfg`
    * This launches two Kokoro builds in sequence. If everything goes OK, you will get two success email notifications. (It will take at least 30 minutes.)
-   * If builds fail, check logs ([[First Build]](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/new_release/) / [[Second Build]](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/jar_signing/)), fix problems, re-tag the repo if necessary, and build again.
+   * If builds fail, check logs, fix problems, re-tag the repo if necessary, and build again.
    * It is OK to trigger multiple builds concurrently (usually unnecessary).
 
 ### Post-Build
