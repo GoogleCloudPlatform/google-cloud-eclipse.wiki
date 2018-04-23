@@ -20,7 +20,7 @@
    * If builds fail, check logs ([[First Build]](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/new_release/) / [[Second Build]](https://kokoro.corp.google.com/job/google-cloud-eclipse/job/ubuntu/job/jar_signing/)), fix problems, re-tag the repo if necessary, and build again.
    * It is OK to trigger multiple builds concurrently (usually unnecessary).
 
-### Post Build
+### Post-Build
 
 1. Once you receive the second success email notification, copy the Kokoro-built repo into a permanent location.
    1. Email title: "[Kokoro] SUCCESS: google-cloud-eclipse/ubuntu/**_jar_signing_**"
