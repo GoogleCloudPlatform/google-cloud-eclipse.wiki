@@ -9,8 +9,8 @@
    - See [#3003](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/3003) for an example of the necessary changes.
    - Make sure to delete the branch after merging, both locally and remotely, to avoid potential branch/tag naming conflicts.
 1. [Tag the repo](https://github.com/GoogleCloudPlatform/gcloud-eclipse-tools/releases/new) in GitHub. The tag name should be something like "v1.6.1A".
-   * This tag snapshots the current code state of the repo. We will build a release against this code state marked by this tag.
-   * When needed to rebuild with new code states (with possible fixes), go "v1.6.1B", "v1.6.1C", and so forth.
+   * A tag in Git is basically a name to a particular commit. We will build a release against the code pointed to by this tag.
+   * When needed to rebuild with new new fixes, go "v1.6.1B", "v1.6.1C", and forth.
 
 ### Build
 
