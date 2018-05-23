@@ -14,6 +14,7 @@
 * [Building the plugin from source](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/blob/master/README.md)
 * [[Product Requirements|Cloud-Tools-for-Eclipse-Product-Requirements]]
 * [[Technical Design|Cloud-Tools-for-Eclipse-Technical-Design]]
+* Release Instructions: now in the team page
 * [[Test Plan|Test-Plan]]
 * [[Cloud-Source-Repository-Support-(Draft)]]
 
