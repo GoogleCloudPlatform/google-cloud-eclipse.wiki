@@ -54,7 +54,7 @@ GPE supported [Cloud Endpoints v1](https://cloud.google.com/appengine/docs/stand
 
 No IDE, Eclipse included, currently provides integrated support for Cloud Endpoints v2. You can work with Cloud Endpoints v2 projects in Eclipse, as you would with any other Java project. However, there are no Endpoints specific code inspections, code generators, new project wizards, editors, or deployment tools.
 
-If you wish to continue using Cloud Endpoints v1, you can likewise import your backend project into Eclipse as you would any other Java project. The simplest approach for working with Endpoints v1 without GPE is to leverage the [com.google.appengine:appengine-maven-plugin (https://cloud.google.com/appengine/docs/standard/java/endpoints/helloendpoints-java-maven) and the Eclipse m2e integration.
+If you wish to continue using Cloud Endpoints v1, you can likewise import your backend project into Eclipse as you would any other Java project. The simplest approach for working with Endpoints v1 without GPE is to leverage the [com.google.appengine:appengine-maven-plugin](https://cloud.google.com/appengine/docs/standard/java/endpoints/helloendpoints-java-maven) and the Eclipse m2e integration.
 
 If your project is not already built with maven, you need to add a `pom.xml` file:
 
