@@ -8,7 +8,7 @@ This document describes how to migrate a project that uses the Google Plugin for
 environment.
 To migrate your existing GPE project to Cloud Tools for Eclipse:
 
-1. If you're using Eclipse 4.4 or earlier, upgrade to Eclipse 4.5 or later.
+1. If you're using Eclipse 4.5 or earlier, upgrade to Eclipse 4.6 or later.
 
 1. [Install Cloud Tools for Eclipse](https://cloud.google.com/eclipse/docs/quickstart). This process
    will uninstall GPE.
