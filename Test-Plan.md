@@ -28,9 +28,18 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 5. Restart Eclipse.
 
+## Branding
+
+1. The _Eclipse Welcome_ view should open to the _What's New_ page.  
+   1. Ensure the _Cloud Tools for Eclipse Release Notes_ entry is **highlighted**.  Clicking on the entry should take you CT4E _Release Notes_ webpage.
+   2. Click on the _Home_ button in the _Welcome_ toolbar and select _Overview_.  Ensure _Cloud Tools for Eclipse_ is shown.  Clicking on the entry should take you to the CT4E _Product Overview_ webpage.
+   3. Click on the _Home_ button in the _Welcome_ toolbar and select _Tutorials_.  Ensure _Cloud Tools for Eclipse Tutorial_ is shown.  Clicking on the entry should take you to the CT4E _Quickstart_ webpage.
+   4. Click on the _Home_ button in the _Welcome_ toolbar and select _Migrate_.  Ensure _Migration from the Google Plugin for Eclipse (GPE)_ is shown. Clicking on the entry should take you to the CT4E _Convert Existing Projects_ webpage.
+1. Branding: open the _About_ dialog and ensure the GCP feature is shown (see [#1231](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1231) for an example).
+
 ## Login
 
-6. **Verify** You should see a small rainbow colored G in the lower right hand side of the Eclipse window. If not, the plugin may not be installed properly.
+1. **Verify** You should see a small rainbow colored G in the lower right hand side of the Eclipse window. If not, the plugin may not be installed properly.
 
 7. Click the G.
 
@@ -41,7 +50,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Create a New Project and Run it Locally
 
-10. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project.
+1. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project.
 
 11. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID. You may see a Java Build Path warning to setup a JavaSE-1.7 execution environment required by the project.
 
@@ -74,7 +83,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 Sometimes deployment can fail for reasons that have nothing to do with our code. For example, if you log in with a different account than the one that owns the test GCP project, or you enter an incorrect project ID. If you need to correct these things to complete a deployment, that's fine. However, do not qualify the release until you have successfully deployed a project. 
 
-16. In the Eclipse Package Explorer, select your project and activate the context menu.
+1. In the Eclipse Package Explorer, select your project and activate the context menu.
 
 17. Select **Deploy to App Engine Standard...**
 
@@ -100,7 +109,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 ## App Engine Flexible
 
-24. Back in Eclipse, use the wizard to create a new Google App Engine Standard Flex project.
+1. Back in Eclipse, use the wizard to create a new Google App Engine Standard Flex project.
 
 25. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID. 
 
