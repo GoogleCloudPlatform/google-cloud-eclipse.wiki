@@ -188,7 +188,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
    - The status menu item should show an red error sign.
    - There should be a status page load failed error dialog.
    - The status hover / GCP menu item should show _java.net.UnknownHostException: status.cloud.google.com_
-4. Reconnect and wait approx 3 minutes and the status widget should reflect the GCP status again.
+4. Reconnect and wait approx 30 seconds and the status widget should reflect the GCP status again.
 
 
 ## Error Log
