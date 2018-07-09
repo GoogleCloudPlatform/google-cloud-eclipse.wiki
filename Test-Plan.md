@@ -30,11 +30,13 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Branding
 
-1. The _Eclipse Welcome_ view should open to the _What's New_ page.  
-   1. Ensure the _Cloud Tools for Eclipse Release Notes_ entry is **highlighted**.  Clicking on the entry should take you CT4E _Release Notes_ webpage.
-   2. Click on the _Home_ button in the _Welcome_ toolbar and select _Overview_.  Ensure _Cloud Tools for Eclipse_ is shown.  Clicking on the entry should take you to the CT4E _Product Overview_ webpage.
-   3. Click on the _Home_ button in the _Welcome_ toolbar and select _Tutorials_.  Ensure _Cloud Tools for Eclipse Tutorial_ is shown.  Clicking on the entry should take you to the CT4E _Quickstart_ webpage.
-   4. Click on the _Home_ button in the _Welcome_ toolbar and select _Migrate_.  Ensure _Migration from the Google Plugin for Eclipse (GPE)_ is shown. Clicking on the entry should take you to the CT4E _Convert Existing Projects_ webpage.
+1. The _Eclipse Welcome_ view should open to the _Overview_ page.  
+   1. Ensure _Cloud Tools for Eclipse_ is highlighted.  Clicking on the entry should take you to the CT4E _Product Overview_ webpage.
+   2. Click on the _Home_ button in the _Welcome_ toolbar and select _Tutorials_.  Ensure _Cloud Tools for Eclipse_ section is shown with examples for _App Engine Standard Environment_, _App Engine Flexible Environment_, and _Cloud Dataflow_.
+      - Each example should be highlighted.
+      - Clicking on each entry should take you to the corresponding CT4E _Creating an XXX_ webpage.
+   3. Click on the _Home_ button in the _Welcome_ toolbar and select _What's New_.  Ensure the _Cloud Tools for Eclipse_ entry is highlighted.  Clicking on the entry should take you CT4E _Release Notes_ webpage.
+   4. Click on the _Home_ button in the _Welcome_ toolbar and select _Migrate_.  Ensure _Migration from the Google Plugin for Eclipse (GPE)_ is highlighted. Clicking on the entry should take you to the CT4E _ Migrating from the Google Plugin for Eclipse_ webpage.
 1. Branding: open the _About_ dialog and ensure the GCP feature is shown (see [#1231](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1231) for an example).
 
 ## Login
