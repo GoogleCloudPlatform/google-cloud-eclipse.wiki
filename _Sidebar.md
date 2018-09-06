@@ -13,6 +13,7 @@ Contributor Docs
 * [[Product Requirements|Cloud-Tools-for-Eclipse-Product-Requirements]]
 * [[Technical Design|Cloud-Tools-for-Eclipse-Technical-Design]]
 * [[Test Plan|Test-Plan]]
+* [[Building and Running Tests in Docker|Building-and-Running-Tests-in-Docker]]
 * [[Compile Time Constant Injection|Compile-Time-Constant-Injection]]
 * [[Cloud-Source-Repository-Support-(Draft)]]
 
