@@ -6,7 +6,7 @@ FROM ubuntu:18.04
 RUN apt-get update && \
     apt-get install -y vim openjdk-8-jdk maven python git curl libswt-gtk-3-java xvfb ratpoison && \
     cd && \
-    curl https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-214.0.0-linux-x86_64.tar.gz | \
+    curl https://dl.google.com/dl/cloudsdk/channels/rapid/google-cloud-sdk.tar.gz | \
         tar -zxf - && \
     google-cloud-sdk/bin/gcloud components install app-engine-java --quiet
 
