@@ -16,5 +16,6 @@
 * [[Technical Design|Cloud-Tools-for-Eclipse-Technical-Design]]
 * Release Instructions: now in the team page
 * [[Test Plan|Test-Plan]]
+* [[Building and Running Tests in Docker|Building-and-Running-Tests-in-Docker]]
 * [[Cloud-Source-Repository-Support-(Draft)]]
 
