@@ -52,7 +52,7 @@ function build_in_container() {
   readonly CONTAINER=$( docker ps -lq )
   [ -n "${CONTAINER}" ]
   docker cp "${CONTAINER}":/root/m2-cache-new.tar.gz .
-  docker container rm "${CONTAINER}"
+  docker rm "${CONTAINER}"
 }
 
 function upload_m2_cache() {
