@@ -48,11 +48,8 @@ function build_in_container() {
 
   docker run --name ct4e-build ct4e-build-ubuntu | tee ct4e-build.log
 
-  # This is not perfect! Assumes there are no other containers running.
-  readonly CONTAINER=$( docker ps -lq )
-  [ -n "${CONTAINER}" ]
-  docker cp "${CONTAINER}":/root/m2-cache-new.tar.gz .
-  docker rm "${CONTAINER}"
+  docker cp ct4e-build:/root/m2-cache-new.tar.gz .
+  docker rm ct4e-build
 }
 
 function upload_m2_cache() {
