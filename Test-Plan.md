@@ -141,6 +141,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 34. **Verify** Click the link to the servlet. Make sure you see today's date. (i.e. that you're not just looking at an older version of the app.) On occasion, you may need to Shift-F5 to reload the page and/or wait a few minutes (< 10) for App Engine to start serving the new version of the page.)
 
+35.  **Important** Disable the flex application in the cloud console to avoid continuing billing charges which can add up to a few hundred dollars a month for a hello world app. 
 
 ## Dataflow
 
