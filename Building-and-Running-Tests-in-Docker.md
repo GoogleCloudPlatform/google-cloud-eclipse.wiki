@@ -4,7 +4,7 @@ For example,
 FROM ubuntu:18.04
   
 RUN apt-get update && \
-    apt-get install -y vim openjdk-8-jdk maven python git curl libswt-gtk-3-java xvfb ratpoison && \
+    apt-get install -y vim openjdk-8-jdk maven python git curl libgtk-3-0 libswt-gtk-3-java xvfb ratpoison && \
     cd && \
     curl https://dl.google.com/dl/cloudsdk/channels/rapid/google-cloud-sdk.tar.gz | \
         tar -zxf - && \
