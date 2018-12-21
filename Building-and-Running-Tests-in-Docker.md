@@ -24,7 +24,7 @@ CMD cd && \
     tar -zcf m2-cache-new.tar.gz .m2
 ```
 Or, the last part could just be
-```
+```Dockerfile
 CMD cd && \
     git clone https://github.com/GoogleCloudPlatform/google-cloud-eclipse.git && \
     cd google-cloud-eclipse && \
