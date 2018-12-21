@@ -25,6 +25,8 @@ CMD cd && \
 ```
 Or, the last part could just be
 ```Dockerfile
+ENV JAVA_HOME /usr/lib/jvm/java-8-openjdk-amd64
+
 CMD cd && \
     git clone https://github.com/GoogleCloudPlatform/google-cloud-eclipse.git && \
     cd google-cloud-eclipse && \
