@@ -54,7 +54,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 1. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project.
 
-11. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID. You may see a Java Build Path warning to setup a JavaSE-1.7 execution environment required by the project.
+11. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID.
 
 12. In HelloAppEngine.java change 
 
