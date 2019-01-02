@@ -31,13 +31,11 @@ Particular problems to look for are noted below. However, this is far from an ex
 ## Branding
 
 1. The _Eclipse Welcome_ view should open to the _Overview_ page.  
-   1. Ensure _Cloud Tools for Eclipse_ is highlighted.  Clicking on the entry should take you to the CT4E _Product Overview_ webpage.
-   2. Click on the _Home_ button in the _Welcome_ toolbar and select _Tutorials_.  Ensure _Cloud Tools for Eclipse_ section is shown with examples for _App Engine Standard Environment_, _App Engine Flexible Environment_, and _Cloud Dataflow_.
-      - Each example should be highlighted.
-      - Clicking on each entry should take you to the corresponding CT4E _Creating an XXX_ webpage.
-   3. Click on the _Home_ button in the _Welcome_ toolbar and select _What's New_.  Ensure the _Cloud Tools for Eclipse_ entry is highlighted.  Clicking on the entry should take you CT4E _Release Notes_ webpage.
-   4. Click on the _Home_ button in the _Welcome_ toolbar and select _Migrate_.  Ensure _Migration from the Google Plugin for Eclipse (GPE)_ is highlighted. Clicking on the entry should take you to the CT4E _Migrating from the Google Plugin for Eclipse_ webpage.
-1. Branding: open the _About_ dialog and ensure the GCP feature is shown (see [#1231](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1231) for an example).
+   1. Click on the _Cloud Tools for Eclipse_ entry in the _Overview_ page.  Verify it takes you to the CT4E _Product Overview_ webpage.
+   2. Click on the _Home_ button in the _Welcome_ toolbar and select _Tutorials_.  Ensure _Cloud Tools for Eclipse_ section is shown with examples for _App Engine Standard Environment_, _App Engine Flexible Environment_, and _Cloud Dataflow_.  Verify each entry takes you to the corresponding CT4E _Creating an XXX_ webpage.
+   3. Click on the _Home_ button in the _Welcome_ toolbar and select _What's New_.  Click on the _Cloud Tools for Eclipse_ entry.  Verify it takes you to the CT4E _Release Notes_ webpage.
+   4. Click on the _Home_ button in the _Welcome_ toolbar and select _Migrate_.  (If there does not exist _Migrate_, click on the _Customize_ toolbar button to [add the _Migrate_ root page](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/issues/3191#issuecomment-403057170).)  Click on the _Migration from the Google Plugin for Eclipse (GPE)_ entry. Verify it takes you to the CT4E _Migrating from the Google Plugin for Eclipse_ webpage.
+2. Branding: open the _About_ dialog and ensure the GCP feature is shown (see [#1231](https://github.com/GoogleCloudPlatform/google-cloud-eclipse/pull/1231) for an example).
 
 ## Login
 
