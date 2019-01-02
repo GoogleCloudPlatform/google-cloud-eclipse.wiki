@@ -24,7 +24,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 4. **Verify** If a warning about unsigned content pops up, make sure none of the jars it's warning about are our first party jars. For example, it's OK if Eclipse warns you that com.google.guava is unsigned. However it's not OK if Eclipse warns you that com.google.cloud.tools.eclipse.util or com.google.cloud.tools.appengine is unsigned.
 
-  Note: this error is a problem with the build process, not the code. Thus it does not require you to file a bug. However it must be fixed before the release can proceed. 
+   Note: this error is a problem with the build process, not the code. Thus it does not require you to file a bug. However it must be fixed before the release can proceed. 
 
 5. Restart Eclipse.
 
