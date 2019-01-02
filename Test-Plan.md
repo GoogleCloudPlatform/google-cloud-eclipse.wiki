@@ -105,9 +105,9 @@ Sometimes deployment can fail for reasons that have nothing to do with our code.
 
 Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time checking the "Create as Maven project" in the wizard.
 
-## Java 8
+## Servlet 2.5
 
-Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time using Java 8.
+Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-project-and-run-it-locally) and repeat the steps from that point forward, only this time using servlet 2.5.
 
 ## App Engine Flexible
 
