@@ -186,9 +186,9 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 1. Verify the GCP status widget setting matches that in the GCP menu item.
 2. Click on the GCP status menu item to open the status.cloud.google.com page. Verify the status matches.
 3. Disconnect from the network and select the GCP status menu item.
-   - The status menu item should show a red error sign.
+   - The status menu item should show a gray sign.
    - There should be a status page load failed error dialog.
-   - The status hover / GCP menu item should show _java.net.UnknownHostException: status.cloud.google.com_
+   - The status hover / GCP menu item should show Cannot connect to Google Cloud Platform
 4. Reconnect and wait approximately 30 seconds and the status widget should reflect the GCP status again.
 
 
