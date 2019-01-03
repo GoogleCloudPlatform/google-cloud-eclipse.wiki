@@ -109,7 +109,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 ## App Engine Flexible
 
-1. Back in Eclipse, use the wizard to create a new Google App Engine Standard Flex project.
+1. Back in Eclipse, use the wizard to create a new Google App Engine Flexible Java project.
 
 25. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID. 
 
