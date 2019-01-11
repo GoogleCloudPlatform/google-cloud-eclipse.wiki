@@ -16,7 +16,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Install
 
-1. Open a clean instance of Eclipse 4.6 or 4.7. This should not be the same instance you use for day-to-day development. 
+1. Open a clean instance of Eclipse; it's recommended to download a new version from download.eclipse.org. This should not be the same instance you use for day-to-day development. 
 
 2. Switch to a new empty workspace (**File > Switch Workspace > Other...**), unless you have started with a new, empty workspace in step 1.
 
