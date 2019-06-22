@@ -50,7 +50,7 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 ## Create a New Project and Run it Locally
 
-1. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project.
+10. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project.
 
 11. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID.
 
@@ -78,6 +78,24 @@ Particular problems to look for are noted below. However, this is far from an ex
 17. Select the running server and click the red square (Stop).
 
 18. Reload the servlet in the browser and verify that you can no longer connect to the server.
+
+19. Set a breakpoint in the servlet.
+
+20. Right click the project in the Package Explorer and select **Debug As > App Engine** from the context menu.
+
+21. A web browser (possibly internal to Eclipse) should open up and show you the Hello World HTML page.
+
+22. Click the link to "The servlet".
+
+23. **Verify** that the debug perspective opens and stops at the breakpoint.
+
+24. Single step through to the end of the servlet.
+
+25. **Verify** that you see "Hello _Today's date_!"
+
+26. Open the Servers pane in Eclipse.
+
+27. Select the running server and click the red square (Stop).
 
 ## Deploy
 
