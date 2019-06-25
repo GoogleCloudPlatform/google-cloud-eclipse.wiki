@@ -189,7 +189,7 @@ Go back to [Create a New Project and Run it Locally](#user-content-create-a-new-
 
 1. Select an account and a project ID.
 
-1. Enter `<a unique, non-existing bucket name to create>/subfolder` in the staging location. You'll see an error message that the bucket is not accessible. Verify _Create Bucket_ is enabled.
+1. Enter `<a unique, non-existing bucket name to create>/subfolder` in the staging location. You'll see an error message "Cloud not fetch bucket ...". Verify _Create Bucket_ is enabled.
 
 1. Click _Create Bucket_. The dialog should show a message that the bucket is created.
 
