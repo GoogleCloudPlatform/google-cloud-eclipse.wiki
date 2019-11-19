@@ -52,9 +52,11 @@ Particular problems to look for are noted below. However, this is far from an ex
 
 10. Back in Eclipse, use the wizard to create a new Google App Engine Standard Java project.
 
-11. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID.
+11. On the second screen of the wizard add the App Engine API library. 
 
-12. In HelloAppEngine.java change 
+12. **Verify** there are no build errors in the project, and no warnings except possibly a couple about serialVersionUID.
+
+13. In HelloAppEngine.java change 
 
     `response.getWriter().print("Hello App Engine!\r\n");`
 
