@@ -4,15 +4,16 @@ Welcome to the documentation Wiki for the Cloud Tools for Eclipse!
 
 Cloud Tools for Eclipse is an Eclipse plugin that assists in creating, running, and deploying applications targeted to Google's Cloud Platform. The current feature set includes:
 
-* creating and importing App Engine Standard applications (both Maven and non-Maven)
-* locally running and debugging App Engine Standard applications (via Eclipse's WTP Tooling)
-* authenticating and deploying your application to Google's Cloud platform
+* Creating and importing App Engine Standard applications (both Maven and non-Maven)
+* Locally running and debugging App Engine Standard applications (via Eclipse's WTP Tooling)
+* Authenticating and deploying your application to Google's Cloud platform
+* Managing Google Cloud Platform client libraries in your Eclipse projects
 
 ### Don't you already have the [Google Plugin for Eclipse](https://developers.google.com/eclipse)?
 
-Cloud Tools for Eclipse is focused purely on Google's Cloud Platform, whereas GPE is focused on App Engine, GWT, and a blend of other Google Developer Features.
+Cloud Tools for Eclipse is focused purely on Google's Cloud Platform, whereas GPE focused on App Engine, GWT, and a blend of other Google Developer Features.
 
-Cloud Tools for Eclipse is intended to replace the Cloud features of GPE. The remaining GWT functionality in GPE will be spun out as a separate plugin, and GPE itself will be deprecated.
+Cloud Tools for Eclipse replaces the Cloud features of GPE. The remaining GWT functionality in GPE has been spun out as a separate plugin, and GPE itself is no longer available.
 
 ## Working with the Cloud Tools for Eclipse
 
@@ -39,4 +40,4 @@ You can also post questions to the general discussion group for Google's Cloud D
 
 ## Contributing
 
-As we are an open-source project, we are definitely willing to accept contributions. Please sign [Google's CLA](https://cla.developers.google.com/clas) before submitting a pull request. Also, please bear with us during the Beta phase, as our contribution process is not all that mature. As we move past Beta to General Availability (GA), we'll have a more formalized contribution model.
+As an open-source project, we accept contributions. Please sign [Google's CLA](https://cla.developers.google.com/clas) before submitting a pull request. 
